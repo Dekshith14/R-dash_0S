@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="RepairWise — Know What's Wrong. Before You Pay for Repairs.">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#26251e" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Stone drafting paper ground -->
+  <rect width="1200" height="300" rx="12" fill="#f1f0ec"/>
+  <rect width="1200" height="300" rx="12" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="11" fill="none" stroke="#1a1916" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Blueprint corner registration marks -->
+  <path d="M 28 40 L 28 24 L 44 24" fill="none" stroke="#2456d6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 1172 40 L 1172 24 L 1156 24" fill="none" stroke="#2456d6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 28 260 L 28 276 L 44 276" fill="none" stroke="#2456d6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 1172 260 L 1172 276 L 1156 276" fill="none" stroke="#2456d6" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Brand Wordmark & Logomark (Left Block) -->
+  <g transform="translate(64, 56)">
+    <!-- Phone wireframe mark matching RepairWise Navbar -->
+    <rect x="0" y="0" width="44" height="54" rx="6" fill="#ffffff" stroke="#1a1916" stroke-width="2.5"/>
+    <rect x="9" y="11" width="26" height="22" rx="2" fill="none" stroke="#2456d6" stroke-width="2.5"/>
+    <path d="M 13 43 L 31 43" stroke="#1a1916" stroke-width="2.5" stroke-linecap="round"/>
+
+    <text x="64" y="38" fill="#1a1916" font-family="'Mona Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="38" font-weight="600" letter-spacing="-0.03em">RepairWise</text>
+
+    <rect x="0" y="74" width="160" height="2" fill="#2456d6"/>
+
+    <text x="0" y="118" fill="#1a1916" font-family="'Mona Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="500" letter-spacing="-0.02em">Know What's Wrong. Before You Pay for Repairs.</text>
+    <text x="0" y="152" fill="#4a4840" font-family="'Mona Sans', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="400">Self-service mobile diagnostics, INR repair benchmarks &amp; exact OEM spare part matching</text>
+
+    <!-- Footer telemetry badges strip inside banner -->
+    <g transform="translate(0, 178)" font-family="'Geist Mono', ui-monospace, SFMono-Regular, monospace" font-size="12">
+      <rect x="0" y="0" width="144" height="28" rx="5" fill="#ffffff" stroke="#1a1916" stroke-opacity="0.14"/>
+      <circle cx="14" cy="14" r="3.5" fill="#15803d"/>
+      <text x="25" y="18" fill="#1a1916">3,921 DEVICES</text>
+
+      <rect x="156" y="0" width="140" height="28" rx="5" fill="#ffffff" stroke="#1a1916" stroke-opacity="0.14"/>
+      <circle cx="170" cy="14" r="3.5" fill="#2456d6"/>
+      <text x="181" y="18" fill="#1a1916">16 SYMPTOMS</text>
+
+      <rect x="308" y="0" width="152" height="28" rx="5" fill="#ffffff" stroke="#1a1916" stroke-opacity="0.14"/>
+      <circle cx="322" cy="14" r="3.5" fill="#b45309"/>
+      <text x="333" y="18" fill="#1a1916">INR BENCHMARKS</text>
+
+      <rect x="472" y="0" width="174" height="28" rx="5" fill="#ffffff" stroke="#1a1916" stroke-opacity="0.14"/>
+      <circle cx="486" cy="14" r="3.5" fill="#1a1916"/>
+      <text x="497" y="18" fill="#1a1916">WEB + ANDROID APK</text>
+    </g>
+  </g>
+
+  <!-- Right Side Internal Hardware Schematic Diagram -->
+  <g transform="translate(886, 40)">
+    <rect x="0" y="0" width="246" height="220" rx="10" fill="#ffffff" stroke="#1a1916" stroke-opacity="0.14" stroke-width="1.5"/>
+    <!-- Smartphone outline -->
+    <rect x="74" y="18" width="98" height="184" rx="14" fill="#f7f6f2" stroke="#1a1916" stroke-width="2"/>
+    <!-- Upper logic board -->
+    <rect x="84" y="30" width="78" height="44" rx="4" fill="#e6e4de" stroke="#1a1916" stroke-width="1.2"/>
+    <rect x="92" y="38" width="22" height="22" rx="2" fill="#2456d6" fill-opacity="0.16" stroke="#2456d6" stroke-width="1.5"/>
+    <!-- Battery pouch -->
+    <rect x="84" y="82" width="54" height="78" rx="4" fill="#ecebe8" stroke="#1a1916" stroke-width="1.2"/>
+    <path d="M 103 116 L 112 104 L 110 118 L 119 118 L 109 134 L 112 121 Z" fill="#2456d6"/>
+    <!-- Charging sub-board -->
+    <rect x="84" y="166" width="78" height="22" rx="3" fill="#e6e4de" stroke="#1a1916" stroke-width="1.2"/>
+    <rect x="112" y="182" width="22" height="8" rx="1.5" fill="#1a1916"/>
+
+    <!-- Technical callout pins -->
+    <line x1="16" y1="52" x2="92" y2="52" stroke="#2456d6" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <circle cx="92" cy="52" r="3" fill="#2456d6"/>
+    <text x="14" y="44" fill="#4a4840" font-family="'Geist Mono', monospace" font-size="10">SOC / PMIC</text>
+
+    <line x1="138" y1="124" x2="232" y2="124" stroke="#2456d6" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <circle cx="138" cy="124" r="3" fill="#2456d6"/>
+    <text x="150" y="116" fill="#4a4840" font-family="'Geist Mono', monospace" font-size="10">LI-ION CELL</text>
+
+    <line x1="16" y1="180" x2="84" y2="180" stroke="#1a1916" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 2"/>
+    <circle cx="84" cy="180" r="3" fill="#1a1916"/>
+    <text x="14" y="172" fill="#4a4840" font-family="'Geist Mono', monospace" font-size="10">USB SUB-PCB</text>
+  </g>
+</svg>
