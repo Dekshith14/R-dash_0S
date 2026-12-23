@@ -1,0 +1,1370 @@
+rank,name,brand,url,inno_score,score_performance,score_display,score_camera,score_battery,score_features,release_date,launch_price_usd
+1,HONOR Magic9 Pro Max,Honor,https://innoreviews.com/phones/honor-magic-9-pro-max,90.2,92.9,80.4,84.2,97.3,100,2026-09-28,
+2,Porsche Design HONOR Magic8 RSR,Honor,https://innoreviews.com/phones/honor-magic-8-rsr,89.2,97.7,80,75.8,100,86.7,2026-01-23,
+3,Honor Robot Phone,Honor,https://innoreviews.com/phones/honor-robot-phone,88,92.9,80.2,82.6,94.7,86.7,2026-08-18,
+4,iQOO 15 Ultra,iQOO,https://innoreviews.com/phones/iqoo-15-ultra,87.8,99.6,90.4,65.5,90.2,86.7,2026-02-10,
+5,Vivo X300 Ultra,vivo,https://innoreviews.com/phones/vivo-x300-ultra,87.8,92.4,82.3,84.6,91.5,84,2026-04-03,
+6,OPPO Find X9 Ultra,OPPO,https://innoreviews.com/phones/oppo-find-x9-ultra,87.4,90.5,81,83.2,95,84,2026-05-02,
+7,Vivo X500 Pro Max,vivo,https://innoreviews.com/phones/vivo-x500-pro-max,87.3,92.9,82.8,75.4,88.7,100,2026-09-24,
+8,realme GT 8 Pro,realme,https://innoreviews.com/phones/realme-gt-8-pro,87.2,91.4,91.3,70.6,94.7,84,2025-10-21,
+9,HONOR Magic9,Honor,https://innoreviews.com/phones/honor-magic-9,87.1,92.9,80.2,84.2,88.7,86.7,2026-09-28,
+10,iQOO 16,iQOO,https://innoreviews.com/phones/iqoo-16,87,92.9,96.8,65.5,90.2,86.7,2026-09-29,
+11,HONOR WIN2,Honor,https://innoreviews.com/phones/honor-win2,86.7,92.9,94.1,59.4,97.3,86.7,2026-10-21,
+12,Honor Magic8 Pro,Honor,https://innoreviews.com/phones/honor-magic-8-pro,86.3,87.8,78.5,75.8,98.3,94.7,2025-10-23,
+13,Redmi K100 Pro Max,Xiaomi,https://innoreviews.com/phones/redmi-k100-pro-max,86.3,89.4,83.8,78.2,92,86.7,2026-08-11,
+14,HONOR WIN,Honor,https://innoreviews.com/phones/honor-win,85.9,89.6,93.2,61.3,97.3,86.7,2025-12-26,
+15,POCO F9 Ultra,POCO,https://innoreviews.com/phones/poco-f9-ultra,85.9,90.5,84.3,78.2,92,78.7,2026-09-01,799
+16,Xiaomi 18 Pro Max,Xiaomi,https://innoreviews.com/phones/xiaomi-18-pro-max,85.6,92.9,69.8,83.6,92,86.7,2026-09-23,
+17,nubia NaviX Ultra,nubia,https://innoreviews.com/phones/nubia-navix-ultra,85.5,92.9,79.4,75.2,90.4,86.7,2026-09-16,
+18,OnePlus 16,OnePlus,https://innoreviews.com/phones/oneplus-16,85.5,92.9,74.5,78.1,92,86.7,2026-10-13,
+19,iQOO 15,iQOO,https://innoreviews.com/phones/iqoo-15,85.1,90.8,90.4,65.5,90.2,86.7,2025-10-20,
+20,REDMAGIC 12 Pro+,REDMAGIC,https://innoreviews.com/phones/redmagic-12-pro-plus,84.9,92.9,90.5,51.5,100,86.7,2026-10-15,
+21,Honor Magic8,Honor,https://innoreviews.com/phones/honor-magic-8,84.3,88.2,79.6,70.3,95.7,86.7,2025-10-23,
+22,HONOR Magic9 Super Edition,Honor,https://innoreviews.com/phones/honor-magic-9-super,84.2,92.9,79.7,70.1,88.7,86.7,2026-09-28,
+23,Vivo X500 Pro,vivo,https://innoreviews.com/phones/vivo-x500-pro,84,89.3,80.6,71.2,84,100,2026-09-29,
+24,HONOR WIN RT2,Honor,https://innoreviews.com/phones/honor-win-rt2,83.5,92.9,94.1,59.4,81.6,86.7,2026-10-21,
+25,Vivo X300s,vivo,https://innoreviews.com/phones/vivo-x300s,83.2,85.8,78.5,78.1,88.7,84,2026-04-03,
+26,OPPO Find X10 Pro Max,OPPO,https://innoreviews.com/phones/oppo-find-x10-pro-max,82.9,88.3,69.2,86.2,88.7,76,2026-09-22,
+27,RedMagic 11 Pro+,REDMAGIC,https://innoreviews.com/phones/redmagic-11-pro-plus,82.3,99.2,68.2,51.5,100,86.7,2025-10-17,
+28,Redmi K100 Pro,Xiaomi,https://innoreviews.com/phones/redmi-k100-pro,82.3,86,82.5,64.4,92,86.7,2026-08-11,
+29,Honor Magic8 Pro Air,Honor,https://innoreviews.com/phones/honor-magic-8-pro-air,82.2,90.3,80.2,70.6,74.6,100,2026-01-19,
+30,Xiaomi 17 Pro Max,Xiaomi,https://innoreviews.com/phones/xiaomi-17-pro-max,81.9,87,67.4,73.3,95,86.7,2025-09-25,
+31,OnePlus 15,OnePlus,https://innoreviews.com/phones/oneplus-15,81.5,92.8,68,66.5,94.7,78.7,2025-11-13,899
+32,Xiaomi 17T Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-17t-pro,81.5,84.8,74.1,61.4,95,100,2026-05-28,
+33,OPPO Find X9 Pro,OPPO,https://innoreviews.com/phones/oppo-find-x9-pro,81.4,83.8,72.2,74.4,92.9,84,2025-10-22,
+34,Vivo X300,vivo,https://innoreviews.com/phones/vivo-x300,81.4,84,73.5,78.1,87.2,84,2025-10-17,
+35,Xiaomi 17 Ultra,Xiaomi,https://innoreviews.com/phones/xiaomi-17-ultra,81.4,87.6,67.4,77,81,100,2025-12-27,
+36,Honor 500 Pro,Honor,https://innoreviews.com/phones/honor-500-pro,81,81.9,80.1,70.1,88.7,86.7,2025-11-27,
+37,Vivo X300 Pro,vivo,https://innoreviews.com/phones/vivo-x300-pro,81,86.2,74.3,75.8,83.3,84,2025-10-17,
+38,RedMagic 11 Pro,REDMAGIC,https://innoreviews.com/phones/redmagic-11-pro,80.9,97.7,67.1,51.5,96.2,86.7,2025-11-13,699
+39,Redmi K90 Pro Max,Xiaomi,https://innoreviews.com/phones/redmi-k90-pro-max,80.7,87.7,67,69.5,92,86.7,2025-10-23,
+40,HONOR Magic7,Honor,https://innoreviews.com/phones/honor-magic-7,80.6,81.9,76.2,69.3,84.6,100,2024-10-30,
+41,OnePlus Ace 7 Pro,OnePlus,https://innoreviews.com/phones/oneplus-ace-7-pro,80.4,92.9,73.3,63,83.2,86.7,2026-10-29,
+42,Nubia Z80 Ultra,nubia,https://innoreviews.com/phones/nubia-z80-ultra,80.3,90.8,63.3,62.5,96.2,86.7,2025-11-06,649
+43,iQOO 15T,iQOO,https://innoreviews.com/phones/iqoo-15t,80.2,85.8,85.4,60.2,83.2,86.7,2026-05-20,
+44,Xiaomi 17,Xiaomi,https://innoreviews.com/phones/xiaomi-17,80.2,87,68.8,68.6,91,84,2025-09-27,
+45,POCO F8 Ultra,Xiaomi,https://innoreviews.com/phones/poco-f8-ultra,80.1,88.4,67,69.5,92,78.7,2025-11-26,729
+46,Porsche Design HONOR Magic7 RSR,Honor,https://innoreviews.com/phones/honor-magic-7-rsr,80,79.5,76.3,74.4,86.5,86.7,2024-12-24,
+47,OPPO Find X9s Pro,OPPO,https://innoreviews.com/phones/oppo-find-x9s-pro,80,82.8,64.7,79,88.7,86.7,2026-04-24,
+48,POCO F9 Pro,POCO,https://innoreviews.com/phones/poco-f9-pro,79.9,83.8,84.5,64.4,85.7,78.7,2026-09-01,699
+49,OnePlus 15T,OnePlus,https://innoreviews.com/phones/oneplus-15t,79.8,88.5,89.7,54.2,92,60,2026-03-25,
+50,RedMagic 11S Pro+,REDMAGIC,https://innoreviews.com/phones/redmagic-11s-pro-plus,79.8,90.7,68.2,51.5,100,86.7,2026-05-18,
+51,HONOR Magic V6,Honor,https://innoreviews.com/phones/honor-magic-v6,79.7,84.4,72.4,63.9,88.3,94.7,2026-03-13,
+52,HONOR WIN RT,Honor,https://innoreviews.com/phones/honor-win-rt,79.4,84.4,93.2,50.6,83.2,86.7,2025-12-26,
+53,OPPO Find X9,OPPO,https://innoreviews.com/phones/oppo-find-x9,79.3,85.2,72.7,65.5,88.7,84,2025-10-22,
+54,Xiaomi 18 Fold,Xiaomi,https://innoreviews.com/phones/xiaomi-18-fold,79.3,91.6,67,71.9,76.6,86.7,2026-09-10,
+55,HONOR GT Pro,Honor,https://innoreviews.com/phones/honor-gt-pro,79,75.7,87,69.3,81.6,86.7,2025-04-23,
+56,Motorola Signature,Motorola,https://innoreviews.com/phones/motorola-signature,78.9,73.5,94.2,69.3,73.5,94.7,2026-01-30,
+57,iPhone 18 Pro Max,Apple,https://innoreviews.com/phones/iphone-18-pro-max,78.5,91,65.4,63.7,76.7,100,2026-09-18,1299
+58,iQOO Z11 Turbo,iQOO,https://innoreviews.com/phones/iqoo-z11-turbo,78.5,83.2,86.3,54.7,83.2,86.7,2026-01-15,
+59,Xiaomi 17 Max,Xiaomi,https://innoreviews.com/phones/xiaomi-17-max,78.5,88.2,63.8,74.3,92,60,2026-05-25,
+60,Xiaomi 17 Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-17-pro,78.5,82,67.4,73.3,85.4,86.7,2025-09-25,
+61,HONOR 600 Pro,Honor,https://innoreviews.com/phones/honor-600-pro,78.2,70.9,80,71.1,88.7,89.3,2026-04-30,
+62,iPhone Duo,Apple,https://innoreviews.com/phones/iphone-duo,78.1,91.1,63.6,52.7,87.3,100,2026-10-23,1999
+63,Vivo X Fold6,vivo,https://innoreviews.com/phones/vivo-x-fold-6,78.1,76,74.6,71.8,86.9,86.7,2026-07-01,
+64,OPPO Find N6,OPPO,https://innoreviews.com/phones/oppo-find-n6,77.9,83.2,64,71.8,86.9,84,2026-03-17,
+65,vivo X200 Ultra,vivo,https://innoreviews.com/phones/vivo-x200-ultra,77.9,74.3,76.1,75.8,82.8,86.7,2025-04-29,
+66,Honor Magic7 Pro,Honor,https://innoreviews.com/phones/honor-magic-7-pro,77.8,76.4,75.5,74.4,82.1,84,2024-10-30,1299
+67,realme GT 8,realme,https://innoreviews.com/phones/realme-gt-8,77.7,84.9,88.2,54.2,83.2,70.7,2025-10-21,
+68,iQOO Neo12,iQOO,https://innoreviews.com/phones/iqoo-neo12,77.4,92.9,78.8,42.6,83.2,86.7,2026-10-28,
+69,vivo X200s,vivo,https://innoreviews.com/phones/vivo-x200s,77.2,77.3,80,65.5,81.1,86.7,2025-04-25,
+70,realme Neo8,realme,https://innoreviews.com/phones/realme-neo-8,77.1,83.8,93.2,54.2,79.8,65.3,2026-01-22,
+71,Xiaomi 18 Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-18-pro,77.1,64.4,70,83.6,92,86.7,2026-09-23,
+72,Lenovo Legion Y70 (2026),Lenovo,https://innoreviews.com/phones/lenovo-legion-y70-2026,77,78.1,90.5,45.9,81.6,100,2026-06-09,
+73,OnePlus 13,OnePlus,https://innoreviews.com/phones/oneplus-13,77,80.5,76.5,65.5,83.1,78.7,2025-01-07,899.99
+74,OnePlus Ace 6 Ultra,OnePlus,https://innoreviews.com/phones/oneplus-ace-6-ultra,77,87.4,82.3,42.6,85.9,86.7,2026-04-28,
+75,RedMagic 11S Pro,REDMAGIC,https://innoreviews.com/phones/redmagic-11s-pro,76.7,93.9,67.1,51.5,94,60,2026-06-09,849
+76,Huawei Mate 90 Pro Max,Huawei,https://innoreviews.com/phones/huawei-mate-90-pro-max,76.6,64.4,79.8,66.5,90.1,100,2026-10-01,
+77,Vivo X300 E,vivo,https://innoreviews.com/phones/vivo-x300-e,76.6,75.9,84,60.5,81.6,86.7,2026-07-31,
+78,Xiaomi 15 Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-15-pro,76.5,83,63.3,69.5,82,86.7,2024-10-31,
+79,Xiaomi 15 Ultra,Xiaomi,https://innoreviews.com/phones/xiaomi-15-ultra,76.4,80.9,69.1,73.2,79,78.7,2025-03-04,1499
+80,iQOO Neo10 Pro+,iQOO,https://innoreviews.com/phones/iqoo-neo-10-pro-plus,76.3,84.1,85.4,42.6,84,86.7,2025-05-20,
+81,Samsung Galaxy S26 Ultra,Samsung,https://innoreviews.com/phones/samsung-galaxy-s26-ultra,76.1,90.1,62.7,74,61.2,94.7,2026-02-06,1299
+82,REDMI K80 Pro,Redmi,https://innoreviews.com/phones/redmi-k80-pro,75.9,82.7,68.5,58.2,85.3,86.7,2024-11-27,
+83,iQOO 13,iQOO,https://innoreviews.com/phones/iqoo-13,75.6,79.2,83.7,63.6,76.5,70.7,2024-10-30,
+84,iQOO Neo 11,iQOO,https://innoreviews.com/phones/iqoo-neo-11,75.6,84.5,82.2,42.6,83.2,86.7,2025-10-30,
+85,iQOO Z10 Turbo+,iQOO,https://innoreviews.com/phones/iqoo-z10-turbo-plus,75.6,81.8,87.8,42.6,81.6,86.7,2025-08-07,
+86,OnePlus Ace 7,OnePlus,https://innoreviews.com/phones/oneplus-ace-7,75.6,84.6,73.3,51.3,83.2,86.7,2026-10-29,
+87,OPPO Reno16 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-reno-16-pro,75.6,72.9,67.1,79.1,85.5,73.3,2026-07-13,
+88,REDMI K90 Max,Redmi,https://innoreviews.com/phones/redmi-k90-max,75.6,85.8,79.4,43.4,83.2,86.7,2026-04-21,
+89,vivo X200T,vivo,https://innoreviews.com/phones/vivo-x200t,75.6,74.9,76.7,65.5,81.1,84,2026-01-27,
+90,REDMI K90 Ultra,Redmi,https://innoreviews.com/phones/redmi-k90-ultra,75.4,85.5,78.7,43.4,83.2,86.7,2026-06-30,
+91,Huawei Mate 90 Pro,Huawei,https://innoreviews.com/phones/huawei-mate-90-pro,75.3,64.4,80.1,61.4,88.2,100,2026-10-01,
+92,REDMAGIC 10 Pro+,REDMAGIC,https://innoreviews.com/phones/redmagic-10-pro-plus,75.3,85,68.2,51.5,85.9,86.7,2024-11-18,
+93,OPPO Find X10,OPPO,https://innoreviews.com/phones/oppo-find-x10,75.2,64.4,69.8,82.8,88.7,76,2026-09-22,
+94,iQOO Z10 Turbo Pro,iQOO,https://innoreviews.com/phones/iqoo-z10-turbo-pro,75.1,77.4,87.8,42.6,85.9,86.7,2025-04-28,
+95,Motorola Edge 70 Max,Motorola,https://innoreviews.com/phones/motorola-edge-70-max,74.9,75.5,87.2,45.9,91.2,73.3,2026-07-20,
+96,Vivo X200 Pro,vivo,https://innoreviews.com/phones/vivo-x200-pro,74.9,73.5,73.2,72,79.9,78.7,2024-10-19,1099
+97,Samsung Galaxy S25 Ultra,Samsung,https://innoreviews.com/phones/samsung-galaxy-s25-ultra,74.8,79.9,66.7,74,65.8,94.7,2025-02-07,1299.99
+98,Motorola Razr Ultra (2026),Motorola,https://innoreviews.com/phones/motorola-razr-ultra-2026,74.7,77,85.3,58.6,77.3,73.3,2026-04-29,1499.99
+99,OPPO Find X8,OPPO,https://innoreviews.com/phones/oppo-find-x8,74.6,75.1,77.1,65.5,75.8,84,2024-10-30,
+100,Xiaomi 15S Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-15s-pro,74.6,72.8,69.1,69.5,82,86.7,2025-05-22,
+101,Blackview XPLORE 6,Blackview,https://innoreviews.com/phones/blackview-xplore-6,74.4,78.3,56.8,69.3,100,57.3,2026-10-15,1399
+102,iQOO Z11,iQOO,https://innoreviews.com/phones/iqoo-z11-china,74.4,75.5,91.1,42.6,81.6,86.7,2026-03-26,
+103,POCO F8 Pro,Xiaomi,https://innoreviews.com/phones/poco-f8-pro,74.4,79.2,65.4,53.1,84.7,100,2025-11-26,579
+104,REDMI K100,Xiaomi,https://innoreviews.com/phones/redmi-k100,74.3,81.9,78.7,43.4,83.2,86.7,2026-10-31,
+105,RedMagic 10 Pro,REDMAGIC,https://innoreviews.com/phones/redmagic-10-pro,74.2,83.3,68.2,51.5,83.2,86.7,2024-11-13,649
+106,Redmi K90,Xiaomi,https://innoreviews.com/phones/redmi-k90,74.2,84,65.4,53.1,83.2,86.7,2025-10-23,
+107,Xiaomi 15T Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-15t-pro,74.2,69,71,61.4,85.1,100,2025-09-24,
+108,REDMAGIC 10S Pro+,REDMAGIC,https://innoreviews.com/phones/redmagic-10s-pro-plus,74.1,81.1,68.2,51.5,85.9,86.7,2025-05-26,
+109,HONOR Magic6 Ultimate,Honor,https://innoreviews.com/phones/honor-magic-6-ultimate,74,65.9,76.3,73.1,78.3,86.7,2024-03-22,
+110,Motorola Razr Fold,Motorola,https://innoreviews.com/phones/motorola-razr-fold,74,67.3,77.2,65.5,79.3,94.7,2026-05-21,1899.99
+111,OPPO Find X9s,OPPO,https://innoreviews.com/phones/oppo-find-x9s,74,76.8,72.7,65.5,79.8,73.3,2026-04-21,
+112,HUAWEI Mate 90 RS Ultimate Design,Huawei,https://innoreviews.com/phones/huawei-mate-90-rs,73.9,64.4,79.8,66.5,90.1,73.3,2026-10-01,
+113,HONOR Magic V5,Honor,https://innoreviews.com/phones/honor-magic-v5,73.8,73.1,73.2,63.9,74.7,94.7,2025-07-02,
+114,nubia Z70 Ultra,nubia,https://innoreviews.com/phones/nubia-z70-ultra,73.8,83.1,68.2,61.1,71.8,86.7,2024-11-21,729
+115,OPPO Reno15,OPPO,https://innoreviews.com/phones/oppo-reno-15,73.7,70.9,61,79.1,72.3,100,2025-11-21,
+116,OPPO Reno15 Pro,OPPO,https://innoreviews.com/phones/oppo-reno-15-pro,73.7,71.1,61.9,79.1,84,73.3,2025-11-21,
+117,RedMagic 10S Pro,REDMAGIC,https://innoreviews.com/phones/redmagic-10s-pro,73.6,83.4,68.2,51.5,79.8,86.7,2025-05-26,649
+118,iPhone 17 Pro,Apple,https://innoreviews.com/phones/iphone-17-pro,73.5,81.3,64.3,63.7,67.3,100,2025-09-19,1099
+119,OPPO Find X10 E,OPPO,https://innoreviews.com/phones/oppo-find-x10-e,73.5,74.2,58.9,65.5,88.7,86.7,2026-09-24,
+120,OPPO Find X8 Pro,OPPO,https://innoreviews.com/phones/oppo-find-x8-pro,73.5,67,75.3,71.5,78.4,84,2024-10-30,
+121,OPPO Find X8 Ultra,OPPO,https://innoreviews.com/phones/oppo-find-x8-ultra,73.5,84,56.7,71.5,83.5,60,2025-04-16,
+122,POCO X8 Pro Max,Xiaomi,https://innoreviews.com/phones/poco-x8-pro-max,73.5,75.8,70.8,43.4,89.4,100,2026-03-17,469
+123,iPhone 17 Pro Max,Apple,https://innoreviews.com/phones/iphone-17-pro-max,73.4,82.2,65.9,63.7,69.3,89.3,2025-09-19,1199
+124,OnePlus Ace 6,OnePlus,https://innoreviews.com/phones/oneplus-ace-6,73.4,84.8,68,42.6,85.9,86.7,2025-10-30,
+125,Xiaomi 15,Xiaomi,https://innoreviews.com/phones/xiaomi-15,73.4,76.7,64.5,64.7,83.5,78.7,2024-10-29,
+126,nubia Z70S Ultra,nubia,https://innoreviews.com/phones/nubia-z70s-ultra,73.3,78.4,68.2,61.1,76.1,86.7,2025-04-28,779
+127,Meizu 22,Meizu,https://innoreviews.com/phones/meizu-22,73.2,64,80.1,69.3,77.5,86.7,2025-09-19,
+128,realme GT 7 Pro,realme,https://innoreviews.com/phones/realme-gt-7-pro,73.2,76.9,81,53.3,81.2,70.7,2024-11-04,
+129,HONOR WIN Turbo2,Honor,https://innoreviews.com/phones/honor-win-turbo2,73.1,64,94.1,50.6,81.6,86.7,2026-10-28,
+130,vivo X300 FE,vivo,https://innoreviews.com/phones/vivo-x300-fe,73,67.9,76.7,60.5,84,84,2026-04-29,
+131,REDMI K80 Ultra,Redmi,https://innoreviews.com/phones/redmi-k80-ultra,72.9,82,71.6,43.4,83.2,86.7,2025-06-26,
+132,Google Pixel 11 Pro XL,Google,https://innoreviews.com/phones/google-pixel-11-pro-xl,72.8,68.6,69,71,73.5,94.7,2026-08-20,1299
+133,vivo X200 Pro mini,vivo,https://innoreviews.com/phones/vivo-x200-pro-mini,72.8,71.3,73.8,65.5,74.7,86.7,2024-10-25,
+134,iQOO 15R,iQOO,https://innoreviews.com/phones/iqoo-15r,72.7,77.6,82.7,45.9,83.2,70.7,2026-02-24,
+135,iQOO Neo10,iQOO,https://innoreviews.com/phones/iqoo-neo-10-china,72.6,77.8,82.8,42.6,77.4,86.7,2024-11-29,
+136,realme GT 7,realme,https://innoreviews.com/phones/realme-gt-7,72.6,67.3,82,54.7,85.9,78.7,2025-05-27,
+137,OnePlus Ace 5 Pro,OnePlus,https://innoreviews.com/phones/oneplus-ace-5-pro,72.5,83.7,76.3,42.6,74.7,86.7,2024-12-31,
+138,iQOO Neo10 Pro,iQOO,https://innoreviews.com/phones/iqoo-neo-10-pro,72.4,71.3,82.7,51.5,77.4,86.7,2024-11-29,
+139,HONOR 400 Pro,Honor,https://innoreviews.com/phones/honor-400-pro,72.3,58.9,76.7,70.1,81.6,89.3,2025-05-22,
+140,RedMagic 11 Air,REDMAGIC,https://innoreviews.com/phones/redmagic-11-air,72.3,81,67.1,42.6,87.3,86.7,2026-01-20,499
+141,Redmi K70 Ultra,Redmi,https://innoreviews.com/phones/redmi-k70-ultra,72.3,85.5,75.1,43.4,71.8,86.7,2024-07-19,
+142,Honor Magic V Flip2,Honor,https://innoreviews.com/phones/honor-magic-v-flip-2,72.2,65.9,76.6,67.4,74.6,86.7,2025-08-21,
+143,vivo X100 Ultra,vivo,https://innoreviews.com/phones/vivo-x100-ultra,72.2,65.9,67.6,75.8,75.5,86.7,2024-05-28,
+144,Asus ROG Phone 9 Pro,ASUS,https://innoreviews.com/phones/asus-rog-phone-9-pro,72.1,85.5,65.2,56.1,77,68,2024-11-19,1199
+145,Porsche Design HONOR Magic6 RSR,Honor,https://innoreviews.com/phones/honor-magic-6-rsr,72.1,59.6,76.3,73.1,78.3,86.7,2024-03-22,
+146,iQOO Neo 11 Ultra,iQOO,https://innoreviews.com/phones/iqoo-neo-11-ultra,71.9,84.6,83.5,42.6,83.2,46.7,2026-08-18,
+147,POCO F7 Ultra,Xiaomi,https://innoreviews.com/phones/poco-f7-ultra,71.9,77.5,68.5,60.7,78.7,70.7,2025-03-27,649
+148,Honor 500,Honor,https://innoreviews.com/phones/honor-500,71.7,64,80.1,59.4,79.8,86.7,2025-11-27,
+149,vivo Y300 GT,vivo,https://innoreviews.com/phones/vivo-y300-gt,71.7,68.8,87.8,42.6,81.6,86.7,2025-05-09,
+150,Huawei nova 16 Ultra,Huawei,https://innoreviews.com/phones/huawei-nova-16-ultra,71.6,42.5,79.4,79.5,92,86.7,2026-06-05,
+151,realme GT7 Pro Racing Edition,realme,https://innoreviews.com/phones/realme-gt-7-pro-racing,71.6,73.3,81,42.6,81.2,86.7,2025-02-13,
+152,vivo S20 Pro,vivo,https://innoreviews.com/phones/vivo-s20-pro,71.6,66,78.7,69.3,67.5,86.7,2024-12-12,
+153,HONOR WIN Turbo,Honor,https://innoreviews.com/phones/honor-win-turbo,71.5,75.7,78.1,42.6,79.8,86.7,2026-05-29,
+154,OPPO Find X8s+,OPPO,https://innoreviews.com/phones/oppo-find-x8s-plus,71.5,77.1,53.6,65.5,79.3,86.7,2025-04-16,
+155,vivo X100s,vivo,https://innoreviews.com/phones/vivo-x100s,71.5,76.8,67.4,66.4,65.3,86.7,2024-05-17,
+156,HONOR Magic6,Honor,https://innoreviews.com/phones/honor-magic-6,71.3,65.9,76.3,66.7,71.2,86.7,2024-01-18,
+157,iPhone 18 Pro,Apple,https://innoreviews.com/phones/iphone-18-pro,71.3,91,64.3,63.7,42.2,100,2026-09-18,1199
+158,iQOO Z10 Turbo,iQOO,https://innoreviews.com/phones/iqoo-z10-turbo,71.3,74,77.9,42.6,81.6,86.7,2025-04-28,
+159,Google Pixel 11 Pro,Google,https://innoreviews.com/phones/google-pixel-11-pro,71.2,68,67.4,71,68.2,94.7,2026-08-20,1099
+160,Samsung Galaxy S26+,Samsung,https://innoreviews.com/phones/samsung-galaxy-s26-plus,71.2,82.4,66,47.3,71.7,94.7,2026-03-11,1099.99
+161,nubia Fold,nubia,https://innoreviews.com/phones/nubia-fold,71.1,79.7,63.6,52.3,70.1,100,2025-12-04,
+162,OPPO Find X8s,OPPO,https://innoreviews.com/phones/oppo-find-x8s,71.1,77.1,53.6,66.5,76.4,86.7,2025-04-16,
+163,vivo S60,vivo,https://innoreviews.com/phones/vivo-s60,71.1,55.9,86.4,60.5,81.6,86.7,2026-06-03,
+164,iQOO Neo9S Pro+,iQOO,https://innoreviews.com/phones/iqoo-neo-9s-pro-plus,71,76.6,73.5,51.5,71.8,86.7,2024-07-16,
+165,OPPO K15 Pro+,OPPO,https://innoreviews.com/phones/oppo-k15-pro-plus,71,78.5,68.3,42.6,83.2,86.7,2026-04-03,
+166,Samsung Galaxy Z Fold 8,Samsung,https://innoreviews.com/phones/samsung-galaxy-z-fold-8,71,85.6,61.6,50.2,67.5,94.7,2026-08-05,1899.99
+167,Huawei Mate 80 RS Ultimate Design,Huawei,https://innoreviews.com/phones/huawei-mate-80-rs,70.9,47.3,79.8,65.7,87.9,100,2025-11-28,
+168,vivo X100s Pro,vivo,https://innoreviews.com/phones/vivo-x100s-pro,70.9,66,67.1,68.1,76.9,86.7,2024-05-17,
+169,OnePlus Ace 6T,OnePlus,https://innoreviews.com/phones/oneplus-ace-6t,70.8,80.5,72.1,42.6,83.2,70.7,2025-12-05,
+170,HONOR 300 Pro,Honor,https://innoreviews.com/phones/honor-300-pro,70.7,65.9,68.5,61.3,81.3,86.7,2024-12-06,
+171,Motorola Razr 60 Ultra,Motorola,https://innoreviews.com/phones/motorola-razr-60-ultra,70.7,67.3,81.6,58.6,75.5,73.3,2025-04-25,1299.99
+172,OnePlus 12,OnePlus,https://innoreviews.com/phones/oneplus-12,70.7,66,75.5,66,77.5,70.7,2024-01-23,799.99
+173,vivo X200,vivo,https://innoreviews.com/phones/vivo-x200,70.6,71.3,73.3,65.5,70.3,73.3,2024-10-19,
+174,HONOR 600 Super Edition,Honor,https://innoreviews.com/phones/honor-600-super,70.2,59.1,80,59.4,79.8,86.7,2026-05-29,
+175,Huawei Pura X View,Huawei,https://innoreviews.com/phones/huawei-pura-x-view,70.2,44.5,78.1,70.6,85.8,100,2026-09-09,
+176,Xiaomi Civi 5 Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-civi-5-pro,70.2,76.6,64.5,60.3,67.8,86.7,2025-05-22,
+177,Samsung Galaxy Z Fold8 Ultra,Samsung,https://innoreviews.com/phones/samsung-galaxy-z-fold-8-ultra,70,92.9,60.8,63.7,56,60,2026-08-07,2099.99
+178,Huawei nova 16 Pro,Huawei,https://innoreviews.com/phones/huawei-nova-16-pro,69.8,42.5,79.4,79.5,83.2,86.7,2026-06-05,
+179,Xiaomi 17T,Xiaomi,https://innoreviews.com/phones/xiaomi-17t,69.7,64.7,67.5,61.4,72.5,100,2026-05-28,
+180,Vivo X500,vivo,https://innoreviews.com/phones/vivo-x500,69.6,46.7,81,70.5,88.7,76,2026-09-24,
+181,Motorola Edge 70 Pro+,Motorola,https://innoreviews.com/phones/motorola-edge-70-pro-plus,69.5,53.9,84.1,70.3,79.5,65.3,2026-06-11,
+182,REDMI K80,Redmi,https://innoreviews.com/phones/redmi-k80,69.4,76.2,68.7,43.4,77.4,86.7,2024-11-27,
+183,iQOO Neo 10,iQOO,https://innoreviews.com/phones/iqoo-neo-10-india,69.2,64.9,84.1,45.9,85.9,65.3,2025-06-02,
+184,iQOO 12,iQOO,https://innoreviews.com/phones/iqoo-12,68.9,65.2,73.5,63.1,74.8,70.7,2023-11-14,
+185,Xiaomi 14 Ultra,Xiaomi,https://innoreviews.com/phones/xiaomi-14-ultra,68.9,65.6,67.5,69.5,73.6,70.7,2024-02-27,1499
+186,OnePlus 13T,OnePlus,https://innoreviews.com/phones/oneplus-13t,68.8,82.6,60.5,51.3,72.9,70.7,2025-04-24,
+187,realme Neo7 Turbo,realme,https://innoreviews.com/phones/realme-neo-7-turbo,68.8,57.4,89,42.6,83.2,86.7,2025-05-31,
+188,Huawei Pura 90 Pro Max,Huawei,https://innoreviews.com/phones/huawei-pura-90-pro-max,68.7,46.7,70.5,66.5,86.5,100,2026-04-29,
+189,HONOR 600 Vitality Edition,Honor,https://innoreviews.com/phones/honor-600-vitality,68.6,59.4,80,50.6,79.8,86.7,2026-06-03,
+190,realme GT 7T,realme,https://innoreviews.com/phones/realme-gt-7t,68.6,56.8,82.8,45.9,85.9,86.7,2025-05-27,
+191,realme Neo7,realme,https://innoreviews.com/phones/realme-neo-7,68.6,66,78.5,42.6,79.8,86.7,2024-12-11,
+192,Xiaomi 14T Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-14t-pro,68.6,63.2,76.3,56.7,75.9,78.7,2024-09-26,799
+193,Huawei Mate 80 Pro Max,Huawei,https://innoreviews.com/phones/huawei-mate-80-pro-max,68.5,43.8,79.8,65.7,87.9,86.7,2025-11-28,
+194,HONOR Magic6 Pro,Honor,https://innoreviews.com/phones/honor-magic-6-pro,68.4,50.1,76.3,73.1,78.3,78.7,2024-01-18,
+195,iQOO Z9 Turbo+,iQOO,https://innoreviews.com/phones/iqoo-z9-turbo-plus,68.3,66.3,82.1,42.6,74.2,86.7,2024-09-24,
+196,OPPO Find X7 Ultra,OPPO,https://innoreviews.com/phones/oppo-find-x7-ultra,68.3,54.7,76.2,71.5,76.5,70.7,2024-01-12,
+197,vivo S60 Vitality Edition,vivo,https://innoreviews.com/phones/vivo-s60-vitality,68.3,55.2,83.8,49.8,81.6,86.7,2026-06-03,
+198,Xiaomi 14 Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-14-pro,68.3,65.2,67.6,65.9,74.8,70.7,2023-10-31,
+199,Xiaomi MIX Flip 2,Xiaomi,https://innoreviews.com/phones/xiaomi-mix-flip-2,68.3,73.7,64.3,54.8,68.8,86.7,2025-06-26,
+200,OnePlus Ace 3 Pro,OnePlus,https://innoreviews.com/phones/oneplus-ace-3-pro,68.2,69.2,76.5,42.6,74.7,86.7,2024-07-03,
+201,POCO X8 Pro,Xiaomi,https://innoreviews.com/phones/poco-x8-pro,68.2,69.5,71.3,43.4,78.5,86.7,2026-03-17,299
+202,OPPO Find N5,OPPO,https://innoreviews.com/phones/oppo-find-n5,68.1,67.9,61.7,51.6,75.5,100,2025-02-20,
+203,Redmi K60 Ultra,Xiaomi,https://innoreviews.com/phones/redmi-k60-ultra,67.7,79.4,65.7,43.4,67.1,86.7,2023-08-16,
+204,vivo X200 FE,vivo,https://innoreviews.com/phones/vivo-x200-fe,67.7,51.2,76.3,60.5,85.5,78.7,2025-06-23,
+205,Sony Xperia 1 VIII,Sony,https://innoreviews.com/phones/sony-xperia-1-viii,67.6,92.9,65.7,48.4,49.1,70.7,2026-06-19,
+206,Google Pixel 10 Pro XL,Google,https://innoreviews.com/phones/google-pixel-10-pro-xl,67.5,59.9,67.3,71,62.2,94.7,2025-08-28,1199
+207,HONOR GT,Honor,https://innoreviews.com/phones/honor-gt,67.5,77,68.4,43.4,67.2,86.7,2024-12-16,
+208,Xiaomi 14,Xiaomi,https://innoreviews.com/phones/xiaomi-14,67.5,64.5,64.5,65.9,70.9,78.7,2023-10-26,999
+209,Infinix NOTE 60 Ultra,Infinix,https://innoreviews.com/phones/infinix-note-60-ultra,67.4,40.6,80.9,66.4,92,73.3,2026-03-04,
+210,Samsung Galaxy S24 Ultra,Samsung,https://innoreviews.com/phones/samsung-galaxy-s24-ultra,67.4,62.9,63.5,66,65.8,94.7,2024-01-31,1299.99
+211,Samsung Galaxy S26,Samsung,https://innoreviews.com/phones/samsung-galaxy-s26,67.4,80.1,60,47.3,62.1,94.7,2026-03-11,899.99
+212,Motorola Edge 70 Pro,Motorola,https://innoreviews.com/phones/motorola-edge-70-pro,67.3,53.9,87.3,58.6,76.9,65.3,2026-04-21,
+213,vivo X Fold3 Pro,vivo,https://innoreviews.com/phones/vivo-x-fold-3-pro,67,54.5,71.4,66.4,82.5,65.3,2024-03-26,
+214,OnePlus Ace 5,OnePlus,https://innoreviews.com/phones/oneplus-ace-5,66.9,65.2,76.3,42.6,74.3,86.7,2024-12-26,
+215,vivo X Fold5,vivo,https://innoreviews.com/phones/vivo-x-fold-5,66.9,52.9,71.7,63,80.9,78.7,2025-07-02,
+216,OnePlus 13R,OnePlus,https://innoreviews.com/phones/oneplus-13r,66.8,65.9,72.8,51.3,75.5,70.7,2025-01-07,599.99
+217,HONOR 300 Ultra,Honor,https://innoreviews.com/phones/honor-300-ultra,66.7,51.5,68.5,62.9,81.3,86.7,2024-12-06,
+218,OnePlus Ace 5 Ultra,OnePlus,https://innoreviews.com/phones/oneplus-ace-5-ultra,66.7,73.8,64.5,42.6,80.3,70.7,2025-05-27,
+219,TECNO POVA 7 Ultra 5G,Tecno,https://innoreviews.com/phones/tecno-pova-7-ultra-5g,66.7,65.7,82.8,34.9,73.7,86.7,2025-08-08,
+220,8849 Tank 5 Pro,8849,https://innoreviews.com/phones/8849-tank-5-pro,66.6,68.4,66.9,40.8,85.9,73.3,2026-09-01,1149
+221,OPPO Find X7,OPPO,https://innoreviews.com/phones/oppo-find-x7,66.5,57,72.7,66.4,64.3,86.7,2024-01-12,
+222,OPPO K15 Pro,OPPO,https://innoreviews.com/phones/oppo-k15-pro,66.5,71.3,59.7,42.6,79.8,86.7,2026-04-03,
+223,iPhone 17,Apple,https://innoreviews.com/phones/iphone-17,66.4,75.6,65.6,53.2,55.1,89.3,2025-09-19,799
+224,iQOO 11,iQOO,https://innoreviews.com/phones/iqoo-11,66.4,70.3,69.7,46.3,67.1,86.7,2022-12-12,
+225,Samsung Galaxy S25+,Samsung,https://innoreviews.com/phones/samsung-galaxy-s25-plus,66.3,79.3,63.6,47.3,54.2,94.7,2025-02-07,999.99
+226,Huawei Mate 90,Huawei,https://innoreviews.com/phones/huawei-mate-90,66.1,46.7,66.9,61.4,82,100,2026-10-01,
+227,iPhone 16 Pro Max,Apple,https://innoreviews.com/phones/iphone-16-pro-max,66.1,70,60.4,59.3,61.3,89.3,2024-09-20,1199
+228,iQOO Neo 10R,iQOO,https://innoreviews.com/phones/iqoo-neo-10r,66,65.9,82.1,45.9,74.2,57.3,2025-03-11,
+229,Motorola Edge 60 Pro,Motorola,https://innoreviews.com/phones/motorola-edge-60-pro,66,47.5,74.6,63.4,84.2,73.3,2025-04-30,
+230,Nothing Phone (3),Nothing,https://innoreviews.com/phones/nothing-phone-3,65.9,54.6,72,69.3,64.2,84,2025-07-15,799
+231,OnePlus Turbo 6X Pro,OnePlus,https://innoreviews.com/phones/oneplus-turbo-6x-pro,65.9,53.2,83.8,42.6,79.8,86.7,2026-06-15,
+232,Vivo X100 Pro,vivo,https://innoreviews.com/phones/vivo-x100-pro,65.9,56.6,64.3,68.1,79.6,65.3,2023-11-13,1099
+233,Asus ROG Phone 9,ASUS,https://innoreviews.com/phones/asus-rog-phone-9,65.8,76.6,69,47,68.1,60,2024-11-19,999
+234,Infinix Note 60 Pro,Infinix,https://innoreviews.com/phones/infinix-note-60-pro,65.7,51.8,76.5,41.9,82.2,100,2026-03-11,299
+235,Xiaomi 14T,Xiaomi,https://innoreviews.com/phones/xiaomi-14t,65.7,64.1,78.8,55.5,58.4,78.7,2024-09-26,
+236,Huawei Pura 90,Huawei,https://innoreviews.com/phones/huawei-pura-90,65.6,44.7,67.4,62.8,87.3,86.7,2026-05-13,
+237,Huawei Mate 70 Air,Huawei,https://innoreviews.com/phones/huawei-mate-70-air,65.5,64.4,68.5,46.9,72.3,86.7,2025-11-06,
+238,HUAWEI Pura 90 Plus,Huawei,https://innoreviews.com/phones/huawei-pura-90-plus,65.3,46.7,66.9,61.2,85.1,86.7,2026-10-31,
+239,iQOO Neo9S Pro,iQOO,https://innoreviews.com/phones/iqoo-neo-9s-pro,65.3,66,64.4,51.5,68.6,86.7,2024-05-20,
+240,Google Pixel 10 Pro,Google,https://innoreviews.com/phones/google-pixel-10-pro,65.2,57.9,65.6,71,55.3,94.7,2025-08-28,999
+241,vivo S30,vivo,https://innoreviews.com/phones/vivo-s30,65.2,43.5,79.8,60.5,76.9,86.7,2025-06-06,
+242,iQOO Neo9,iQOO,https://innoreviews.com/phones/iqoo-neo-9,65,70.8,64.5,42.6,68.6,86.7,2023-12-30,
+243,HONOR Power2,Honor,https://innoreviews.com/phones/honor-power-2,64.9,53.9,78.1,42.6,79.8,86.7,2026-01-09,
+244,Samsung Galaxy Z Flip 8,Samsung,https://innoreviews.com/phones/samsung-galaxy-z-flip-8,64.9,77.6,59.2,42.1,59.7,94.7,2026-08-05,1199.99
+245,Asus Zenfone 12 Ultra,ASUS,https://innoreviews.com/phones/asus-zenfone-12-ultra,64.8,70.7,62.6,56.1,65.3,68,2025-02-06,
+246,Motorola Edge 50 Ultra,Motorola,https://innoreviews.com/phones/motorola-edge-50-ultra,64.8,53,67.7,70.3,70,73.3,2024-04-16,999
+247,Motorola Edge 70,Motorola,https://innoreviews.com/phones/motorola-edge-70,64.8,56.2,76.7,58.6,61.3,86.7,2025-12-08,
+248,Sharp AQUOS R11,Sharp,https://innoreviews.com/phones/sharp-aquos-r11,64.8,61.7,76.2,68.3,50.1,73.3,2026-07-09,
+249,HONOR X9d,Honor,https://innoreviews.com/phones/honor-x9d,64.7,51.9,78,47.4,77,86.7,2025-10-10,
+250,OnePlus Turbo 6,OnePlus,https://innoreviews.com/phones/oneplus-turbo-6,64.7,64.1,72,42.6,79.8,65.3,2026-01-09,
+251,OPPO Reno14 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-reno-14-pro,64.7,43.3,57.3,70.3,81.1,100,2025-05-15,
+252,Samsung Galaxy S25 Edge,Samsung,https://innoreviews.com/phones/samsung-galaxy-s25-edge,64.7,73.2,63.6,51.3,51.1,94.7,2025-05-30,1099.99
+253,iQOO Z9 Turbo,iQOO,https://innoreviews.com/phones/iqoo-z9-turbo,64.6,56.4,82.1,42.6,70.4,86.7,2024-04-24,
+254,Huawei Mate 80 Pro,Huawei,https://innoreviews.com/phones/huawei-mate-80-pro,64.5,43.8,64.5,61.2,87.9,86.7,2025-11-25,
+255,Huawei Mate XT 2 Ultimate Design,Huawei,https://innoreviews.com/phones/huawei-mate-xt-2,64.5,64.4,43.6,59.3,72.6,100,2026-09-12,
+256,Huawei nova 15 Ultra,Huawei,https://innoreviews.com/phones/huawei-nova-15-ultra,64.5,42.5,70.8,70.7,87.3,60,2026-01-06,
+257,TECNO CAMON 40 Premier 5G,Tecno,https://innoreviews.com/phones/tecno-camon-40-premier-5g,64.4,46.8,79.1,69.3,60,86.7,2025-03-03,
+258,ZTE Axon 60 Ultra,ZTE,https://innoreviews.com/phones/zte-axon-60-ultra,64.4,57.6,67,54.8,70.4,86.7,2024-07-25,
+259,Huawei nova 16,Huawei,https://innoreviews.com/phones/huawei-nova-16,64.1,42.5,69,61,83.2,86.7,2026-06-05,
+260,Samsung Galaxy S25,Samsung,https://innoreviews.com/phones/samsung-galaxy-s25,64.1,75.4,61.3,47.3,51.4,94.7,2025-02-07,799.99
+261,iPhone 16 Pro,Apple,https://innoreviews.com/phones/iphone-16-pro,64,69.7,59.9,59.3,51.8,89.3,2024-09-20,999
+262,OnePlus 15R,OnePlus,https://innoreviews.com/phones/oneplus-15r,64,63.3,68,45.9,79.8,62.7,2025-12-17,699.99
+263,Oppo Reno16,OPPO,https://innoreviews.com/phones/oppo-reno-16,64,41.3,67.2,70.3,77,86.7,2026-07-09,
+264,realme Neo7 SE,realme,https://innoreviews.com/phones/realme-neo-7-se,64,48.3,82,42.6,79.8,86.7,2025-02-25,
+265,OnePlus 13s,OnePlus,https://innoreviews.com/phones/oneplus-13s,63.9,68.5,53.6,54.7,69,78.7,2025-06-12,
+266,vivo X Fold3,vivo,https://innoreviews.com/phones/vivo-x-fold-3,63.9,49.6,72.5,63.6,65.7,86.7,2024-04-03,
+267,Asus ROG Phone 8,ASUS,https://innoreviews.com/phones/asus-rog-phone-8,63.8,65.9,69,56.1,65.3,60,2024-01-18,1099
+268,Google Pixel 9 Pro XL,Google,https://innoreviews.com/phones/google-pixel-9-pro-xl,63.8,50.8,65.3,71,59.3,94.7,2024-08-22,1099
+269,vivo V40 Pro,vivo,https://innoreviews.com/phones/vivo-v40-pro,63.8,40.6,72.8,67.4,74.7,86.7,2024-08-13,
+270,Meizu 21 PRO,Meizu,https://innoreviews.com/phones/meizu-21-pro,63.7,65.9,54.4,51.8,70.3,86.7,2024-02-29,
+271,Nothing Phone (4a) Pro,Nothing,https://innoreviews.com/phones/nothing-phone-4a-pro,63.7,45.1,85.2,57.6,71.5,73.3,2026-03-05,499
+272,realme GT 6,realme,https://innoreviews.com/phones/realme-gt-6,63.6,43.9,82.2,54.7,71.8,86.7,2024-06-20,
+273,vivo V60,vivo,https://innoreviews.com/phones/vivo-v60,63.6,43.5,72.2,60.5,76.9,86.7,2025-08-19,
+274,Huawei Pura 90 Pro,Huawei,https://innoreviews.com/phones/huawei-pura-90-pro,63.4,44.5,68.1,55.6,76.4,100,2026-08-01,
+275,Samsung Galaxy S26 FE,Samsung,https://innoreviews.com/phones/samsung-galaxy-s26-fe,63.4,66.1,53.6,46.5,70.5,94.7,2026-09-04,699.99
+276,HONOR Magic Vs3,Honor,https://innoreviews.com/phones/honor-magic-vs-3,63,57.6,60.9,57.2,67,86.7,2024-07-19,
+277,Samsung Galaxy S24+,Samsung,https://innoreviews.com/phones/samsung-galaxy-s24-plus,63,61.1,66.7,47.3,62.3,94.7,2024-01-31,999.99
+278,Asus ROG Phone 8 Pro,ASUS,https://innoreviews.com/phones/asus-rog-phone-8-pro,62.9,62.9,69,56.1,65.3,60,2024-01-18,1199
+279,vivo V70,vivo,https://innoreviews.com/phones/vivo-v70,62.9,43.4,76.7,60.5,76.9,70.7,2026-02-19,
+280,vivo V80,vivo,https://innoreviews.com/phones/vivo-v80,62.9,39.1,84,60.5,81.6,60,2026-10-13,
+281,Huawei Mate 70 Pro,Huawei,https://innoreviews.com/phones/huawei-mate-70-pro,62.8,44.8,59.3,61.2,83.2,86.7,2024-12-04,
+282,realme GT Neo6,realme,https://innoreviews.com/phones/realme-gt-neo-6,62.8,47,82.2,45.9,71.8,86.7,2024-05-09,
+283,Samsung Galaxy Z Fold 7,Samsung,https://innoreviews.com/phones/samsung-galaxy-z-fold-7,62.8,69.8,58.4,55.7,47.9,94.7,2025-07-25,1999.99
+284,Xiaomi 13 Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-13-pro,62.8,54.4,59.4,65.9,74.2,65.3,2023-02-26,1299
+285,Samsung Galaxy S23 Ultra,Samsung,https://innoreviews.com/phones/samsung-galaxy-s23-ultra,62.7,54.3,59.7,69.9,62.8,78.7,2023-02-17,1199.99
+286,Samsung Galaxy Z TriFold,Samsung,https://innoreviews.com/phones/samsung-galaxy-z-trifold,62.6,81.9,43.7,55.7,60.8,60,2025-12-12,2899
+287,Google Pixel 11 Pro Fold,Google,https://innoreviews.com/phones/google-pixel-11-pro-fold,62.5,68.6,62.4,50.6,49,94.7,2026-08-20,1899
+288,Huawei Pura 80 Ultra,Huawei,https://innoreviews.com/phones/huawei-pura-80-ultra,62.4,35.5,63.1,60.8,85.1,100,2025-06-26,
+289,realme 16 Pro+ 5G,realme,https://innoreviews.com/phones/realme-16-pro-plus-5g,62.4,29.9,88.3,70.2,79.8,57.3,2026-01-06,
+290,RedMagic 9S Pro,REDMAGIC,https://innoreviews.com/phones/redmagic-9s-pro,62.4,56.6,57.1,51.5,75.1,86.7,2024-07-05,649
+291,Doogee V Max 2 Pro,Doogee,https://innoreviews.com/phones/doogee-v-max-2-pro,62.3,49,65.7,42.9,85.9,86.7,2026-05-16,859
+292,HONOR X60 GT,Honor,https://innoreviews.com/phones/honor-x60-gt,62.3,51.4,75.2,42.6,73.3,86.7,2025-04-22,
+293,vivo T4 Ultra,vivo,https://innoreviews.com/phones/vivo-t4-ultra,62.3,52.9,75.5,56.6,67.5,65.3,2025-06-18,
+294,vivo V70 Elite,vivo,https://innoreviews.com/phones/vivo-v70-elite,62.3,41.5,76.7,60.5,76.9,70.7,2026-02-26,
+295,Asus Zenfone 11 Ultra,ASUS,https://innoreviews.com/phones/asus-zenfone-11-ultra,62.2,56.1,62.8,56.1,78.1,60,2024-04-14,899
+296,Motorola Edge 70 Fusion,Motorola,https://innoreviews.com/phones/motorola-edge-70-fusion,62.2,37.3,87.3,47,77.4,86.7,2026-02-23,
+297,Xiaomi 15T,Xiaomi,https://innoreviews.com/phones/xiaomi-15t,62.2,43.5,63.7,55.5,76.5,100,2025-09-24,
+298,realme GT 6T,realme,https://innoreviews.com/phones/realme-gt-6t,62.1,51.8,82.2,45.9,71.8,65.3,2024-05-29,
+299,Sony Xperia 1 VII,Sony,https://innoreviews.com/phones/sony-xperia-1-vii,62.1,72.6,50,63.5,49.1,78.7,2025-06-04,
+300,Blackview XPLORE 2 Satellite,Blackview,https://innoreviews.com/phones/blackview-xplore-2-satellite,62,49,64.1,49.8,85.9,73.3,2025-11-28,
+301,HONOR 600,Honor,https://innoreviews.com/phones/honor-600,62,30.7,80,59.4,79.8,89.3,2026-04-30,
+302,Huawei Mate 70 RS Ultimate Design,Huawei,https://innoreviews.com/phones/huawei-mate-70-rs,62,35.5,67,61.2,85.1,86.7,2024-12-04,
+303,Huawei Pura 70 Ultra,Huawei,https://innoreviews.com/phones/huawei-pura-70-ultra,62,44.1,59.7,60.4,80.3,86.7,2024-04-18,
+304,OnePlus Nord 6,OnePlus,https://innoreviews.com/phones/oneplus-nord-6,62,61.7,68,45.9,79.8,46.7,2026-04-07,
+305,Google Pixel 11,Google,https://innoreviews.com/phones/pixel-11,61.9,66.4,60.8,51.2,50.7,94.7,2026-08-20,899
+306,Ulefone Armor 29 Ultra,Ulefone,https://innoreviews.com/phones/ulefone-armor-29-ultra,61.9,66,48.1,46.8,85.9,60,2025-08-18,849.99
+307,vivo S20,vivo,https://innoreviews.com/phones/vivo-s20,61.8,39.5,79.8,49.8,76.9,86.7,2024-12-06,
+308,iPhone Air,Apple,https://innoreviews.com/phones/iphone-air,61.6,76.8,64.7,44.7,46.9,73.3,2025-09-19,999
+309,OPPO K13 Turbo Pro,OPPO,https://innoreviews.com/phones/oppo-k13-turbo-pro,61.6,64,59.6,42.6,79.8,60,2025-07-25,
+310,realme 15 5G,realme,https://innoreviews.com/phones/realme-15-5g,61.6,35.6,88.3,49.8,79.8,73.3,2025-07-24,
+311,Ulefone Armor 28 Ultra,Ulefone,https://innoreviews.com/phones/ulefone-armor-28-ultra,61.6,55.2,53.7,46.8,94.7,60,2025-03-17,999.99
+312,vivo S19 Pro,vivo,https://innoreviews.com/phones/vivo-s19-pro,61.6,43,75.6,58.5,65.7,86.7,2024-06-07,
+313,Huawei Pura 80 Pro,Huawei,https://innoreviews.com/phones/huawei-pura-80-pro,61.5,32,63.1,61.2,85.1,100,2025-06-14,
+314,Huawei Pura 80 Pro+,Huawei,https://innoreviews.com/phones/huawei-pura-80-pro-plus,61.5,35.5,64.5,61.2,85.1,86.7,2025-06-14,
+315,iQOO Z9 (China),iQOO,https://innoreviews.com/phones/iqoo-z9-china,61.4,53.5,82.1,30.7,70.4,86.7,2024-04-24,
+316,Blackview XPLORE 2,Blackview,https://innoreviews.com/phones/blackview-xplore-2,61.2,49,64.1,49.8,85.9,65.3,2025-09-25,
+317,Xiaomi MIX Fold 4,Xiaomi,https://innoreviews.com/phones/xiaomi-mix-fold-4,61.2,54.4,60.5,52.1,68.1,86.7,2024-07-19,
+318,Infinix GT 50 Pro,Infinix,https://innoreviews.com/phones/infinix-gt-50-pro,61,52,80.7,41.9,71.9,65.3,2026-04-24,
+319,realme 15 Pro 5G,realme,https://innoreviews.com/phones/realme-15-pro-5g,60.9,27.4,88.3,58.6,79.8,73.3,2025-07-24,
+320,iQOO Z11 5G (India),iQOO,https://innoreviews.com/phones/iqoo-z11-india,60.8,56.6,73.8,45.9,70.9,57.3,2026-08-25,
+321,Meizu 21 Note,Meizu,https://innoreviews.com/phones/meizu-21-note,60.8,46.2,84.9,43.6,62.9,86.7,2024-05-20,
+322,Samsung Galaxy Z Fold Special Edition,Samsung,https://innoreviews.com/phones/samsung-galaxy-z-fold-special-edition,60.8,65.9,58.8,55.7,40.7,100,2024-10-25,
+323,Vivo T5 5G,vivo,https://innoreviews.com/phones/vivo-t5-5g,60.8,56.6,73.7,45.9,70.9,57.3,2026-09-09,
+324,Huawei Mate X7,Huawei,https://innoreviews.com/phones/huawei-mate-x7,60.7,49.8,59.2,59.3,73.4,73.3,2025-11-26,
+325,POCO F6 Pro,Xiaomi,https://innoreviews.com/phones/poco-f6-pro,60.7,56.2,73.5,42.6,70.4,65.3,2024-05-23,499
+326,Xiaomi 13 Ultra,Xiaomi,https://innoreviews.com/phones/xiaomi-13-ultra,60.7,43.7,64.2,69.5,71.6,65.3,2023-04-21,1299
+327,Google Pixel 9 Pro,Google,https://innoreviews.com/phones/google-pixel-9-pro,60.6,44.6,63.9,71,54,94.7,2024-09-04,999
+328,realme 16 Pro 5G,realme,https://innoreviews.com/phones/realme-16-pro-5g,60.6,35.6,87.8,58.5,79.8,46.7,2026-01-06,
+329,iQOO Neo7 SE,iQOO,https://innoreviews.com/phones/iqoo-neo-7-se,60.5,62.3,54.2,44.1,67.1,86.7,2022-12-08,
+330,HONOR X70,Honor,https://innoreviews.com/phones/honor-x70,60.4,30.4,78.1,40.9,94,86.7,2025-07-15,
+331,HUAWEI Enjoy 100 Pro Max,Huawei,https://innoreviews.com/phones/huawei-enjoy-100-pro-max,60.4,,82.9,29,69.5,60,2026-10-31,
+332,Huawei Mate 70 Pro+,Huawei,https://innoreviews.com/phones/huawei-mate-70-pro-plus,60.4,35.5,59.3,61.2,85.1,86.7,2024-12-04,
+333,Huawei nova 14 Ultra,Huawei,https://innoreviews.com/phones/huawei-nova-14-ultra,60.3,30.7,80.1,62.9,69.1,86.7,2025-05-23,
+334,OnePlus Ace 2 Pro,OnePlus,https://innoreviews.com/phones/oneplus-ace-2-pro,60.3,61.1,56.6,42.6,67.1,86.7,2023-08-23,
+335,Samsung Galaxy S25 FE,Samsung,https://innoreviews.com/phones/galaxy-s25-fe-5g,60.2,65.4,52.2,46.5,54.2,100,2025-09-04,649
+336,HONOR 200 Pro,Honor,https://innoreviews.com/phones/honor-200-pro,60.2,38.5,68.5,60.3,77.9,73.3,2024-06-12,
+337,Huawei nova 16s,Huawei,https://innoreviews.com/phones/huawei-nova-16s,60.2,30.7,79.3,49.2,83.2,86.7,2026-09-02,
+338,POCO F7,Xiaomi,https://innoreviews.com/phones/poco-f7,60.2,61.1,53.5,43.4,76.9,70.7,2025-06-24,399
+339,iPhone 15 Pro Max,Apple,https://innoreviews.com/phones/iphone-15-pro-max,60.1,60.4,59,51.7,54.7,89.3,2023-09-22,1199
+340,Huawei nova 15 Pro,Huawei,https://innoreviews.com/phones/huawei-nova-15-pro,59.9,42.5,70.8,56.3,78.5,60,2025-12-27,
+341,Huawei Pura X Max,Huawei,https://innoreviews.com/phones/huawei-pura-x-max,59.8,43.8,60.1,53.5,69.8,100,2026-04-25,
+342,vivo V40,vivo,https://innoreviews.com/phones/vivo-v40,59.8,26.1,73,58.6,78.4,100,2024-07-03,
+343,Blackview XPLORE 2 Projector,Blackview,https://innoreviews.com/phones/blackview-xplore-2-projector,59.6,49,64.1,49.8,85.9,49.3,2025-10-01,
+344,iPhone 16 Plus,Apple,https://innoreviews.com/phones/iphone-16-plus,59.6,66.8,42.1,42.3,63.3,100,2024-09-20,899
+345,POCO X7 Pro,Xiaomi,https://innoreviews.com/phones/poco-x7-pro,59.6,53.7,64.8,43.4,76.6,65.3,2025-01-09,349
+346,OnePlus Nord CE5,OnePlus,https://innoreviews.com/phones/oneplus-nord-ce5,59.5,64,55.8,42.6,79.8,46.7,2025-07-08,
+347,OnePlus Ace 5 Racing Edition,OnePlus,https://innoreviews.com/phones/oneplus-ace-5-racing,59.4,59.7,55.1,42.6,79.8,60,2025-05-27,
+348,Google Pixel 10,Google,https://innoreviews.com/phones/google-pixel-10,59.3,55.6,59,51.2,55.9,94.7,2025-08-28,799
+349,Huawei Mate 80,Huawei,https://innoreviews.com/phones/huawei-mate-80,59.3,35.5,66.9,59.1,74,86.7,2025-11-28,
+350,RedMagic 10 Air,REDMAGIC,https://innoreviews.com/phones/redmagic-10-air,59.3,56.5,57.1,51.5,70.4,65.3,2025-04-23,499
+351,REDMI Note 17 Pro 5G,Redmi,https://innoreviews.com/phones/redmi-note-17-pro-5g,59.1,33.7,66.5,42.6,85.6,100,2026-08-28,400
+352,Huawei Pura 80,Huawei,https://innoreviews.com/phones/huawei-pura-80,59,42.5,61.7,53.4,72.6,86.7,2025-07-30,
+353,Sharp AQUOS R10,Sharp,https://innoreviews.com/phones/sharp-aquos-r10,59,51.8,72.9,58.7,49.1,73.3,2025-07-10,
+354,OnePlus Nord 5,OnePlus,https://innoreviews.com/phones/oneplus-nord-5,58.9,43.1,66.8,49.8,78,70.7,2025-07-08,
+355,vivo X80,vivo,https://innoreviews.com/phones/vivo-x80,58.9,61.5,52.1,50.3,56.3,86.7,2022-04-29,
+356,Huawei Pura 70 Pro+,Huawei,https://innoreviews.com/phones/huawei-pura-70-pro-plus,58.8,37.3,61.4,54.4,78.9,86.7,2024-04-22,
+357,Doogee V50,Doogee,https://innoreviews.com/phones/doogee-v50,58.6,49,65.7,46.8,77,60,2026-06-23,569
+358,Doogee V50 Pro,Doogee,https://innoreviews.com/phones/doogee-v50-pro,58.6,49,65.7,46.8,77,60,2026-06-01,669
+359,OPPO Reno15 (Global),OPPO,https://innoreviews.com/phones/oppo-reno-15-global,58.6,41.3,57.6,61.4,75.1,73.3,2026-01-02,
+360,iQOO Z11S,iQOO,https://innoreviews.com/phones/iqoo-z11s,58.5,56.6,64.5,29,70.9,86.7,2026-08-18,
+361,REDMI Note 15 Pro+ 5G,Redmi,https://innoreviews.com/phones/redmi-note-15-pro-plus-5g,58.5,37.4,63.7,54.7,78.5,78.7,2025-12-12,
+362,Redmi Turbo 3,Redmi,https://innoreviews.com/phones/redmi-turbo-3,58.5,56.5,58.2,43.4,62.8,86.7,2024-04-10,
+363,Samsung Galaxy S22 Ultra,Samsung,https://innoreviews.com/phones/samsung-galaxy-s22-ultra,58.5,45.9,57.1,72,55.1,78.7,2022-02-25,1199
+364,Motorola Edge 70 Plus,Motorola,https://innoreviews.com/phones/motorola-edge-70-plus,58.4,33.4,83.9,54.7,66.6,73.3,2026-09-03,
+365,Samsung Galaxy Z Fold 6,Samsung,https://innoreviews.com/phones/samsung-galaxy-z-fold-6,58.4,60.9,58.6,46.9,47.9,94.7,2024-07-24,1899.99
+366,HONOR X80i,Honor,https://innoreviews.com/phones/honor-x80i,58.3,46.7,77.8,29,71.3,86.7,2026-04-10,
+367,Xiaomi MIX Flip,Xiaomi,https://innoreviews.com/phones/xiaomi-mix-flip,58.3,49.2,63.1,54.7,56.3,86.7,2024-07-19,
+368,Samsung Galaxy S24,Samsung,https://innoreviews.com/phones/samsung-galaxy-s24,58.2,58,60.7,47.3,48.4,94.7,2024-01-31,799.99
+369,OnePlus 12R,OnePlus,https://innoreviews.com/phones/oneplus-12r,58.1,46.9,72.3,42.6,72.5,65.3,2024-01-23,499.99
+370,REDMI Note 17 Pro Max 5G,Redmi,https://innoreviews.com/phones/redmi-note-17-pro-max-5g,58.1,25.6,66.5,45.9,89.4,100,2026-08-28,500
+371,Motorola Razr+ (2026),Motorola,https://innoreviews.com/phones/motorola-razr-plus-2026,58,40.5,74,54.8,50.4,100,2026-05-21,1099.99
+372,POCO F7 Pro,Xiaomi,https://innoreviews.com/phones/poco-f7-pro,58,47.1,68.5,43.4,72.2,70.7,2025-03-27,499
+373,Xiaomi 12 Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-12-pro,58,43.2,56.7,63.6,72.1,65.3,2022-03-15,999
+374,vivo Y600 Turbo,vivo,https://innoreviews.com/phones/vivo-y600-turbo,57.9,37.3,79.6,29,81.6,86.7,2026-05-27,
+375,Xiaomi 13T Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-13t-pro,57.9,43,65.7,53,67.1,78.7,2023-09-26,
+376,HONOR 300,Honor,https://innoreviews.com/phones/honor-300,57.8,39.5,68.4,50.6,67.2,86.7,2024-12-06,
+377,Asus ROG Phone 9 FE,ASUS,https://innoreviews.com/phones/asus-rog-phone-9-fe,57.7,52.2,68.1,47,65.3,60,2025-02-05,
+378,Infinix NOTE 50 Pro+ 5G,Infinix,https://innoreviews.com/phones/infinix-note-50-pro-plus-5g,57.7,46.8,60.9,52.7,75.1,60,2025-03-20,
+379,Nothing Phone (4a),Nothing,https://innoreviews.com/phones/nothing-phone-4a,57.6,40.4,69.8,57.6,67.4,65.3,2026-03-05,
+380,OSCAL PILOT 8,Oscal,https://innoreviews.com/phones/oscal-pilot-8,57.6,57.3,54.9,42.8,74.3,60,2026-08-10,
+381,realme P4 Pro 5G,realme,https://innoreviews.com/phones/realme-p4-pro-5g,57.6,27.5,88.3,49.8,79.8,57.3,2025-08-20,
+382,Redmi K50,Xiaomi,https://innoreviews.com/phones/redmi-k50,57.6,55.8,54.9,43.2,63.1,86.7,2022-03-22,
+383,REDMI Note 15 Pro 5G,Redmi,https://innoreviews.com/phones/redmi-note-15-pro-5g,57.6,35.5,65.3,52.2,67.3,100,2025-12-12,
+384,Xiaomi Mi 11 Ultra,Xiaomi,https://innoreviews.com/phones/xiaomi-mi-11-ultra,57.6,40.8,57.6,66.4,70.2,65.3,2021-04-02,1199
+385,Google Pixel 10a,Google,https://innoreviews.com/phones/google-pixel-10a,57.5,47.9,57.8,42.7,68,94.7,2026-03-05,499
+386,HONOR Power,Honor,https://innoreviews.com/phones/honor-power,57.5,37.3,68.5,42.6,77,86.7,2025-04-18,
+387,vivo Y600 Pro,vivo,https://innoreviews.com/phones/vivo-y600-pro,57.5,36.5,73.7,34.1,81.6,86.7,2026-04-30,
+388,Honor Magic V Flip,Honor,https://innoreviews.com/phones/honor-magic-v-flip,57.4,51.4,59.6,50.6,56.3,86.7,2024-06-13,
+389,Huawei Pura 70 Pro,Huawei,https://innoreviews.com/phones/huawei-pura-70-pro,57.4,33.7,59.7,54.4,78.9,86.7,2024-04-18,
+390,OPPO Reno16 F 5G,OPPO,https://innoreviews.com/phones/oppo-reno-16-f,57.3,35.6,55,61.4,79.8,73.3,2026-07-13,
+391,OPPO Reno13 Pro,OPPO,https://innoreviews.com/phones/oppo-reno-13-pro,57.2,32.4,57.5,61.4,68.6,100,2024-11-25,
+392,Xiaomi 14 CIVI,Xiaomi,https://innoreviews.com/phones/xiaomi-14-civi,57.2,53.6,61.6,55.5,55.6,65.3,2024-06-20,
+393,Google Pixel 10 Pro Fold,Google,https://innoreviews.com/phones/google-pixel-10-pro-fold,57.1,53.9,57.8,50.6,49.2,94.7,2025-10-09,1799
+394,HONOR Magic V3,Honor,https://innoreviews.com/phones/honor-magic-v3,57.1,37.8,51.4,61.9,68.4,94.7,2024-07-12,
+395,Honor X80 Pro Max,Honor,https://innoreviews.com/phones/honor-x80-pro-max,57.1,26.6,79.6,40.9,81.6,86.7,2026-06-22,
+396,Huawei Mate X6,Huawei,https://innoreviews.com/phones/huawei-mate-x6,57.1,41.1,52.3,60.2,68,86.7,2024-12-06,
+397,vivo S19,vivo,https://innoreviews.com/phones/vivo-s19,57.1,39.5,76,49.8,70.4,60,2024-06-07,
+398,HONOR X9e Pro,Honor,https://innoreviews.com/phones/honor-x9e-pro,57,23.1,79.6,47.4,79.8,86.7,2026-10-09,
+399,Samsung Galaxy Z Flip 7,Samsung,https://innoreviews.com/phones/samsung-galaxy-z-flip-7,57,59.1,57.5,44.1,47.3,94.7,2025-07-25,1099.99
+400,Blackview BL9000 Pro,Blackview,https://innoreviews.com/phones/blackview-bl9000-pro,56.9,36,50.2,50.8,85.9,86.7,2024-05-06,
+401,iPhone 14 Pro Max,Apple,https://innoreviews.com/phones/iphone-14-pro-max,56.9,53.8,57.6,47.7,54,89.3,2022-09-16,1099
+402,OPPO Find X5 Pro,OPPO,https://innoreviews.com/phones/oppo-find-x5-pro,56.9,45.4,55.5,58.6,69.8,65.3,2022-03-14,1299
+403,OPPO Reno14,OPPO,https://innoreviews.com/phones/oppo-reno-14,56.9,30,57.6,61.4,70.4,100,2025-05-15,
+404,Samsung Galaxy S24 FE,Samsung,https://innoreviews.com/phones/samsung-galaxy-s24-fe,56.9,57,52.9,46.1,52.6,94.7,2024-10-03,649.99
+405,vivo V50,vivo,https://innoreviews.com/phones/vivo-v50,56.9,37.3,68.8,58.6,72.2,57.3,2025-02-25,
+406,Infinix GT 20 Pro,Infinix,https://innoreviews.com/phones/infinix-gt-20-pro,56.8,59.2,61.7,50.8,52.5,60,2024-04-28,
+407,OPPO K13 Turbo,OPPO,https://innoreviews.com/phones/oppo-k13-turbo,56.8,55.8,59.6,30.7,79.8,60,2025-07-25,
+408,TECNO CAMON 30 Pro 5G,Tecno,https://innoreviews.com/phones/tecno-camon-30-pro-5g,56.8,38.2,72.2,58.6,59,73.3,2024-04-02,
+409,Doogee S300 Pro,Doogee,https://innoreviews.com/phones/doogee-s300-pro,56.7,49,60.3,42.9,77,60,2026-05-06,759
+410,Doogee S300 Plus,Doogee,https://innoreviews.com/phones/doogee-s300-plus,56.6,46.8,50.2,46.8,85.9,60,2026-04-27,859
+411,Meizu Note 22 Pro 5G,Meizu,https://innoreviews.com/phones/meizu-note-22-pro,56.6,37.9,81.7,29,72.3,86.7,2025-05-20,
+412,realme 14 Pro+ 5G,realme,https://innoreviews.com/phones/realme-14-pro-plus-5g,56.6,35.6,59.2,56.6,70.4,86.7,2025-01-16,
+413,Google Pixel 8 Pro,Google,https://innoreviews.com/phones/google-pixel-8-pro,56.5,37.4,60.6,64.4,54.3,94.7,2023-10-12,999
+414,iPhone 15 Pro,Apple,https://innoreviews.com/phones/iphone-15-pro,56.5,60.9,57.6,47.7,41.2,89.3,2023-09-22,999
+415,vivo Y200 GT,vivo,https://innoreviews.com/phones/vivo-y200-gt,56.5,37.3,82.1,30.7,70.4,86.7,2024-05-24,
+416,iPhone 17e,Apple,https://innoreviews.com/phones/iphone-17e,56.4,76.9,43.8,44.9,28,100,2026-03-11,599
+417,REDMI Note 17 Pro,Redmi,https://innoreviews.com/phones/redmi-note-17-pro,56.4,51.1,66.5,29,77.2,65.3,2026-07-14,
+418,TECNO POVA 8 Pro 5G,Tecno,https://innoreviews.com/phones/tecno-pova-8-pro-5g,56.4,32.9,80.7,41.9,66.6,86.7,2026-08-18,
+419,vivo T3 Ultra,vivo,https://innoreviews.com/phones/vivo-t3-ultra,56.4,45.1,73.1,49.8,65.7,52,2024-09-19,
+420,Google Pixel 9,Google,https://innoreviews.com/phones/google-pixel-9,56.3,47.2,58.1,51.8,53.3,94.7,2024-08-22,799
+421,Huawei Mate 70,Huawei,https://innoreviews.com/phones/huawei-mate-70,56.3,33.7,58.5,59.1,69.8,86.7,2024-12-04,
+422,iPhone 16,Apple,https://innoreviews.com/phones/iphone-16,56.3,70.1,40.7,44.3,47,89.3,2024-09-20,799
+423,Samsung Galaxy S20 Ultra,Samsung,https://innoreviews.com/phones/samsung-galaxy-s20-ultra,56.3,46.7,54,65.9,55.1,73.3,2020-03-06,1399
+424,Motorola Razr 50 Ultra,Motorola,https://innoreviews.com/phones/motorola-razr-50-ultra,56.2,38.9,73.9,54.7,57.2,73.3,2024-06-25,999.99
+425,nubia Z60S Pro,nubia,https://innoreviews.com/phones/nubia-z60s-pro,56.2,46.7,50.4,55.4,62,86.7,2024-07-26,569
+426,HONOR Magic8 Lite,Honor,https://innoreviews.com/phones/honor-magic-8-lite,56.1,22.2,78.1,47.4,77,89.3,2025-12-08,
+427,POCO X8,Xiaomi,https://innoreviews.com/phones/poco-x8,56,33.7,66.5,42.6,77.2,86.7,2026-09-11,
+428,Huawei nova 14 Pro,Huawei,https://innoreviews.com/phones/huawei-nova-14-pro,55.8,30.7,65.6,55.2,69.1,86.7,2025-05-23,
+429,POCO M8 Pro 5G,Xiaomi,https://innoreviews.com/phones/poco-m8-pro-5g,55.8,37,63.7,45.9,78.5,70.7,2026-01-08,299
+430,Huawei nova 13 Pro,Huawei,https://innoreviews.com/phones/huawei-nova-13-pro,55.7,33.3,65.8,55.2,64.3,86.7,2024-10-25,
+431,Infinix NOTE 60,Infinix,https://innoreviews.com/phones/infinix-note-60,55.7,33.7,77.3,41.9,71.9,73.3,2026-03-04,229
+432,TECNO CAMON 40 Pro 5G,Tecno,https://innoreviews.com/phones/tecno-camon-40-pro-5g,55.7,35.6,77.8,49.8,54.3,86.7,2025-03-03,
+433,TECNO CAMON 50 Ultra 5G,Tecno,https://innoreviews.com/phones/tecno-camon-50-ultra-5g,55.7,25.9,75.9,60.5,66.6,73.3,2026-04-18,
+434,OnePlus Turbo 6V,OnePlus,https://innoreviews.com/phones/oneplus-turbo-6v,55.6,37.3,66.7,42.6,79.8,65.3,2026-01-09,
+435,vivo T4 Pro,vivo,https://innoreviews.com/phones/vivo-t4-pro,55.6,28.2,70.8,56.6,76.9,62.7,2025-08-26,
+436,Huawei nova 12 Ultra,Huawei,https://innoreviews.com/phones/huawei-nova-12-ultra,55.5,46.7,65.8,37.9,60.6,86.7,2024-01-12,
+437,vivo T5 Pro 5G,vivo,https://innoreviews.com/phones/vivo-t5-pro-5g,55.5,26.2,82,45.9,81.6,57.3,2026-04-21,
+438,Motorola Edge (2026),Motorola,https://innoreviews.com/phones/motorola-edge-2026,55.4,28.9,76.7,63.4,59.4,68,2026-06-11,599.99
+439,Realme P4s 5G,realme,https://innoreviews.com/phones/realme-p4s-5g,55.4,30.9,84,43.5,79.8,46.7,2026-09-03,
+440,vivo V60e,vivo,https://innoreviews.com/phones/vivo-v60e,55.4,25.3,70.8,58.5,76.9,65.3,2025-10-10,
+441,Xiaomi 13T,Xiaomi,https://innoreviews.com/phones/xiaomi-13t,55.4,39.5,66.8,53,58.4,78.7,2023-09-26,649
+442,TECNO PHANTOM V Fold2 5G,Tecno,https://innoreviews.com/phones/tecno-phantom-v-fold2-5g,55.3,44.5,59.5,63.6,68.7,36,2024-09-13,
+443,Ulefone Armor 28 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-28-pro,55.3,37.9,48.1,46.8,94.7,60,2025-05-12,
+444,vivo Y600s Pro,vivo,https://innoreviews.com/phones/vivo-y600s-pro,55.3,34.3,65.9,34.1,81.6,86.7,2026-10-09,
+445,OnePlus Nord 4,OnePlus,https://innoreviews.com/phones/oneplus-nord-4,55.2,43.2,58.8,42.6,74.6,70.7,2024-07-16,449
+446,OnePlus Turbo 6X,OnePlus,https://innoreviews.com/phones/oneplus-turbo-6x,55.2,52.8,53.3,29,71.3,86.7,2026-06-15,
+447,POCO F6,Xiaomi,https://innoreviews.com/phones/poco-f6,55.2,52.7,58.2,43.4,62.8,65.3,2024-05-23,379
+448,Sony Xperia 1 VI,Sony,https://innoreviews.com/phones/sony-xperia-1-vi,55.2,55.2,51.4,55.8,49.1,73.3,2024-06-03,
+449,vivo Y500 Pro,vivo,https://innoreviews.com/phones/vivo-y500-pro,55.2,32.9,60.6,54.7,81.6,60,2025-11-14,
+450,Xiaomi 13,Xiaomi,https://innoreviews.com/phones/xiaomi-13,55.2,50.6,52.8,52,62.5,65.3,2023-02-26,899
+451,HONOR 600 Lite,Honor,https://innoreviews.com/phones/honor-600-lite,55.1,33.8,77.8,35.6,66.8,89.3,2026-03-05,
+452,Infinix GT 30 Pro,Infinix,https://innoreviews.com/phones/infinix-gt-30-pro,55.1,44.4,81.7,34.9,62.5,60,2025-05-21,
+453,Motorola Edge 60,Motorola,https://innoreviews.com/phones/motorola-edge-60,55.1,25.3,77.1,63.4,60.5,73.3,2025-04-25,
+454,Redmi Note 14 Pro+,Xiaomi,https://innoreviews.com/phones/redmi-note-14-pro-plus,55.1,36.7,63.7,53.1,71,65.3,2024-09-26,399
+455,vivo V70 FE,vivo,https://innoreviews.com/phones/vivo-v70-fe,55,25.3,58.6,54.7,88.4,70.7,2026-03-17,
+456,HONOR X70 Pro Max,Honor,https://innoreviews.com/phones/honor-x70-pro-max,54.9,28.2,78.1,29,81.6,86.7,2026-06-15,
+457,Samsung Galaxy A57 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a57,54.9,56.6,65.7,42.6,52.5,57.3,2026-04-10,549.99
+458,iPhone 16e,Apple,https://innoreviews.com/phones/iphone-16e,54.8,68.1,35.5,43.4,48.5,89.3,2025-02-28,599
+459,Google Pixel 9a,Google,https://innoreviews.com/phones/google-pixel-9a,54.7,47.4,55.8,42.7,56.3,94.7,2025-04-10,499
+460,OPPO K15,OPPO,https://innoreviews.com/phones/oppo-k15,54.7,25.3,53.6,58.6,79.8,86.7,2026-07-24,
+461,realme P3 Ultra 5G,realme,https://innoreviews.com/phones/realme-p3-ultra-5g,54.5,30.6,59.2,42.6,81.4,86.7,2025-03-19,
+462,iQOO Z10,iQOO,https://innoreviews.com/phones/iqoo-z10,54.3,35.6,72.3,45.9,81.6,36,2025-04-16,
+463,Sharp AQUOS R9,Sharp,https://innoreviews.com/phones/sharp-aquos-r9,54.3,40.5,66.1,58.7,49.1,73.3,2024-07-12,
+464,Huawei Mate XTs Ultimate Design,Huawei,https://innoreviews.com/phones/huawei-mate-xts,54.2,35.5,43.5,58,72.6,86.7,2025-09-12,
+465,nubia Neo 5 GT,nubia,https://innoreviews.com/phones/nubia-neo-5-gt,54.2,25.8,79.3,30.7,72.4,100,2026-03-28,
+466,vivo T4 5G,vivo,https://innoreviews.com/phones/vivo-t4-5g,54.2,35.6,72.2,45.9,81.6,36,2025-04-22,
+467,POCO F4,POCO,https://innoreviews.com/phones/poco-f4,54.1,53.1,48.8,45,53.7,86.7,2022-06-27,
+468,Motorola Edge 50 Pro,Motorola,https://innoreviews.com/phones/motorola-edge-50-pro,54,25.8,66.3,55.6,72.9,73.3,2024-04-08,
+469,TCL P80 Ultra,TCL,https://innoreviews.com/phones/tcl-p80-ultra,54,30.6,67.9,56.6,60,78.7,2026-09-03,
+470,realme P4 Power 5G,realme,https://innoreviews.com/phones/realme-p4-power-5g,53.9,25.3,88.3,42.6,79.8,41.3,2026-01-29,
+471,Samsung Galaxy S21 Ultra,Samsung,https://innoreviews.com/phones/samsung-galaxy-s21-ultra,53.9,37.2,56.3,72,46.4,78.7,2021-01-29,1199
+472,OPPO Reno13,OPPO,https://innoreviews.com/phones/oppo-reno-13,53.8,29.9,57.6,49.8,66.7,100,2024-11-25,
+473,Redmi K40S,Xiaomi,https://innoreviews.com/phones/redmi-k40s,53.8,53.5,48.8,43.2,53.7,86.7,2022-03-17,
+474,realme Narzo 80 Pro 5G,realme,https://innoreviews.com/phones/realme-narzo-80-pro-5g,53.7,32.9,69.4,42.6,70.4,73.3,2025-04-09,
+475,Honor X9c,Honor,https://innoreviews.com/phones/honor-x9c,53.6,33.3,64.5,47.4,73.2,65.3,2024-11-15,399
+476,Huawei Pura X,Huawei,https://innoreviews.com/phones/huawei-pura-x,53.6,35.5,55.8,53.2,62.6,86.7,2025-03-30,
+477,Nothing Phone (3a) Pro,Nothing,https://innoreviews.com/phones/nothing-phone-3a-pro,53.6,35.3,58.8,60.5,59.2,73.3,2025-03-11,459
+478,vivo S15,vivo,https://innoreviews.com/phones/vivo-s15,53.6,55.8,53.2,47.5,53.5,60,2022-05-27,
+479,Huawei Mate XT Ultimate Design,Huawei,https://innoreviews.com/phones/huawei-mate-xt,53.5,37.3,43.6,52.1,72.6,86.7,2024-09-20,
+480,OPPO F31 Pro+ 5G,OPPO,https://innoreviews.com/phones/oppo-f31-pro-plus,53.5,37.3,59.6,45.9,79.8,52,2025-09-19,
+481,TECNO CAMON 30 Premier 5G,Tecno,https://innoreviews.com/phones/tecno-camon-30-premier-5g,53.5,38.2,51.7,69.3,59,60,2024-04-17,
+482,TECNO PHANTOM V Flip2 5G,Tecno,https://innoreviews.com/phones/tecno-phantom-v-flip2-5g,53.5,33.8,62.1,54.8,56.4,86.7,2024-09-13,
+483,vivo V30 Pro,vivo,https://innoreviews.com/phones/vivo-v30-pro,53.5,27.6,63.2,67.4,70.8,49.3,2024-03-14,
+484,Honor 200,Honor,https://innoreviews.com/phones/honor-200,53.4,26.6,52,60.3,77.9,73.3,2024-06-12,499
+485,Huawei nova 16z,Huawei,https://innoreviews.com/phones/huawei-nova-16z,53.4,30.7,60.2,43.4,73.8,86.7,2026-06-05,
+486,OUKITEL WP100 Titan,Oukitel,https://innoreviews.com/phones/oukitel-wp100-titan,53.4,37.9,60.3,42.9,77,60,2025-03-26,
+487,Redmi Note 13 Pro+,Xiaomi,https://innoreviews.com/phones/redmi-note-13-pro-plus,53.4,37.2,56.8,51.3,70.4,65.3,2023-09-21,399
+488,vivo X60 (China),vivo,https://innoreviews.com/phones/vivo-x60,53.3,51.4,67.5,50.5,41.3,60,2021-01-08,
+489,Xiaomi 10S,Xiaomi,https://innoreviews.com/phones/xiaomi-10s,53.3,53.6,42.6,49.3,51.1,86.7,2021-03-12,
+490,Doogee V40 Pro,Doogee,https://innoreviews.com/phones/doogee-v40-pro,53.2,37.9,65.7,46.8,66.7,60,2024-10-25,599
+491,OPPO Reno15 F 5G,OPPO,https://innoreviews.com/phones/oppo-reno-15-f,53.2,25.3,55,49.8,79.8,86.7,2026-01-09,
+492,Samsung Galaxy S23+,Samsung,https://innoreviews.com/phones/samsung-galaxy-s23-plus,53.2,51.3,50.3,47.3,52.3,78.7,2023-02-17,999.99
+493,TECNO CAMON Slim 5G,Tecno,https://innoreviews.com/phones/tecno-camon-slim-5g,53.2,34.3,74.2,45.9,61.9,65.3,2026-09-07,
+494,Blackview BL9000,Blackview,https://innoreviews.com/phones/blackview-bl9000,53.1,27.4,44.2,50.8,85.9,86.7,2024-01-17,
+495,OPPO F35 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-f35-pro-5g,53.1,21.8,66.8,49.8,79.8,73.3,2026-10-11,
+496,OPPO Reno16 FS 5G,OPPO,https://innoreviews.com/phones/oppo-reno-16-fs,53.1,21.8,55,61.4,66.6,100,2026-07-01,
+497,POCO M7 Pro 5G,Xiaomi,https://innoreviews.com/phones/poco-m7-pro-5g,53.1,44.6,58.1,43.4,53.5,86.7,2024-12-20,
+498,POCO X8 Power,Xiaomi,https://innoreviews.com/phones/poco-x8-power,53.1,23.1,66.5,45.9,83.2,70.7,2026-09-11,
+499,Samsung Galaxy Z Flip 6,Samsung,https://innoreviews.com/phones/samsung-galaxy-z-flip-6,53.1,47.9,56.9,44.1,45.5,94.7,2024-07-24,1099.99
+500,realme P4 5G,realme,https://innoreviews.com/phones/realme-p4-5g,52.9,30.6,79.3,30.7,79.8,57.3,2025-08-20,
+501,Huawei P60 Pro,Huawei,https://innoreviews.com/phones/huawei-p60-pro,52.8,33.7,65.2,54.3,69.5,49.3,2023-03-23,1199
+502,Huawei Pura 70,Huawei,https://innoreviews.com/phones/huawei-pura-70,52.8,28.4,59.7,52.4,66,86.7,2024-04-22,
+503,Samsung Galaxy S23,Samsung,https://innoreviews.com/phones/samsung-galaxy-s23,52.8,50.8,53.3,47.3,47.9,78.7,2023-02-17,799.99
+504,TECNO POVA 7 Pro 5G,Tecno,https://innoreviews.com/phones/tecno-pova-7-pro-5g,52.8,35.6,81.7,31.6,67.2,60,2025-07-10,
+505,vivo V70 Lite 5G,vivo,https://innoreviews.com/phones/vivo-v70-lite-5g,52.8,32.9,60.4,34.1,76.9,86.7,2026-06-05,
+506,TECNO CAMON 50 Pro,Tecno,https://innoreviews.com/phones/tecno-camon-50-pro,52.7,28.6,75.9,56.6,63.3,49.3,2026-02-17,
+507,Ulefone Armor 29 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-29-pro,52.7,35.1,48.1,46.8,85.9,60,2025-09-15,459
+508,vivo Y100t,vivo,https://innoreviews.com/phones/vivo-y100t,52.7,38.2,64.9,44.1,67.1,60,2024-02-28,
+509,Xiaomi 11T Pro,Xiaomi,https://innoreviews.com/phones/xiaomi-11t-pro,52.7,54.8,45.8,35.6,67.1,65.3,2021-10-01,
+510,OnePlus Nord CE6,OnePlus,https://innoreviews.com/phones/oneplus-nord-ce6,52.6,22.9,76.9,45.9,79.8,52,2026-05-08,
+511,iQOO Z9s Pro,iQOO,https://innoreviews.com/phones/iqoo-z9s-pro,52.5,37.3,72.4,42.6,65.7,52,2024-08-21,
+512,OPPO Reno15 FS 5G,OPPO,https://innoreviews.com/phones/oppo-reno-15-fs,52.5,21.8,55,49.8,75.1,100,2026-01-15,
+513,Doogee DK10,Doogee,https://innoreviews.com/phones/doogee-dk10,52.2,36,50.2,49.3,77.3,60,2024-03-17,
+514,Google Pixel 9 Pro Fold,Google,https://innoreviews.com/phones/google-pixel-9-pro-fold,52.2,43.6,57.8,38.7,51.7,94.7,2024-09-04,1799
+515,OPPO A7 Pro Max 5G,OPPO,https://innoreviews.com/phones/oppo-a7-pro-max,52.1,25.3,56.1,49.8,79.8,73.3,2026-08-07,
+516,OPPO F31 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-f31-pro,52.1,35.6,55.2,45.9,79.8,52,2025-09-19,
+517,Ulefone Armor 26 Ultra,Ulefone,https://innoreviews.com/phones/ulefone-armor-26-ultra,52.1,26.9,44.2,59.9,85.9,60,2024-05-13,359.99
+518,Google Pixel 8,Google,https://innoreviews.com/phones/google-pixel-8,52,40.9,54.3,44.2,52.9,94.7,2023-10-12,699
+519,Huawei nova 16 SE,Huawei,https://innoreviews.com/phones/huawei-nova-16-se,52,27.2,78.4,34.1,77,60,2026-08-12,
+520,Motorola Edge 50,Motorola,https://innoreviews.com/phones/motorola-edge-50,52,25.3,59.1,51.8,61.3,100,2024-08-08,
+521,Samsung Galaxy Note 20 Ultra,Samsung,https://innoreviews.com/phones/samsung-galaxy-note-20-ultra,52,46.7,55.1,56.4,41.7,73.3,2020-08-21,1299
+522,POCO X6 Pro,Xiaomi,https://innoreviews.com/phones/poco-x6-pro,51.9,46.8,54.1,44.1,58.4,65.3,2024-01-11,299
+523,vivo V30,vivo,https://innoreviews.com/phones/vivo-v30,51.9,26,63.2,58.6,75.5,46.7,2024-03-14,
+524,Nothing Phone (2),Nothing,https://innoreviews.com/phones/nothing-phone-2,51.7,37.2,50.3,54.8,61.1,73.3,2023-07-11,599
+525,Vivo V80 Lite 5G,vivo,https://innoreviews.com/phones/vivo-v80-lite-5g,51.7,34.3,58.5,34.1,70.9,86.7,2026-09-03,
+526,Huawei Enjoy 90 Pro Max,Huawei,https://innoreviews.com/phones/huawei-enjoy-90-pro-max,51.6,31.4,68.9,29,69.5,86.7,2026-04-02,
+527,vivo Y400 Pro 5G,vivo,https://innoreviews.com/phones/vivo-y400-pro-5g,51.6,33.4,69.8,34.1,67.5,73.3,2025-06-26,
+528,Huawei nova 12 Pro,Huawei,https://innoreviews.com/phones/huawei-nova-12-pro,51.5,33.3,65.8,37.9,60.6,86.7,2024-01-05,
+529,OPPO Reno12 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-reno-12-pro,51.5,35.6,54.3,58.5,61,60,2024-06-18,
+530,Redmi Note 14 Pro 5G,Redmi,https://innoreviews.com/phones/redmi-note-14-pro-5g,51.5,34.6,63.2,52.2,53.5,73.3,2025-01-10,
+531,REDMI Note 15 5G,Redmi,https://innoreviews.com/phones/redmi-note-15-5g,51.5,34.8,64,48.3,57.4,70.7,2025-12-18,
+532,Samsung Galaxy A56,Samsung,https://innoreviews.com/phones/samsung-galaxy-a56,51.5,42.5,48.5,42.6,58.2,89.3,2025-03-12,499
+533,iPhone 14 Pro,Apple,https://innoreviews.com/phones/iphone-14-pro,51.4,54.8,56.3,47.7,26.1,89.3,2022-09-16,999
+534,TCL P80 Pro,TCL,https://innoreviews.com/phones/tcl-p80-pro,51.4,30.6,65.5,45.9,60,78.7,2026-09-03,
+535,vivo T3 Pro 5G,vivo,https://innoreviews.com/phones/vivo-t3-pro-5g,51.4,35.1,69.9,42.6,65.7,52,2024-08-27,
+536,Huawei Mate 40 Pro,Huawei,https://innoreviews.com/phones/huawei-mate-40-pro,51.3,46.7,39.6,42,61.3,86.7,2020-10-30,
+537,Xiaomi Mi 11,Xiaomi,https://innoreviews.com/phones/xiaomi-mi-11,51.3,38.6,56.3,49.3,60.5,65.3,2021-01-01,749
+538,OnePlus 10T,OnePlus,https://innoreviews.com/phones/oneplus-10t-5g,51.2,46.9,45.1,42.6,65.2,65.3,2022-08-25,649
+539,Doogee S200 Max,Doogee,https://innoreviews.com/phones/doogee-s200-max,51.1,33.2,59.9,39,77,60,2025-09-10,559.99
+540,Huawei nova 13,Huawei,https://innoreviews.com/phones/huawei-nova-13,51.1,33.3,60.2,37.9,64.3,86.7,2024-10-25,
+541,Infinix NOTE Edge,Infinix,https://innoreviews.com/phones/infinix-note-edge,51.1,31.5,74.8,30.1,66.6,73.3,2026-01-19,
+542,Google Pixel 7 Pro,Google,https://innoreviews.com/phones/google-pixel-7-pro,51,36.6,57.8,56.8,48.6,73.3,2022-10-13,899
+543,OUKITEL WP500 Ultra,Oukitel,https://innoreviews.com/phones/oukitel-wp500-ultra,51,46.8,44.6,39,71.3,60,2026-06-09,699.99
+544,TECNO POVA 7 Neo,Tecno,https://innoreviews.com/phones/tecno-pova-7-neo,51,36.5,65.2,33.9,71.3,60,2025-06-26,
+545,Motorola Edge 60 Neo,Motorola,https://innoreviews.com/phones/motorola-edge-60-neo,50.9,25.7,63.8,51.8,61.3,78.7,2025-10-17,
+546,Moto G86 Power 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g86-power-5g,50.9,30.6,72.5,45.9,64,52,2025-08-06,
+547,vivo V40e,vivo,https://innoreviews.com/phones/vivo-v40e,50.9,21.8,69.8,49.8,65.7,73.3,2024-10-02,
+548,Xiaomi 12,Xiaomi,https://innoreviews.com/phones/xiaomi-12,50.9,43.2,47.7,47,62.5,65.3,2022-03-15,749
+549,Motorola Edge 60 Fusion,Motorola,https://innoreviews.com/phones/motorola-edge-60-fusion,50.8,21.9,77.1,47,60.5,73.3,2025-04-09,
+550,Motorola Moto G87,Motorola,https://innoreviews.com/phones/motorola-moto-g87,50.8,25.3,76.5,54.7,48.3,73.3,2026-05-01,
+551,Doogee V Max Plus,Doogee,https://innoreviews.com/phones/doogee-v-max-plus,50.7,33.2,50.6,42.9,66.7,86.7,2024-08-26,
+552,Huawei nova 15,Huawei,https://innoreviews.com/phones/huawei-nova-15,50.7,30.7,60.2,43.4,73.8,60,2025-12-25,
+553,Motorola Moto G Stylus (2025),Motorola,https://innoreviews.com/phones/motorola-moto-g-stylus-2025,50.7,32.6,62.2,47,61.3,68,2025-04-17,399.99
+554,Redmi Note 14 Pro (4G),Redmi,https://innoreviews.com/phones/redmi-note-14-pro-4g,50.7,40.5,50.9,54.7,57.2,60,2025-01-10,
+555,Google Pixel 8a,Google,https://innoreviews.com/phones/google-pixel-8a,50.6,40.2,51.5,46.5,47.5,94.7,2024-05-14,499
+556,Motorola Edge 60 Stylus,Motorola,https://innoreviews.com/phones/motorola-edge-60-stylus,50.6,29,67.3,47,61.3,68,2025-04-23,
+557,POCO X7,Xiaomi,https://innoreviews.com/phones/poco-x7,50.6,34.5,62.2,43.4,59,73.3,2025-01-09,249
+558,Samsung Galaxy Z Flip 7 FE,Samsung,https://innoreviews.com/phones/samsung-galaxy-z-flip-7-fe,50.6,45.6,58.3,42.1,36.9,94.7,2025-07-25,899.99
+559,TCL NXTPAPER 60 Ultra,TCL,https://innoreviews.com/phones/tcl-nxtpaper-60-ultra,50.6,32.9,47.2,56.6,49.7,100,2025-09-18,
+560,Honor 400,Honor,https://innoreviews.com/phones/honor-400,50.5,22.5,53.6,59.4,61,89.3,2025-05-22,499
+561,Huawei nova 14,Huawei,https://innoreviews.com/phones/huawei-nova-14,50.5,33.3,60.2,43.4,69.1,60,2025-05-30,
+562,iPhone 15,Apple,https://innoreviews.com/phones/iphone-15,50.5,54.7,41.8,44.3,39.5,89.3,2023-09-22,799
+563,Nothing Phone (3a),Nothing,https://innoreviews.com/phones/nothing-phone-3a,50.5,28.9,58.8,54.7,59.2,73.3,2025-03-11,379
+564,realme 13 Pro+ 5G,realme,https://innoreviews.com/phones/realme-13-pro-plus-5g,50.5,25.3,58.4,56.6,62.9,73.3,2024-07-30,
+565,realme 12 Pro+ 5G,realme,https://innoreviews.com/phones/realme-12-pro-plus-5g,50.4,31.2,52.5,57.6,58.4,73.3,2024-01-29,
+566,realme 14 Pro 5G,realme,https://innoreviews.com/phones/realme-14-pro-5g,50.4,25.3,72.9,42.6,61.9,73.3,2025-01-16,
+567,Cubot KingKong X Pro,Cubot,https://innoreviews.com/phones/cubot-kingkong-x-pro,50.3,38.2,59.1,38.5,66.7,60,2024-11-01,
+568,HONOR X50 GT,Honor,https://innoreviews.com/phones/honor-x50-gt,50.3,51.4,54.1,33.9,56.2,60,2024-01-09,
+569,Motorola Edge 50 Neo,Motorola,https://innoreviews.com/phones/motorola-edge-50-neo,50.3,25.3,65,51.8,54.8,84,2024-08-29,
+570,Motorola Moto G Stylus (2026),Motorola,https://innoreviews.com/phones/motorola-moto-g-stylus-2026,50.3,21.9,74.4,47,63.1,68,2026-04-16,499.99
+571,OUKITEL WP200 Pro,Oukitel,https://innoreviews.com/phones/oukitel-wp200-pro,50.3,44.9,44.1,39,71.3,60,2025-03-12,
+572,realme P3 Pro 5G,realme,https://innoreviews.com/phones/realme-p3-pro-5g,50.3,35.6,59.2,42.6,70.4,52,2025-02-25,
+573,REDMI Note 15 Pro,Redmi,https://innoreviews.com/phones/redmi-note-15-pro-4g,50.3,25.3,64.7,54.7,66.6,54.7,2025-12-18,
+574,Samsung Galaxy S23 FE,Samsung,https://innoreviews.com/phones/samsung-galaxy-s23-fe,50.3,43.7,49.4,46.1,51.4,78.7,2023-10-05,599.99
+575,vivo S2 FE,vivo,https://innoreviews.com/phones/vivo-s2-fe,50.3,34.3,58.4,34.1,70.9,73.3,2026-10-20,
+576,Doogee V Max Play,Doogee,https://innoreviews.com/phones/doogee-v-max-play,50.2,37.9,50.2,42.9,71.3,60,2025-09-01,
+577,Infinix GT 30,Infinix,https://innoreviews.com/phones/infinix-gt-30,50.2,33.7,81.7,31.6,57.2,60,2025-08-08,
+578,OPPO Reno14 F 5G,OPPO,https://innoreviews.com/phones/oppo-reno-14-f,50.2,25.3,55.2,45.9,61.9,100,2025-07-16,
+579,POCO X4 GT,Xiaomi,https://innoreviews.com/phones/poco-x4-gt,50.2,37.2,73.6,32.3,59.1,60,2022-06-27,379
+580,realme 16 5G,realme,https://innoreviews.com/phones/realme-16-5g,50.2,25.3,71.1,37.9,75.6,57.3,2026-04-02,
+581,vivo V60 Lite 5G,vivo,https://innoreviews.com/phones/vivo-v60-lite-5g,50.2,25.3,58.6,34.1,76.9,86.7,2025-09-24,
+582,Infinix ZERO 40 5G,Infinix,https://innoreviews.com/phones/infinix-zero-40-5g,50.1,26.6,60.9,63.5,56,60,2024-08-29,
+583,Motorola Moto G86 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g86,50.1,33.2,72.5,45.9,48.3,68,2025-07-07,
+584,OUKITEL WP500,Oukitel,https://innoreviews.com/phones/oukitel-wp500,50.1,46.8,40.2,39,71.3,60,2026-05-19,
+585,POCO F5 Pro,Xiaomi,https://innoreviews.com/phones/poco-f5-pro,50.1,36.6,56.3,44.1,65.2,60,2023-05-09,449
+586,Ulefone Armor 33 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-33-pro,50.1,37.9,43.6,43,77,60,2025-08-18,
+587,Ulefone Armor 34 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-34-pro,50.1,37.9,43.6,43,77,60,2025-06-16,
+588,OPPO K14 Plus 5G,OPPO,https://innoreviews.com/phones/oppo-k14-plus-5g,50,21.8,66.8,42.6,71.3,73.3,2026-10-08,
+589,OPPO Reno11 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-reno-11-pro-5g,50,38.2,52.5,53,57.3,60,2024-01-12,
+590,realme 15T 5G,realme,https://innoreviews.com/phones/realme-15t-5g,50,25.3,69.9,37.9,75.6,57.3,2025-09-02,
+591,TECNO POVA Curve 2 5G,Tecno,https://innoreviews.com/phones/tecno-pova-curve-2-5g,50,33.8,75.9,30.1,71.3,44,2026-02-25,
+592,Doogee V Max S,Doogee,https://innoreviews.com/phones/doogee-v-max-s,49.9,28.8,60.8,35.6,66.7,86.7,2025-04-21,379
+593,iPhone 13 Pro Max,Apple,https://innoreviews.com/phones/iphone-13-pro-max,49.9,49,50.7,39,41.4,89.3,2021-09-24,1099
+594,OUKITEL WP210,Oukitel,https://innoreviews.com/phones/oukitel-wp210,49.8,28.8,65.7,39,71.3,60,2025-08-07,
+595,realme P4x 5G,realme,https://innoreviews.com/phones/realme-p4x-5g,49.8,46.6,52.9,29,71.3,52,2025-12-10,
+596,TECNO POVA 6 Pro 5G,Tecno,https://innoreviews.com/phones/tecno-pova-6-pro-5g,49.8,25.3,60,39,68.4,86.7,2024-04-04,
+597,Vivo Y500 (4G),vivo,https://innoreviews.com/phones/vivo-y500-4g,49.8,29.7,75.9,34.1,70.9,46.7,2026-07-07,
+598,realme 13+ 5G,realme,https://innoreviews.com/phones/realme-13-plus-5g,49.7,35.6,54.8,42.6,61,73.3,2024-09-06,
+599,HONOR X70i,Honor,https://innoreviews.com/phones/honor-x70i,49.6,32.4,64.2,33.9,58.1,86.7,2025-04-30,
+600,HONOR X8d,Honor,https://innoreviews.com/phones/honor-x8d,49.6,25.8,60.4,47.4,71.3,60,2025-12-11,
+601,OPPO K12 Plus,OPPO,https://innoreviews.com/phones/oppo-k12-plus,49.6,25.8,49.1,42.6,74.2,86.7,2024-10-15,
+602,TECNO CAMON 50,Tecno,https://innoreviews.com/phones/tecno-camon-50,49.6,25.3,75.9,45.9,63.3,49.3,2026-02-17,
+603,nubia Air Pro,nubia,https://innoreviews.com/phones/nubia-air-pro,49.5,31.5,78.7,39,52.5,60,2026-06-26,
+604,Samsung Galaxy S20 FE 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-s20-fe-5g,49.5,46.7,61.5,41.7,41.7,65.3,2020-10-02,699.99
+605,vivo V50e,vivo,https://innoreviews.com/phones/vivo-v50e,49.5,33.4,50.4,49.8,68.4,57.3,2025-04-17,
+606,Motorola Razr (2026),Motorola,https://innoreviews.com/phones/motorola-razr-2026,49.4,23.1,60.2,54.8,47.2,100,2026-05-21,799.99
+607,OPPO A6 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-a6-pro-5g,49.4,25.3,55.2,30.7,79.8,86.7,2025-09-29,
+608,OPPO Reno13 F 5G,OPPO,https://innoreviews.com/phones/oppo-reno-13-f,49.4,25.3,53.2,45.9,60,100,2025-01-11,
+609,Tecno Pova 8 5G,Tecno,https://innoreviews.com/phones/tecno-pova-8-5g,49.4,32.4,56.5,30.1,81.9,60,2026-07-01,
+610,TCL P80,TCL,https://innoreviews.com/phones/tcl-p80,49.3,33.4,65.5,45.9,52.5,65.3,2026-09-03,
+611,Ulefone Armor 30 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-30-pro,49.3,37.9,39.7,43,77,60,2025-04-14,
+612,Ulefone Armor 34,Ulefone,https://innoreviews.com/phones/ulefone-armor-34,49.3,37.9,39.7,43,77,60,2025-08-18,
+613,Cubot KingKong X,Cubot,https://innoreviews.com/phones/cubot-kingkong-x,49.2,33.2,60.8,38.5,66.7,60,2024-07-23,
+614,HONOR X60 Pro,Honor,https://innoreviews.com/phones/honor-x60-pro,49.2,25.3,64.3,33.9,73.2,73.3,2024-10-25,
+615,Ulefone Armor 34 Pro+,Ulefone,https://innoreviews.com/phones/ulefone-armor-34-pro-plus,49.2,35.1,43.6,43,77,60,2025-12-26,
+616,Infinix ZERO Flip,Infinix,https://innoreviews.com/phones/infinix-zero-flip,49.1,33.8,49.7,58.6,56.4,60,2024-09-27,
+617,OPPO A6s Pro,OPPO,https://innoreviews.com/phones/oppo-a6s-pro,49.1,28.4,55,37.9,79.8,60,2026-03-03,
+618,Samsung Galaxy A27 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a27-5g,49.1,42.5,45.6,41.7,57.7,73.3,2026-07-03,349.99
+619,Nothing Phone (2a),Nothing,https://innoreviews.com/phones/nothing-phone-2a,49,25.3,49.7,54.8,70.1,65.3,2024-03-12,349
+620,Doogee S200 Ultra,Doogee,https://innoreviews.com/phones/doogee-s200-ultra,48.9,32.9,49.9,38.5,77,60,2025-09-17,629
+621,Infinix NOTE 50 Pro,Infinix,https://innoreviews.com/phones/infinix-note-50-pro,48.9,30.6,60.9,45.9,70,44,2025-03-04,
+622,OPPO Reno12 5G,OPPO,https://innoreviews.com/phones/oppo-reno-12,48.9,35.6,54.1,45.9,61,60,2024-06-18,
+623,Huawei nova 15 Max,Huawei,https://innoreviews.com/phones/huawei-nova-15-max,48.8,31.1,68.9,29,69.5,60,2026-05-07,
+624,Infinix NOTE 40 Pro,Infinix,https://innoreviews.com/phones/infinix-note-40-pro,48.8,30.3,55.1,50.8,62.6,60,2024-03-19,
+625,iQOO Z9s 5G,iQOO,https://innoreviews.com/phones/iqoo-z9s,48.8,35.6,54.5,42.6,56.8,73.3,2024-08-21,
+626,POCO F5,Xiaomi,https://innoreviews.com/phones/poco-f5,48.8,44,45.5,44.1,58.4,60,2023-05-09,379
+627,Redmi Note 12 Turbo,Xiaomi,https://innoreviews.com/phones/redmi-note-12-turbo,48.8,44,45.5,44.1,58.4,60,2023-03-28,349
+628,Samsung Galaxy A37 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a37,48.8,23.7,52.1,41.7,70.1,89.3,2026-04-10,399.99
+629,Samsung Galaxy M47 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-m47-5g,48.7,32.6,58.5,41.7,61.9,65.3,2026-07-04,
+630,Huawei nova Flip S,Huawei,https://innoreviews.com/phones/huawei-nova-flip-s,48.6,33.3,62.9,34.1,52.5,86.7,2025-10-24,
+631,Ulefone Armor 34+,Ulefone,https://innoreviews.com/phones/ulefone-armor-34-plus,48.6,32.9,43.6,43,77,60,2025-12-26,
+632,Blackview XPLORE X1,Blackview,https://innoreviews.com/phones/blackview-xplore-x1,48.5,33.2,45.5,42.8,74.3,60,2025-12-18,
+633,Doogee V Max Pro,Doogee,https://innoreviews.com/phones/doogee-v-max-pro,48.5,31,50.6,35.6,66.7,86.7,2024-10-20,
+634,Doogee S200 Plus,Doogee,https://innoreviews.com/phones/doogee-s200-plus,48.4,37.9,49.9,38.5,66.7,60,2025-03-20,
+635,OPPO F33 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-f33-pro-5g,48.4,21.8,55,37.9,79.8,73.3,2026-04-23,
+636,OUKITEL P2 Plus,Oukitel,https://innoreviews.com/phones/oukitel-p2-plus,48.4,33.8,68.4,34.1,52.5,73.3,2026-08-11,249.99
+637,realme 12 Pro 5G,realme,https://innoreviews.com/phones/realme-12-pro-5g,48.4,25.3,52.5,49.6,58.4,86.7,2024-01-29,
+638,Redmi Note 13 Pro (4G),Xiaomi,https://innoreviews.com/phones/redmi-note-13-pro-4g,48.4,41,47.5,51.3,58.4,46.7,2024-01-15,250
+639,Samsung Galaxy A55,Samsung,https://innoreviews.com/phones/samsung-galaxy-a55,48.4,38.1,46.1,46.8,52.7,78.7,2024-03-11,449
+640,TECNO SPARK 40 Pro+,Tecno,https://innoreviews.com/phones/tecno-spark-40-pro-plus,48.4,28.6,79.4,30.1,59.6,60,2025-07-02,
+641,vivo Y300 Pro,vivo,https://innoreviews.com/phones/vivo-y300-pro,48.4,25.3,71.4,34.1,75.1,46.7,2024-09-14,
+642,TORQUE G07,Kyocera,https://innoreviews.com/phones/kyocera-torque-g07,48.3,39.1,65.2,37.9,43.1,73.3,2026-03-18,
+643,Motorola Edge 50 Fusion,Motorola,https://innoreviews.com/phones/motorola-edge-50-fusion,48.3,25.3,61.4,47,58.6,73.3,2024-05-16,
+644,Huawei Pocket 2,Huawei,https://innoreviews.com/phones/huawei-pocket-2,48.2,32.5,55.2,46.2,60.7,60,2024-03-01,
+645,POCO M8 5G,Xiaomi,https://innoreviews.com/phones/poco-m8-5g,48.2,35,64,31.6,57.4,70.7,2026-01-08,229
+646,TCL NXTPAPER 70 Pro,TCL,https://innoreviews.com/phones/tcl-nxtpaper-70-pro,48.2,33.4,45,45.9,49.7,100,2026-02-02,199.99
+647,TECNO CAMON Air,Tecno,https://innoreviews.com/phones/tecno-camon-air,48.2,28.6,73,34.1,66.2,49.3,2026-09-01,
+648,Blackview XPLORE 1,Blackview,https://innoreviews.com/phones/blackview-xplore-1,48.1,33.2,44.2,39.5,82.2,49.3,2025-09-01,
+649,Lava Agni 4,Lava,https://innoreviews.com/phones/lava-agni-4,48.1,29.6,59.5,49.8,58.2,57.3,2025-11-25,
+650,OnePlus Nord CE6 Lite,OnePlus,https://innoreviews.com/phones/oneplus-nord-ce6-lite,48.1,30.6,57.3,29,71.3,73.3,2026-05-07,
+651,realme NARZO 90 5G,realme,https://innoreviews.com/phones/realme-narzo-90-5g,48.1,21.8,65.7,37.9,75.6,57.3,2025-12-24,
+652,Infinix NOTE 50s 5G+,Infinix,https://innoreviews.com/phones/infinix-note-50s-5g-plus,48,46.8,54.7,31.6,57.2,52,2025-04-24,
+653,nubia Neo 5 Max,nubia,https://innoreviews.com/phones/nubia-neo-5-max,48,31.5,47.5,30.7,71.3,86.7,2026-08-01,
+654,realme P2 Pro 5G,realme,https://innoreviews.com/phones/realme-p2-pro-5g,48,31.2,58.4,45.9,62.9,52,2024-09-13,
+655,Redmi Note 14S,Redmi,https://innoreviews.com/phones/redmi-note-14s,48,30.3,54.8,51.3,58.4,60,2025-03-14,
+656,POCO F4 GT,Xiaomi,https://innoreviews.com/phones/poco-f4-gt,47.9,45.4,44.1,33.1,64.2,60,2022-04-26,599
+657,Blackview XPLORE 1 Pro,Blackview,https://innoreviews.com/phones/blackview-xplore-1-pro,47.8,33.2,45.5,39.5,74.3,60,2025-12-01,
+658,OPPO Reno13 FS 5G,OPPO,https://innoreviews.com/phones/oppo-reno-13-fs,47.8,25.3,53.2,45.9,60,84,2025-02-24,
+659,realme Narzo 70 Pro 5G,realme,https://innoreviews.com/phones/realme-narzo-70-pro-5g,47.8,28.8,58.2,42.6,58.4,73.3,2024-03-19,
+660,AGM X7 Pro,AGM,https://innoreviews.com/phones/agm-x7-pro,47.6,32.3,43.9,39.5,69.3,73.3,2026-09-25,599
+661,Honor 90,Honor,https://innoreviews.com/phones/honor-90,47.6,31.8,52,47.5,58.2,65.3,2023-05-29,549
+662,Infinix NOTE 40 Pro+ 5G,Infinix,https://innoreviews.com/phones/infinix-note-40-pro-plus-5g,47.6,25.3,54.9,50.8,64.1,60,2024-03-18,
+663,vivo Y400 5G,vivo,https://innoreviews.com/phones/vivo-y400-5g,47.6,25.8,56.3,34.1,72.2,73.3,2025-08-07,
+664,Cubot KingKong 11,Cubot,https://innoreviews.com/phones/cubot-kingkong-11,47.5,34.6,49.9,39,66.7,60,2025-08-18,
+665,Ulefone Armor 27T Pro+,Ulefone,https://innoreviews.com/phones/ulefone-armor-27t-pro-plus,47.5,27.6,60.3,34.1,72,60,2026-02-01,
+666,Samsung Galaxy A36 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a36-5g,47.4,34.7,46.2,41.7,52.5,89.3,2025-03-28,399.99
+667,Tecno Camon Slim 4G,Tecno,https://innoreviews.com/phones/tecno-camon-slim-4g,47.4,28.6,73,34.1,62.4,49.3,2026-07-01,
+668,vivo V40 Lite 5G,vivo,https://innoreviews.com/phones/vivo-v40-lite-5g,47.4,28,56.3,34.1,61,86.7,2024-09-26,
+669,HMD Skyline,HMD,https://innoreviews.com/phones/hmd-skyline,47.3,25.3,53.2,64.4,46.7,68,2024-07-18,499
+670,HONOR Play 70 Plus,Honor,https://innoreviews.com/phones/honor-play-70-plus,47.3,28.2,50.5,29,71.3,86.7,2025-08-08,
+671,Huawei P40 Pro,Huawei,https://innoreviews.com/phones/huawei-p40-pro,47.3,32,49.7,62.1,47.9,57.3,2020-04-07,999
+672,TECNO SPARK Slim,Tecno,https://innoreviews.com/phones/tecno-spark-slim,47.3,28.6,79.4,30.1,54,60,2025-10-08,
+673,Doogee V40,Doogee,https://innoreviews.com/phones/doogee-v40,47.2,35.6,50.2,35.6,66.7,60,2024-12-01,
+674,Redmi Note 15 SE 5G,Xiaomi,https://innoreviews.com/phones/redmi-note-15-se-5g,47.2,32.6,64,31.6,60,62.7,2026-04-07,
+675,vivo T4x 5G,vivo,https://innoreviews.com/phones/vivo-t4x-5g,47.2,45.2,46.8,29,66.2,52,2025-03-12,
+676,Huawei nova 12,Huawei,https://innoreviews.com/phones/huawei-nova-12,47.1,31.1,60.2,37.9,60.6,60,2024-01-05,
+677,iPhone 13 Pro,Apple,https://innoreviews.com/phones/iphone-13-pro,47.1,49.1,50.9,39,27.2,89.3,2021-09-24,999
+678,Samsung Galaxy S22,Samsung,https://innoreviews.com/phones/samsung-galaxy-s22,47.1,43.7,49.4,46.9,34.1,78.7,2022-02-25,799
+679,Infinix NOTE 40 Pro 5G,Infinix,https://innoreviews.com/phones/infinix-note-40-pro-5g,47,29,54.9,50.8,56,60,2024-03-18,
+680,Infinix NOTE 50,Infinix,https://innoreviews.com/phones/infinix-note-50,47,28.4,60.9,41.9,59.6,60,2025-03-04,
+681,OPPO F33 5G,OPPO,https://innoreviews.com/phones/oppo-f33-5g,47,21.8,55.2,30.7,79.8,73.3,2026-04-26,
+682,OUKITEL WP68 Air,Oukitel,https://innoreviews.com/phones/oukitel-wp68-air,47,32.4,49.5,35.7,71.3,60,2026-07-27,
+683,Sony Xperia 10 VIII,Sony,https://innoreviews.com/phones/sony-xperia-10-viii,47,32.6,63,41.9,41.8,78.7,2026-08-25,
+684,TECNO SPARK 40 Pro,Tecno,https://innoreviews.com/phones/tecno-spark-40-pro,47,28.4,77.8,30.1,54.3,60,2025-07-10,
+685,OPPO Reno11 5G,OPPO,https://innoreviews.com/phones/oppo-reno-11-5g,46.9,25.3,52.5,53,58.4,65.3,2024-01-25,
+686,TCL 50 Pro NXTPAPER 5G,TCL,https://innoreviews.com/phones/tcl-50-pro-nxtpaper-5g,46.8,25.3,59.2,39,47.9,100,2024-09-04,
+687,Motorola Moto G77,Motorola,https://innoreviews.com/phones/motorola-moto-g77,46.7,21.8,77,39,48.3,73.3,2026-01-28,
+688,Tecno Spark 50 Pro,Tecno,https://innoreviews.com/phones/tecno-spark-50-pro,46.7,28.4,65.7,29,66.2,60,2026-06-15,
+689,Infinix HOT 60 Pro+,Infinix,https://innoreviews.com/phones/infinix-hot-60-pro-plus,46.6,28.7,81.4,30.1,54,49.3,2025-07-10,150
+690,OUKITEL WP61 Ultra,Oukitel,https://innoreviews.com/phones/oukitel-wp61-ultra,46.6,32.4,44.2,39,71.3,60,2026-03-30,429.99
+691,TECNO CAMON 40,Tecno,https://innoreviews.com/phones/tecno-camon-40,46.6,28.4,60,45.9,54.3,60,2025-03-03,
+692,vivo T4R 5G,vivo,https://innoreviews.com/phones/vivo-t4r-5g,46.6,32.9,52.9,45.9,58.7,52,2025-08-05,
+693,OnePlus 9,OnePlus,https://innoreviews.com/phones/oneplus-9,46.5,38.6,46.6,39.3,55.9,65.3,2021-03-26,729
+694,OUKITEL WP55 Pro,Oukitel,https://innoreviews.com/phones/oukitel-wp55-pro,46.5,34.6,44.8,39,66.7,60,2025-05-12,
+695,ASUS Zenfone 9,ASUS,https://innoreviews.com/phones/asus-zenfone-9,46.4,46.9,49.3,42.6,39.8,60,2022-07-28,699
+696,Huawei nova 12s,Huawei,https://innoreviews.com/phones/huawei-nova-12s,46.4,32,62.8,37.9,53.5,60,2024-04-01,
+697,OPPO K13 5G,OPPO,https://innoreviews.com/phones/oppo-k13,46.4,28.2,53.2,30.7,79.8,52,2025-04-25,
+698,realme 12+ 5G,realme,https://innoreviews.com/phones/realme-12-plus-5g,46.4,25.3,53.4,42.6,67.9,60,2024-03-02,
+699,Samsung Galaxy M55 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-m55-5g,46.4,31.8,46.8,49.8,52.5,70.7,2024-03-27,
+700,Vivo S2,vivo,https://innoreviews.com/phones/vivo-s2,46.4,21.8,65.5,34.1,70.9,57.3,2026-08-11,
+701,iPhone 14,Apple,https://innoreviews.com/phones/iphone-14,46.3,51.8,36.5,33.5,39.1,89.3,2022-09-16,799
+702,OPPO F29 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-f29-pro,46.3,25.3,54.3,42.6,70.4,52,2025-04-01,
+703,realme NARZO 70 Turbo 5G,realme,https://innoreviews.com/phones/realme-narzo-70-turbo-5g,46.3,35.6,58.2,30.7,52.5,73.3,2024-09-09,
+704,realme P1 Speed 5G,realme,https://innoreviews.com/phones/realme-p1-speed-5g,46.3,35.6,58.2,30.7,52.5,73.3,2024-10-15,
+705,TECNO CAMON 30,Tecno,https://innoreviews.com/phones/tecno-camon-30,46.3,30.3,47.4,49.8,59,60,2024-04-02,
+706,vivo V50 Lite,vivo,https://innoreviews.com/phones/vivo-v50-lite,46.3,26.2,58,34.1,76.9,46.7,2025-03-13,
+707,vivo V60 Lite 4G,vivo,https://innoreviews.com/phones/vivo-v60-lite-4g,46.3,26.2,58,34.1,76.9,46.7,2025-10-08,
+708,Huawei Enjoy 70X,Huawei,https://innoreviews.com/phones/huawei-enjoy-70x,46.2,28.9,67.8,29,61.1,60,2025-01-10,
+709,Nothing Phone (2a) Plus,Nothing,https://innoreviews.com/phones/nothing-phone-2a-plus,46.2,25.3,47.5,58.6,54,65.3,2024-08-07,399
+710,OUKITEL WP300,Oukitel,https://innoreviews.com/phones/oukitel-wp300,46.2,31,44.2,39,71.3,60,2025-03-20,
+711,OUKITEL WP56,Oukitel,https://innoreviews.com/phones/oukitel-wp56,46.2,31,44.2,39,71.3,60,2025-07-01,299
+712,Samsung Galaxy F55 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-f55-5g,46.1,31.8,45.4,49.8,52.5,70.7,2024-05-27,
+713,TECNO POVA 6,Tecno,https://innoreviews.com/phones/tecno-pova-6,46.1,30.3,47.4,39,68.4,60,2024-05-09,
+714,Meizu Note 22 5G,Meizu,https://innoreviews.com/phones/meizu-note-22-5g,46,25.3,60.3,29,65.8,73.3,2025-05-20,
+715,Doogee S118 Pro,Doogee,https://innoreviews.com/phones/doogee-s118-pro,45.9,28.8,50.6,39,66.7,60,2025-01-08,
+716,HONOR 600S 5G,Honor,https://innoreviews.com/phones/honor-600s,45.9,29,42.3,29,71.3,86.7,2026-08-19,
+717,iPhone 13,Apple,https://innoreviews.com/phones/iphone-13,45.9,51.2,35.8,33.5,38.9,89.3,2021-09-24,799
+718,OPPO F31 5G,OPPO,https://innoreviews.com/phones/oppo-f31,45.9,25.3,55.2,30.7,79.8,52,2025-09-27,
+719,Doogee S200X,Doogee,https://innoreviews.com/phones/doogee-s200x,45.8,31,49.9,35.9,66.7,60,2024-12-01,
+720,OUKITEL WP61,Oukitel,https://innoreviews.com/phones/oukitel-wp61,45.8,32.4,40.2,39,71.3,60,2026-03-30,
+721,Realme P4R 5G,realme,https://innoreviews.com/phones/realme-p4r-5g,45.8,36.9,49.9,29,71.3,46.7,2026-06-17,
+722,TCL 50 NXTPAPER 5G,TCL,https://innoreviews.com/phones/tcl-50-nxtpaper-5g,45.8,25.3,59.2,33.9,47.9,100,2024-09-04,
+723,HONOR 400 Lite,Honor,https://innoreviews.com/phones/honor-400-lite,45.7,25.3,67.6,35.6,50.9,73.3,2025-04-05,
+724,OPPO A6 Pro,OPPO,https://innoreviews.com/phones/oppo-a6-pro-4g,45.7,21.8,55.2,30.7,79.8,60,2025-09-23,
+725,OPPO F35 5G,OPPO,https://innoreviews.com/phones/oppo-f35-5g,45.7,21.8,55,37.9,79.8,46.7,2026-10-11,
+726,realme 13 5G,realme,https://innoreviews.com/phones/realme-13-5g,45.7,25.3,58.6,42.6,52.5,73.3,2024-09-06,
+727,Sharp AQUOS sense10,Sharp,https://innoreviews.com/phones/sharp-aquos-sense10,45.7,22.4,54,54.9,49.1,73.3,2025-11-13,
+728,Ulefone Armor 27T,Ulefone,https://innoreviews.com/phones/ulefone-armor-27t,45.7,30.3,60.3,34.1,72,33.3,2024-10-30,
+729,Infinix NOTE 40,Infinix,https://innoreviews.com/phones/infinix-note-40,45.6,37,55.3,39,56,44,2024-03-18,
+730,Moto G85 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g85,45.6,28.2,51.4,45.9,58.3,60,2024-06-27,299
+731,nubia Flip 5G,nubia,https://innoreviews.com/phones/nubia-flip-5g,45.6,31.8,65.1,30.7,41.4,86.7,2024-04-23,499
+732,OUKITEL WP55 Ultra,Oukitel,https://innoreviews.com/phones/oukitel-wp55-ultra,45.6,34.6,40.4,39,66.7,60,2025-05-01,
+733,POCO X6,Xiaomi,https://innoreviews.com/phones/poco-x6,45.6,25.3,54.1,44.1,59.3,65.3,2024-01-11,249
+734,Redmi Note 14 5G,Xiaomi,https://innoreviews.com/phones/redmi-note-14-5g,45.6,30.1,60.2,36.4,53.5,65.3,2025-01-10,229
+735,Samsung Galaxy A26 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a26-5g,45.6,43.2,44.9,41.9,43.7,65.3,2025-03-28,299.99
+736,TECNO POVA Curve 5G,Tecno,https://innoreviews.com/phones/tecno-pova-curve-5g,45.6,32.1,60.9,31.6,57.2,60,2025-06-05,
+737,Ulefone Armor 25T Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-25t-pro,45.6,24.2,60.3,34.1,67.3,60,2024-06-01,
+738,Doogee Blade GT Ultra,Doogee,https://innoreviews.com/phones/doogee-blade-gt-ultra,45.5,37.9,49.9,38.5,52.6,60,2025-02-11,
+739,HONOR Play 80 Pro,Honor,https://innoreviews.com/phones/honor-play-80-pro,45.5,28.2,41.5,29,71.3,86.7,2026-04-01,
+740,HUAWEI Enjoy 100 Pro,Huawei,https://innoreviews.com/phones/huawei-enjoy-100-pro,45.5,,47.5,34.1,61.1,33.3,2026-10-31,
+741,Sharp AQUOS sense9,Sharp,https://innoreviews.com/phones/sharp-aquos-sense9,45.5,21.8,54,54.9,49.1,73.3,2024-11-07,
+742,TECNO POVA 7 5G,Tecno,https://innoreviews.com/phones/tecno-pova-7-5g,45.5,32.6,56.8,30.1,61.9,60,2025-07-10,
+743,Ulefone Armor 27,Ulefone,https://innoreviews.com/phones/ulefone-armor-27,45.5,30.3,50.2,43,72,33.3,2024-11-01,
+744,OPPO A7 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-a7-pro,45.4,21.8,55,37.9,71.3,60,2026-09-11,
+745,Redmi 15 5G,Xiaomi,https://innoreviews.com/phones/redmi-15-5g,45.4,26,70.3,29,66.7,44,2025-08-21,199
+746,Samsung Galaxy M55s 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-m55s-5g,45.4,29.5,45.4,49.8,52.5,70.7,2024-09-26,
+747,vivo Y300 5G,vivo,https://innoreviews.com/phones/vivo-y300-5g,45.4,25.8,56.3,34.1,61,73.3,2024-11-26,
+748,OPPO Reno11 A,OPPO,https://innoreviews.com/phones/oppo-reno-11-a,45.3,28.8,52.5,35.7,58.4,73.3,2024-06-27,
+749,Sony Xperia 10 VII,Sony,https://innoreviews.com/phones/sony-xperia-10-vii,45.3,32.6,65.7,30.1,46.4,70.7,2025-09-19,
+750,Ulefone Armor 27 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-27-pro,45.3,27.6,40.2,43,72,60,2024-08-01,
+751,Ulefone Armor 30,Ulefone,https://innoreviews.com/phones/ulefone-armor-30,45.3,30.6,43.6,43,77,33.3,2025-06-16,
+752,Ulefone Armor 33,Ulefone,https://innoreviews.com/phones/ulefone-armor-33,45.3,30.6,43.6,43,77,33.3,2025-08-18,
+753,Blackview ROCK 3,Blackview,https://innoreviews.com/phones/blackview-rock-3,45.2,28.4,44.2,42.8,66.3,60,2026-02-02,
+754,Motorola Moto G67,Motorola,https://innoreviews.com/phones/motorola-moto-g67,45.2,21.8,77,34.1,48.3,68,2026-01-28,
+755,OPPO Reno12 F 5G,OPPO,https://innoreviews.com/phones/oppo-reno-12-f,45.2,25.3,58.3,34.1,52.5,86.7,2024-07-03,
+756,realme C100 5G,realme,https://innoreviews.com/phones/realme-c100-5g,45.2,25.3,51.2,29,71.3,73.3,2026-04-03,
+757,realme P3 5G,realme,https://innoreviews.com/phones/realme-p3-5g,45.2,25.7,58.2,30.7,61.9,73.3,2025-03-19,
+758,Samsung Galaxy S21 FE 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-s21-fe-5g,45.2,37.5,47.2,41.7,41.7,78.7,2022-01-11,699
+759,TECNO CAMON 30S Pro,Tecno,https://innoreviews.com/phones/tecno-camon-30s-pro,45.2,28.4,47.4,49.8,56,60,2024-07-30,
+760,Blackview BV8200,Blackview,https://innoreviews.com/phones/blackview-bv8200,45.1,30.6,44.7,47,71.3,33.3,2024-12-31,
+761,Blackview ROCK 5,Blackview,https://innoreviews.com/phones/blackview-rock-5,45.1,30.6,40.2,42.8,66.7,60,2026-05-19,
+762,nubia Flip 3,nubia,https://innoreviews.com/phones/nubia-flip-3,45.1,21.1,64.7,34.9,44.2,100,2026-01-15,
+763,Samsung Galaxy A35,Samsung,https://innoreviews.com/phones/samsung-galaxy-a35,45.1,31.4,45.3,41.9,55.7,70.7,2024-03-11,399
+764,Blackview XPLORE X1 Pro,Blackview,https://innoreviews.com/phones/blackview-xplore-x1-pro,45,31,40.2,39.5,74.3,49.3,2026-07-22,378
+765,Fairphone (Gen. 6+),Fairphone,https://innoreviews.com/phones/fairphone-gen-6,45,28.8,49,47,40.9,89.3,2026-08-18,649.99
+766,Nothing Phone (1),Nothing,https://innoreviews.com/phones/nothing-phone-1,45,32,47.3,51.5,45.8,65.3,2022-07-21,469
+767,OnePlus Nord CE4 Lite 5G,OnePlus,https://innoreviews.com/phones/oneplus-nord-ce4-lite-5g,45,21.8,58.3,42.6,65.7,52,2024-06-27,
+768,realme 15x 5G,realme,https://innoreviews.com/phones/realme-15x-5g,45,25.3,50.4,37.9,75.6,46.7,2025-10-01,
+769,Cubot KingKong Star 2,Cubot,https://innoreviews.com/phones/cubot-kingkong-star-2,44.9,38.2,50,38.5,48.8,60,2024-10-21,
+770,OUKITEL WP66,Oukitel,https://innoreviews.com/phones/oukitel-wp66,44.9,32.4,40.4,39,66.7,60,2026-03-30,
+771,Redmi Note 14 SE 5G,Xiaomi,https://innoreviews.com/phones/redmi-note-14-se-5g,44.9,29,58.2,43.4,53.5,52,2025-08-01,
+772,Samsung Galaxy F36 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-f36-5g,44.9,31.4,59.2,41.9,43.7,65.3,2025-07-29,
+773,Samsung Galaxy M36 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-m36-5g,44.9,31.4,59.2,41.9,43.7,65.3,2025-07-12,
+774,iQOO Z11x,iQOO,https://innoreviews.com/phones/iqoo-z11x,44.8,30.6,46.9,34.1,70.9,52,2026-03-16,
+775,OnePlus Nord CE4,OnePlus,https://innoreviews.com/phones/oneplus-nord-ce4,44.8,21.8,53.7,42.6,69.1,52,2024-04-01,
+776,Doogee Blade GT Pro,Doogee,https://innoreviews.com/phones/doogee-blade-gt-pro,44.7,32.4,59.9,38.5,46.4,60,2025-06-25,
+777,Doogee S118,Doogee,https://innoreviews.com/phones/doogee-s118,44.7,28.1,50.6,34.1,66.7,60,2024-06-01,349
+778,Motorola Razr 50,Motorola,https://innoreviews.com/phones/motorola-razr-50,44.7,25.4,60.2,47,41.5,73.3,2024-06-25,699.99
+779,nubia Air,nubia,https://innoreviews.com/phones/nubia-air,44.7,29,70.7,31.6,47.8,60,2025-09-16,
+780,realme 13 4G,realme,https://innoreviews.com/phones/realme-13-4g,44.7,26.2,53.4,42.6,58.4,60,2024-08-08,
+781,Doogee Blade GT,Doogee,https://innoreviews.com/phones/doogee-blade-gt,44.6,31,59.9,43.2,43.5,60,2025-01-01,
+782,nubia Neo 3 GT 5G,nubia,https://innoreviews.com/phones/nubia-neo-3-gt,44.6,25.3,47,30.7,70.4,73.3,2025-03-30,
+783,Samsung Galaxy A54 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a54-5g,44.6,31.3,46,46.8,43.7,78.7,2023-03-24,449
+784,nubia Neo 2 5G,nubia,https://innoreviews.com/phones/nubia-neo-2-5g,44.5,26.2,58.3,30.7,57.3,73.3,2024-04-28,
+785,realme 13 Pro 5G,realme,https://innoreviews.com/phones/realme-13-pro-5g,44.5,25.3,58.4,45.9,54.3,52,2024-07-30,
+786,Samsung Galaxy M56 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-m56-5g,44.5,35.9,46.1,41.7,52.5,57.3,2025-04-17,
+787,iQOO Z10R 5G,iQOO,https://innoreviews.com/phones/iqoo-z10r,44.4,25.4,53.4,45.9,58.7,52,2025-07-24,
+788,realme 12 4G,realme,https://innoreviews.com/phones/realme-12-4g,44.4,21.8,58.2,42.6,58.4,60,2024-07-01,
+789,REDMI Note 15,Redmi,https://innoreviews.com/phones/redmi-note-15-4g,44.4,21.8,65.5,36.4,57.3,60,2025-12-18,
+790,Samsung Galaxy M35 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-m35-5g,44.4,31.4,44.4,41.9,53.1,70.7,2024-05-24,
+791,vivo Y31s 5G,vivo,https://innoreviews.com/phones/vivo-y31s-5g,44.4,21.8,45.7,34.1,66.2,86.7,2026-06-11,
+792,iQOO Z10x 5G,iQOO,https://innoreviews.com/phones/iqoo-z10x,44.3,35.6,46.8,29,66.2,52,2025-04-22,
+793,realme 14T 5G,realme,https://innoreviews.com/phones/realme-14t-5g,44.3,27.6,58.8,30.7,61.9,57.3,2025-04-25,
+794,realme C85 Pro,realme,https://innoreviews.com/phones/realme-c85-pro,44.3,26.2,65,29,71.3,33.3,2025-11-05,
+795,realme P1 5G,realme,https://innoreviews.com/phones/realme-p1-5g,44.2,28.8,58.2,30.7,52.5,73.3,2024-04-15,
+796,vivo V40 Lite 4G,vivo,https://innoreviews.com/phones/vivo-v40-lite-4g,44.2,26.2,56.3,34.1,61,60,2024-09-25,
+797,Doogee Fire 6 Max,Doogee,https://innoreviews.com/phones/doogee-fire-6-max,44.1,28.8,49.9,30.7,66.7,60,2025-03-01,
+798,Lava Agni 3 5G,Lava,https://innoreviews.com/phones/lava-agni-3-5g,44.1,22.8,53.1,46.5,58.2,57.3,2024-10-09,
+799,realme 16T 5G,realme,https://innoreviews.com/phones/realme-16t-5g,44.1,23,49.9,30.7,81.9,46.7,2026-05-26,
+800,vivo T3 5G,vivo,https://innoreviews.com/phones/vivo-t3-5g,44.1,21.8,56.3,42.6,52.1,73.3,2024-03-21,
+801,Infinix HOT 70 Pro,Infinix,https://innoreviews.com/phones/infinix-hot-70-pro,44,31.5,49.2,29,61.9,65.3,2026-07-16,
+802,Nothing Phone (4b),Nothing,https://innoreviews.com/phones/nothing-phone-4b,44,28.2,52.8,42.6,49.7,65.3,2026-07-17,
+803,nubia Neo 3 5G,nubia,https://innoreviews.com/phones/nubia-neo-3-5g,44,29,44.9,30.7,57.3,86.7,2025-03-30,
+804,nubia Neo 5 5G,nubia,https://innoreviews.com/phones/nubia-neo-5,44,28.9,40.5,30.7,62.3,86.7,2026-03-28,
+805,OPPO A6 5G,OPPO,https://innoreviews.com/phones/oppo-a6-5g,44,24.2,46.5,29,71.3,73.3,2026-01-20,
+806,OPPO Reno13 F 4G,OPPO,https://innoreviews.com/phones/oppo-reno-13-f-4g,44,28.4,53.2,34.1,60,60,2025-01-10,
+807,Lava Aura Curve 5G,Lava,https://innoreviews.com/phones/lava-aura-curve-5g,43.9,30.4,45.4,30.1,61.9,73.3,2026-10-21,
+808,Motorola Razr 60,Motorola,https://innoreviews.com/phones/motorola-razr-60,43.9,22.1,58.2,47,44.4,73.3,2025-04-25,699.99
+809,OUKITEL WP60,Oukitel,https://innoreviews.com/phones/oukitel-wp60,43.9,30.3,38.3,39,66.7,60,2025-09-01,329.99
+810,Huawei nova Flip,Huawei,https://innoreviews.com/phones/huawei-nova-flip,43.8,33.3,65.7,34.1,52.5,33.3,2024-08-09,
+811,moto g47 power,Motorola,https://innoreviews.com/phones/motorola-moto-g47-power,43.8,24.2,40,33.9,65.2,86.7,2026-10-27,
+812,realme NARZO 90x 5G,realme,https://innoreviews.com/phones/realme-narzo-90x-5g,43.8,25.3,52.8,29,75.6,46.7,2025-12-23,
+813,Ulefone Armor 24 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-24-pro,43.8,30.9,40.2,32.3,77,46.7,2026-08-11,359.99
+814,HONOR Play11,Honor,https://innoreviews.com/phones/honor-play-11,43.7,21.8,42.3,29,71.3,86.7,2026-09-13,
+815,Moto G55 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g55,43.7,21.8,47.1,42.6,46.4,100,2024-09-06,
+816,realme C85 5G,realme,https://innoreviews.com/phones/realme-c85-5g,43.7,25.3,50.2,29,71.3,60,2025-11-03,
+817,Infinix HOT 50 Pro+,Infinix,https://innoreviews.com/phones/infinix-hot-50-pro-plus,43.6,36.7,55.1,30.1,47.8,60,2024-10-20,
+818,OPPO K15s,OPPO,https://innoreviews.com/phones/oppo-k15s,43.6,21.8,55,29,71.3,60,2026-09-30,
+819,Samsung Galaxy S21,Samsung,https://innoreviews.com/phones/samsung-galaxy-s21,43.6,34.6,49.1,40.8,36.9,78.7,2021-01-29,799
+820,TCL 60 XE NXTPAPER 5G,TCL,https://innoreviews.com/phones/tcl-60-xe-nxtpaper-5g,43.6,24.1,58.6,34.1,38.9,100,2025-05-01,199.99
+821,TECNO POVA Slim 5G,Tecno,https://innoreviews.com/phones/tecno-pova-slim-5g,43.6,21.8,79.4,30.1,54,44,2025-09-08,
+822,TECNO SPARK 20 Pro 5G,Tecno,https://innoreviews.com/phones/tecno-spark-20-pro-5g,43.6,21.8,60.3,33.9,47.8,86.7,2024-06-20,
+823,vivo Y300c,vivo,https://innoreviews.com/phones/vivo-y300c,43.6,27.6,58,29,66.2,46.7,2025-06-06,
+824,Ai+ Nova 2 Power 5G,Ai+,https://innoreviews.com/phones/ai-plus-nova-2-power-5g,43.5,31.5,50.5,29.8,66.7,46.7,2026-09-24,
+825,Cubot X100,Cubot,https://innoreviews.com/phones/cubot-x100,43.5,30.1,47.8,32.3,48.8,86.7,2025-09-15,
+826,Infinix NOTE 40S,Infinix,https://innoreviews.com/phones/infinix-note-40s,43.5,28.1,55.1,39,51.4,60,2024-10-01,
+827,Moto G Max,Motorola,https://innoreviews.com/phones/motorola-moto-g-max,43.5,30.3,46.7,34.1,65.2,52,2026-08-20,
+828,Moto G64 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g64-5g,43.5,32.4,44.7,42.6,55.8,52,2024-04-23,
+829,POCO M6 Pro (4G),Xiaomi,https://innoreviews.com/phones/poco-m6-pro-4g,43.4,28.1,47.5,44.1,58.4,49.3,2024-01-11,229
+830,POCO X5 Pro,Xiaomi,https://innoreviews.com/phones/poco-x5-pro,43.4,32,44.8,35.6,58.4,60,2023-02-06,299
+831,realme P1 Pro 5G,realme,https://innoreviews.com/phones/realme-p1-pro-5g,43.4,21.8,52.5,42.6,52.5,73.3,2024-04-15,
+832,Redmi Note 12 Pro 5G,Xiaomi,https://innoreviews.com/phones/redmi-note-12-pro-5g,43.4,27.4,44.8,42.6,58.4,60,2023-03-23,329
+833,Xiaomi 12 Lite,Xiaomi,https://innoreviews.com/phones/xiaomi-12-lite,43.4,32,45.6,39,51.8,65.3,2022-07-08,399
+834,Fairphone (Gen 6),Fairphone,https://innoreviews.com/phones/fairphone-6,43.3,23.4,49,47,40.9,89.3,2025-06-25,
+835,HONOR 600 Smart 5G,Honor,https://innoreviews.com/phones/honor-600-smart-5g,43.2,20,42.3,29,71.3,86.7,2026-07-01,
+836,TCL K70 5G,TCL,https://innoreviews.com/phones/tcl-k70-5g,43.2,24.7,65.7,29,40.7,86.7,2026-04-01,
+837,iPhone 12 Pro Max,Apple,https://innoreviews.com/phones/iphone-12-pro-max,43.1,46.6,32.4,38,30.7,89.3,2020-11-13,1099
+838,Minimal Phone 2,Minimal,https://innoreviews.com/phones/minimal-phone-2,43.1,46.8,42.9,31.6,34.3,73.3,2026-08-11,599
+839,Motorola Moto G57 Power,Motorola,https://innoreviews.com/phones/motorola-moto-g57-power,43.1,31.4,46.6,29,66.7,52,2025-12-03,
+840,OUKITEL WP100 Plus,Oukitel,https://innoreviews.com/phones/oukitel-wp100-plus,43.1,30.6,40.1,35.7,77,33.3,2026-07-29,429.99
+841,Infinix HOT 60 Pro,Infinix,https://innoreviews.com/phones/infinix-hot-60-pro,43,21.8,81.6,30.1,54,33.3,2025-07-10,
+842,Motorola Moto G Power 5G (2024),Motorola,https://innoreviews.com/phones/motorola-moto-g-power-5g-2024,43,21.8,56.5,42.6,49.1,68,2024-03-22,299.99
+843,vivo Y200,vivo,https://innoreviews.com/phones/vivo-y200-china,43,25.3,54.4,29,70.4,46.7,2024-05-24,
+844,vivo Y31t 5G,vivo,https://innoreviews.com/phones/vivo-y31t-5g,43,24.7,41.3,29,70.9,73.3,2026-08-27,
+845,Lava Virat Curve 5G,Lava,https://innoreviews.com/phones/lava-virat-curve-5g,42.9,30.4,50.7,30.1,61.9,52,2026-09-21,
+846,Redmi 17 5G,Xiaomi,https://innoreviews.com/phones/redmi-17-5g,42.9,20,40.9,29,71.3,86.7,2026-08-10,
+847,vivo Y32 (2026),vivo,https://innoreviews.com/phones/vivo-y32-2026,42.9,28.6,41.7,29,70.9,60,2026-10-07,
+848,Moto G96 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g96-5g,42.8,21.8,56.9,45.9,52.6,52,2025-07-16,
+849,POCO M8 Power 5G,Xiaomi,https://innoreviews.com/phones/poco-m8-power-5g,42.8,21.8,49.7,29,71.3,62.7,2026-08-07,
+850,itel Super 26 Ultra,itel,https://innoreviews.com/phones/itel-super-26-ultra,42.7,29.7,76.5,34.1,48.2,20,2025-09-15,
+851,Moto G75 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g75,42.7,21.8,47,42.6,49.1,84,2024-10-28,
+852,TECNO CAMON 30S,Tecno,https://innoreviews.com/phones/tecno-camon-30s,42.7,28.4,51.3,41.9,47.8,60,2024-10-10,
+853,vivo Y38 5G,vivo,https://innoreviews.com/phones/vivo-y38-5g,42.7,25.8,40.9,29,61.5,86.7,2024-05-02,
+854,HONOR 400 Smart 5G,Honor,https://innoreviews.com/phones/honor-400-smart-5g,42.6,26,38.6,29,62.8,86.7,2025-08-29,
+855,nubia Focus Pro 5G,nubia,https://innoreviews.com/phones/nubia-focus-pro-5g,42.6,21.8,58.3,50.8,47.8,46.7,2024-06-04,
+856,vivo Y58 5G,vivo,https://innoreviews.com/phones/vivo-y58-5g,42.6,25.8,47,29,61.5,73.3,2024-06-20,
+857,HONOR X7e Plus 4G,Honor,https://innoreviews.com/phones/honor-x7e-plus-4g,42.5,25.1,39.8,33.9,71.3,60,2026-08-02,
+858,Meizu Note 22 4G,Meizu,https://innoreviews.com/phones/meizu-note-22-4g,42.5,28.1,50.8,39,50.7,60,2025-05-20,
+859,realme 12 5G,realme,https://innoreviews.com/phones/realme-12-5g,42.5,24.1,46.6,33.9,52.5,86.7,2024-03-06,
+860,Doogee Blade GT Play,Doogee,https://innoreviews.com/phones/doogee-blade-gt-play,42.4,30.1,59.9,30.7,46.4,60,2025-06-01,
+861,Nothing Phone (3a) Lite,Nothing,https://innoreviews.com/phones/nothing-phone-3a-lite,42.4,33.4,58.6,30.7,47.8,49.3,2025-10-20,
+862,POCO M8x 5G,POCO,https://innoreviews.com/phones/poco-m8x-5g,42.4,20,50.5,29,71.3,62.7,2026-08-27,
+863,TECNO POVA 6 Neo,Tecno,https://innoreviews.com/phones/tecno-pova-6-neo,42.4,28.1,44.2,29,66.7,60,2024-05-27,
+864,vivo Y51 Pro 5G,vivo,https://innoreviews.com/phones/vivo-y51-pro-5g,42.4,21.8,42.5,29,70.9,73.3,2026-03-11,
+865,iPhone 13 mini,Apple,https://innoreviews.com/phones/iphone-13-mini,42.3,50.3,33.6,33.5,24.2,89.3,2021-09-24,699
+866,Lava Blaze Duo 5G,Lava,https://innoreviews.com/phones/lava-blaze-duo-5g,42.3,30.1,60.1,32.3,47.8,52,2024-12-20,
+867,Motorola Moto G Power (2026),Motorola,https://innoreviews.com/phones/motorola-moto-g-power-2026,42.3,21.8,50.6,45.9,48.3,68,2026-01-08,299.99
+868,Motorola Moto G57,Motorola,https://innoreviews.com/phones/motorola-moto-g57,42.3,21.8,46.6,34.1,48.3,100,2025-11-05,
+869,vivo V30e,vivo,https://innoreviews.com/phones/vivo-v30e,42.3,21.8,51.7,49.8,56.8,41.3,2024-05-09,
+870,iQOO Z9 5G (India),iQOO,https://innoreviews.com/phones/iqoo-z9-india,42.2,21.8,57.8,42.6,52.1,52,2024-03-12,
+871,POCO X3 Pro,Xiaomi,https://innoreviews.com/phones/poco-x3-pro,42.2,32.2,60.2,31.3,49.4,44,2021-03-30,249
+872,HONOR X8c,Honor,https://innoreviews.com/phones/honor-x8c,42.1,26.2,57.7,54.6,48.7,20,2025-01-14,
+873,iQOO Z9x 5G,iQOO,https://innoreviews.com/phones/iqoo-z9x,42.1,25.3,45.4,29,61.5,73.3,2024-04-24,
+874,Motorola Moto G Power (2025),Motorola,https://innoreviews.com/phones/motorola-moto-g-power-2025,42.1,25.3,47.1,42.6,49.1,68,2025-02-06,299.99
+875,nubia Flip 2,nubia,https://innoreviews.com/phones/nubia-flip-2,42.1,32.3,49.8,34.1,41.3,73.3,2025-01-23,
+876,OPPO F29 5G,OPPO,https://innoreviews.com/phones/oppo-f29,42.1,21.8,54.5,30.7,66.6,52,2025-03-27,
+877,OPPO Reno11 F 5G,OPPO,https://innoreviews.com/phones/oppo-reno-11-f,42.1,21.8,53.7,35.7,58.4,60,2024-02-08,
+878,realme NARZO 70 5G,realme,https://innoreviews.com/phones/realme-narzo-70-5g,42.1,28.8,58.2,30.7,52.5,52,2024-04-25,
+879,vivo T5x 5G,vivo,https://innoreviews.com/phones/vivo-t5x-5g,42.1,21.8,46.9,34.1,70.9,52,2026-03-24,
+880,Motorola moto g37 power,Motorola,https://innoreviews.com/phones/motorola-moto-g37-power,42,25.3,40.8,29,65.2,73.3,2026-05-15,
+881,OPPO A5 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-a5-pro-5g,42,25.3,45.2,29,60,76,2025-02-24,
+882,vivo Y200e 5G,vivo,https://innoreviews.com/phones/vivo-y200e-5g,42,25.8,51.8,30.7,52.1,73.3,2024-02-22,
+883,realme C100,realme,https://innoreviews.com/phones/realme-c100,41.9,21.8,46.8,29,71.3,60,2026-04-08,
+884,Redmi Note 17,Redmi,https://innoreviews.com/phones/redmi-note-17-4g,41.9,25.8,52.3,30.7,71.3,33.3,2026-08-28,250
+885,Samsung Galaxy A34 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a34-5g,41.9,26.3,45.2,41.7,43.7,78.7,2023-03-24,399
+886,TCL 50 XL NXTPAPER 5G,TCL,https://innoreviews.com/phones/tcl-50-xl-nxtpaper-5g,41.9,23,58.6,34.1,38.9,86.7,2024-07-17,199
+887,vivo T5 4G,vivo,https://innoreviews.com/phones/vivo-t5-4g,41.9,25.8,42.5,34.1,70.9,46.7,2026-04-29,
+888,vivo Y400 4G,vivo,https://innoreviews.com/phones/vivo-y400-4g,41.9,26.2,56.3,29,61.5,46.7,2025-07-30,
+889,Blackview BL7000 Pro,Blackview,https://innoreviews.com/phones/blackview-bl7000-pro,41.8,25.3,40.2,34.1,66.7,60,2026-07-08,369.99
+890,Ulefone Armor 25T,Ulefone,https://innoreviews.com/phones/ulefone-armor-25t,41.8,27,50.2,34.1,67.3,33.3,2024-07-11,
+891,vivo V30 Lite 4G,vivo,https://innoreviews.com/phones/vivo-v30-lite-4g,41.8,26.2,56.3,29,61,46.7,2024-04-04,
+892,Motorola Moto G56 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g56,41.7,30,47.3,34.1,48.3,68,2025-05-29,
+893,Redmi M100,Xiaomi,https://innoreviews.com/phones/redmi-m100,41.7,21.8,40.9,20.5,71.3,86.7,2026-08-19,
+894,vivo Y31 5G,vivo,https://innoreviews.com/phones/vivo-y31-5g,41.7,24.7,39.6,29,66.2,73.3,2025-09-15,
+895,KingKong ES 5,Cubot,https://innoreviews.com/phones/cubot-kingkong-es-5,41.6,25.3,42.9,32.3,78.2,33.3,2026-07-08,149.99
+896,HMD Vibe2 Pro 5G,HMD,https://innoreviews.com/phones/hmd-vibe2-pro-5g,41.6,25.3,44.2,31.6,57.3,73.3,2026-10-08,
+897,Honor X9b,Honor,https://innoreviews.com/phones/honor-x9b,41.6,21.8,49.4,35.6,65.7,49.3,2023-10-25,399
+898,iPhone 12 Pro,Apple,https://innoreviews.com/phones/iphone-12-pro,41.6,46.4,32.6,37,24.2,89.3,2020-10-23,999
+899,OPPO F27 Pro+ 5G,OPPO,https://innoreviews.com/phones/oppo-f27-pro-plus,41.6,28.8,52.5,30.6,58.4,46.7,2024-06-20,
+900,vivo Y200 Pro 5G,vivo,https://innoreviews.com/phones/vivo-y200-pro-5g,41.6,24.7,51.6,44.1,52.1,46.7,2024-05-21,
+901,OPPO Reno12 F 4G,OPPO,https://innoreviews.com/phones/oppo-reno-12-f-4g,41.5,26.2,58.3,34.1,52.5,46.7,2024-08-01,
+902,Infinix NOTE 40X 5G,Infinix,https://innoreviews.com/phones/infinix-note-40x-5g,41.4,27.6,49.6,33.9,38.8,86.7,2024-08-09,
+903,POCO F3,Xiaomi,https://innoreviews.com/phones/poco-f3,41.4,34.8,47.5,31.3,43.3,65.3,2021-03-27,349
+904,Redmi Note 14 (4G),Xiaomi,https://innoreviews.com/phones/redmi-note-14-4g,41.4,28.3,50.9,36.4,52.6,49.3,2025-01-10,199
+905,TCL 60 5G,TCL,https://innoreviews.com/phones/tcl-60-5g,41.4,24.2,50.7,29,40.7,100,2025-05-01,
+906,vivo Y37 Pro,vivo,https://innoreviews.com/phones/vivo-y37-pro,41.4,25.8,41.1,29,61.5,73.3,2024-08-29,
+907,HONOR Play 60 Plus,Honor,https://innoreviews.com/phones/honor-play-60-plus,41.3,28,40.8,29,58.1,73.3,2024-06-28,
+908,Infinix NOTE 50x 5G,Infinix,https://innoreviews.com/phones/infinix-note-50x-5g,41.3,33.4,44.3,29,57.2,52,2025-03-27,
+909,TECNO SPARK 50 5G,Tecno,https://innoreviews.com/phones/tecno-spark-50-5g,41.3,21.8,48.5,29,66.6,60,2026-04-03,
+910,Ulefone Armor Mini 20 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-mini-20-pro,41.3,25.3,42.7,34.1,61.8,60,2024-10-21,
+911,vivo T3x 5G,vivo,https://innoreviews.com/phones/vivo-t3x-5g,41.3,21.8,46.8,29,61.5,73.3,2024-04-17,
+912,Xiaomi 13 Lite,Xiaomi,https://innoreviews.com/phones/xiaomi-13-lite,41.3,29.5,45.9,34.1,53.7,57.3,2023-03-01,499
+913,Blackview BV8100,Blackview,https://innoreviews.com/phones/blackview-bv8100,41.2,28.1,40.6,35.2,71.3,33.3,2024-05-01,
+914,Google Pixel 6a,Google,https://innoreviews.com/phones/google-pixel-6a,41.2,45,30.4,32.8,33.3,84,2022-07-28,449
+915,HONOR X60,Honor,https://innoreviews.com/phones/honor-x60,41.2,32.4,44.1,33.9,56.2,46.7,2024-10-25,
+916,Redmi Note 17 5G,Xiaomi,https://innoreviews.com/phones/redmi-note-17-5g,41.2,21.8,49.8,29,71.3,46.7,2026-08-06,
+917,Samsung Galaxy A17 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a17-5g,41.2,29.1,44,41.9,43.7,65.3,2025-08-18,199.99
+918,TCL 50 XL 5G,TCL,https://innoreviews.com/phones/tcl-50-xl-5g,41.2,23,60.3,29,38.9,86.7,2024-04-25,159.99
+919,Ulefone Armor X16 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-x16-pro,41.2,25.3,39,32.3,66.7,60,2025-07-01,
+920,HONOR 200 Smart,Honor,https://innoreviews.com/phones/honor-200-smart,41.1,25.8,44.1,29,50.6,86.7,2024-09-13,
+921,OPPO K14 5G,OPPO,https://innoreviews.com/phones/oppo-k14-5g,41.1,21.8,46.5,29,71.3,52,2026-03-20,
+922,OUKITEL WP55 S,Oukitel,https://innoreviews.com/phones/oukitel-wp55-s,41.1,30.6,40.4,35.7,66.7,33.3,2025-09-01,239.99
+923,TECNO SPARK 30 Pro,Tecno,https://innoreviews.com/phones/tecno-spark-30-pro,41.1,28.4,50.1,34.9,47.8,60,2024-09-23,
+924,iPhone 12 mini,Apple,https://innoreviews.com/phones/iphone-12-mini,41,46.2,33.6,33.5,23.7,89.3,2020-11-13,699
+925,iPhone SE (3rd gen),Apple,https://innoreviews.com/phones/iphone-se-3,41,53,21.3,31.9,27.7,89.3,2022-03-18,429
+926,realme NARZO 70x 5G,realme,https://innoreviews.com/phones/realme-narzo-70x-5g,41,24.1,50.9,29,52.5,73.3,2024-04-24,
+927,Sony Xperia 10 VI,Sony,https://innoreviews.com/phones/sony-xperia-10-vi,41,21.8,35.3,40.6,46.4,100,2024-06-10,
+928,Motorola Moto G67 Power 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g67-power,40.9,21.8,46.6,34.1,65.2,52,2025-11-12,
+929,OUKITEL WP63,Oukitel,https://innoreviews.com/phones/oukitel-wp63,40.9,21.8,35.2,33.1,66.7,73.3,2026-10-14,
+930,Realme 16x 5G,realme,https://innoreviews.com/phones/realme-16x-5g,40.9,24.2,49.9,29,71.3,36,2026-08-12,
+931,TECNO SPARK 20 Pro+,Tecno,https://innoreviews.com/phones/tecno-spark-20-pro-plus,40.9,28.1,45.4,39,47.8,60,2024-02-09,
+932,Ulefone Armor 22 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-22-pro,40.9,28.6,44.5,30.6,62.9,46.7,2026-08-11,239.99
+933,vivo Y31d,vivo,https://innoreviews.com/phones/vivo-y31d,40.9,25.8,42.5,29,70.9,46.7,2026-01-28,
+934,iPhone 12,Apple,https://innoreviews.com/phones/iphone-12,40.8,45.9,32.6,33.5,24.2,89.3,2020-10-23,799
+935,Lava Play Ultra 5G,Lava,https://innoreviews.com/phones/lava-play-ultra-5g,40.8,33.4,48.2,31.6,47.8,52,2025-08-25,
+936,Cubot X90,Cubot,https://innoreviews.com/phones/cubot-x90,40.7,32.6,48.9,40.2,48.8,33.3,2024-06-17,
+937,nubia Focus 2 Ultra,nubia,https://innoreviews.com/phones/nubia-focus-2-ultra,40.7,21.8,58.8,34.1,47.8,60,2025-04-30,
+938,CMF Phone 2 Pro,Nothing,https://innoreviews.com/phones/nothing-cmf-phone-2-pro,40.6,21.8,58.6,39.4,47.8,49.3,2025-05-05,279
+939,OUKITEL WP35 Pro,Oukitel,https://innoreviews.com/phones/oukitel-wp35-pro,40.6,27.6,29.6,35.7,66.7,60,2025-03-03,
+940,vivo Y600i,vivo,https://innoreviews.com/phones/vivo-y600i,40.6,24.7,42.6,29,70.9,46.7,2026-09-30,
+941,Lava Blaze Duo 3 5G,Lava,https://innoreviews.com/phones/lava-blaze-duo-3-5g,40.5,28.9,45.4,29,47.8,73.3,2026-01-19,
+942,POCO M7,POCO,https://innoreviews.com/phones/poco-m7-4g,40.4,26.2,50.5,29,66.7,33.3,2025-08-13,
+943,Samsung Galaxy A53 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a53-5g,40.4,20,44.7,48.4,43.7,70.7,2022-04-01,449
+944,TCL 60 SE NXTPAPER 5G,TCL,https://innoreviews.com/phones/tcl-60-se-nxtpaper-5g,40.4,25.3,50.7,29,40.7,86.7,2025-05-01,
+945,vivo T5 Lite 44W 5G,vivo,https://innoreviews.com/phones/vivo-t5-lite-44w-5g,40.4,27.5,42,29,66.2,46.7,2026-07-22,
+946,Blackview FORT 5,Blackview,https://innoreviews.com/phones/blackview-fort-5,40.3,30.6,45.5,42.8,50.5,33.3,2026-03-01,
+947,Motorola Moto G77 Power,Motorola,https://innoreviews.com/phones/motorola-moto-g77-power,40.3,21.8,43.4,34.1,65.2,52,2026-07-13,
+948,POCO C95 Pro,POCO,https://innoreviews.com/phones/poco-c95-pro,40.3,21.8,38.5,29,71.3,60,2026-10-01,
+949,vivo Y29 5G,vivo,https://innoreviews.com/phones/vivo-y29-5g,40.3,25.3,40.9,29,56.8,73.3,2024-12-24,
+950,itel RS4,itel,https://innoreviews.com/phones/itel-rs4,40.2,30.3,50.5,29,52.5,46.7,2024-04-15,
+951,POCO X3 NFC,Xiaomi,https://innoreviews.com/phones/poco-x3-nfc,40.2,23.6,60.2,34.2,49.4,44,2020-09-08,229
+952,realme 12x 5G,realme,https://innoreviews.com/phones/realme-12x-5g,40.2,24.1,46.6,29,52.5,73.3,2024-04-10,
+953,Redmi 17,Xiaomi,https://innoreviews.com/phones/redmi-17-4g,40.2,20,40.9,29,71.3,60,2026-08-10,
+954,Ulefone Armor Mini 20T Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-mini-20t-pro,40.1,21.8,31.4,34.1,72.4,60,2024-10-21,
+955,CMF Phone 1,Nothing,https://innoreviews.com/phones/nothing-cmf-phone-1,40,21.8,51.5,30.7,67.2,36,2024-07-12,199
+956,TCL 60R 5G,TCL,https://innoreviews.com/phones/tcl-60r-5g,40,24.2,50.7,29,40.7,86.7,2025-05-01,
+957,iQOO Z11 Lite 44W 5G,iQOO,https://innoreviews.com/phones/iqoo-z11-lite-44w,39.9,24.2,42,29,66.2,52,2026-07-30,
+958,Philips S7221 5G,Philips,https://innoreviews.com/phones/philips-s7221-5g,39.9,21.8,65.7,32.3,45.4,46.7,2026-09-02,
+959,vivo Y39 5G,vivo,https://innoreviews.com/phones/vivo-y39-5g,39.9,25.8,39.6,29,66.2,52,2025-03-27,
+960,Lava Bold 5G,Lava,https://innoreviews.com/phones/lava-bold-5g,39.8,25.3,62.9,32.3,47.8,36,2025-04-08,
+961,Ulefone Note 17 Pro,Ulefone,https://innoreviews.com/phones/ulefone-note-17-pro,39.8,30.3,49.8,39,48.3,33.3,2024-01-25,
+962,OPPO A5 5G,OPPO,https://innoreviews.com/phones/oppo-a5-5g,39.7,21.8,45.2,29,61.9,60,2025-05-15,
+963,vivo Y21 5G,vivo,https://innoreviews.com/phones/vivo-y21-5g,39.7,25.3,42,29,66.2,46.7,2026-03-25,
+964,HONOR X7d,Honor,https://innoreviews.com/phones/honor-x7d,39.6,21.8,38.6,33.9,62.8,60,2025-08-25,
+965,vivo Y300 Plus 5G,vivo,https://innoreviews.com/phones/vivo-y300-plus,39.6,24.7,51.6,34.1,52.1,46.7,2024-10-16,
+966,Ulefone Armor Mini 20,Ulefone,https://innoreviews.com/phones/ulefone-armor-mini-20,39.5,28.1,42.7,34.1,61.8,33.3,2024-11-11,
+967,vivo Y29 4G,vivo,https://innoreviews.com/phones/vivo-y29-4g,39.5,26.2,39.6,29,66.2,46.7,2025-02-24,
+968,Cubot KingKong Ace 5,Cubot,https://innoreviews.com/phones/cubot-kingkong-ace-5,39.4,21.8,50.5,30.5,66.7,33.3,2025-12-26,
+969,Redmi Note 13 (4G),Xiaomi,https://innoreviews.com/phones/redmi-note-13-4g,39.4,26.2,50.9,35.6,47.8,46.7,2024-01-15,179
+970,HONOR X7b 5G,Honor,https://innoreviews.com/phones/honor-x7b-5g,39.3,21.8,35,33.9,58.1,73.3,2024-04-04,
+971,Blackview FORT 200,Blackview,https://innoreviews.com/phones/blackview-fort-200,39.2,30.6,40.2,42.8,50.5,33.3,2026-04-15,
+972,Doogee Fire 7 Pro,Doogee,https://innoreviews.com/phones/doogee-fire-7-pro,39.2,25.3,29.1,32.3,66.7,60,2025-12-01,
+973,Doogee Fire 7 Ultra,Doogee,https://innoreviews.com/phones/doogee-fire-7-ultra,39.2,25.3,29.1,32.3,66.7,60,2025-12-23,379
+974,HONOR X9c Smart,Honor,https://innoreviews.com/phones/honor-x9c-smart,39.2,25.3,44.1,35.6,56.2,44,2024-12-11,
+975,Infinix HOT 50 Pro,Infinix,https://innoreviews.com/phones/infinix-hot-50-pro,39.1,21.8,56.1,29,47.8,60,2024-10-27,
+976,Samsung Galaxy A16 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a16-5g,39.1,27.1,36.6,30.1,55.7,65.3,2024-10-14,199
+977,Huawei nova 12 SE,Huawei,https://innoreviews.com/phones/huawei-nova-12-se,39,21.1,54.5,39,53.5,33.3,2024-04-01,
+978,Blackview BV7300,Blackview,https://innoreviews.com/phones/blackview-bv7300,38.9,20,29.1,34.1,71.3,60,2025-05-01,
+979,Moto G45 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g45,38.9,26,49.5,30.7,38.8,73.3,2024-08-28,
+980,realme 12 Lite,realme,https://innoreviews.com/phones/realme-12-lite,38.9,26.2,43.3,33.9,47.8,60,2024-04-20,
+981,realme NARZO 80x 5G,realme,https://innoreviews.com/phones/realme-narzo-80x-5g,38.9,21.8,46.4,30.1,61.9,46.7,2025-04-11,
+982,HONOR 90 Smart,Honor,https://innoreviews.com/phones/honor-90-smart,38.8,20,35,33.9,51.8,86.7,2024-03-26,
+983,Redmi Note 13 5G,Xiaomi,https://innoreviews.com/phones/redmi-note-13-5g,38.8,21.8,45.5,35.6,47.8,65.3,2024-01-10,229
+984,HONOR Play 80 Plus,Honor,https://innoreviews.com/phones/honor-play-80-plus,38.7,25.3,40.6,20.5,71.3,46.7,2026-05-05,
+985,HONOR X7c,Honor,https://innoreviews.com/phones/honor-x7c,38.7,21.8,38.6,33.9,58.1,60,2024-10-18,
+986,OPPO A6x 5G,OPPO,https://innoreviews.com/phones/oppo-a6x-5g,38.7,24.2,46.5,20.5,66.6,46.7,2025-12-02,
+987,OPPO K15x,OPPO,https://innoreviews.com/phones/oppo-k15x,38.7,24.2,46.5,20.5,66.6,46.7,2026-09-30,
+988,realme P3x 5G,realme,https://innoreviews.com/phones/realme-p3x-5g,38.7,21.8,46.4,29,61.9,46.7,2025-02-18,
+989,Cubot KingKong Power 5,Cubot,https://innoreviews.com/phones/cubot-kingkong-power-5,38.6,27.3,36.4,32.3,66.7,33.3,2025-05-12,
+990,Motorola Moto G47,Motorola,https://innoreviews.com/phones/motorola-moto-g47,38.6,21.8,40.8,33.9,42.3,86.7,2026-05-01,
+991,Redmi 15,Xiaomi,https://innoreviews.com/phones/redmi-15-4g,38.6,21.8,50.5,29,66.7,28,2025-08-01,
+992,Doogee Fire 6 Power,Doogee,https://innoreviews.com/phones/doogee-fire-6-power,38.5,21.1,35.2,29,66.7,60,2024-12-01,
+993,Infinix HOT 70,Infinix,https://innoreviews.com/phones/infinix-hot-70,38.5,21.8,44.2,29,61.9,49.3,2026-05-02,
+994,REDMI 15C 5G,Redmi,https://innoreviews.com/phones/redmi-15c-5g,38.5,25.3,38.4,29,57.3,60,2025-09-18,
+995,vivo Y21d,vivo,https://innoreviews.com/phones/vivo-y21d,38.5,28.9,30.5,29,66.2,46.7,2025-09-28,
+996,OnePlus N6,OnePlus,https://innoreviews.com/phones/oneplus-n6,38.4,20,43.6,29,71.3,36,2026-07-04,
+997,OPPO A3 (China),OPPO,https://innoreviews.com/phones/oppo-a3-china,38.4,26.9,46.8,29,52.5,46.7,2024-07-05,
+998,realme P3 Lite 5G,realme,https://innoreviews.com/phones/realme-p3-lite-5g,38.4,24.2,44.1,26.2,61.9,46.7,2025-09-22,
+999,Doogee Blade20 Turbo,Doogee,https://innoreviews.com/phones/doogee-blade20-turbo,38.3,21.8,31.4,30.7,66.7,60,2025-05-01,
+1000,Doogee Fire 7,Doogee,https://innoreviews.com/phones/doogee-fire-7,38.3,24.2,35.2,32.3,57.6,60,2025-08-01,
+1001,Redmi 17C 5G,Xiaomi,https://innoreviews.com/phones/redmi-17c-5g,38.3,24.2,39.1,29,57.3,60,2026-08-25,
+1002,vivo Y50 5G,vivo,https://innoreviews.com/phones/vivo-y50-china,38.3,27.6,38,20.5,61.5,60,2025-07-21,
+1003,Doogee Blade10 Max,Doogee,https://innoreviews.com/phones/doogee-blade10-max,38.2,21.1,35.2,29,78.2,33.3,2024-10-01,299
+1004,Huawei P30 Pro,Huawei,https://innoreviews.com/phones/huawei-p30-pro,38.2,28.9,30.1,55,45.8,33.3,2019-03-26,999
+1005,iPhone 11 Pro Max,Apple,https://innoreviews.com/phones/iphone-11-pro-max,38.2,36.1,32.4,37,30.4,73.3,2019-09-20,1099
+1006,Lava Blaze Curve 5G,Lava,https://innoreviews.com/phones/lava-blaze-curve-5g,38.2,21.8,48.7,35.7,47.8,52,2024-03-11,
+1007,Ulefone Note 18 Ultra,Ulefone,https://innoreviews.com/phones/ulefone-note-18-ultra,38.2,20,45.1,43,43.1,60,2024-05-09,
+1008,Blackview ROCK 2 Pro,Blackview,https://innoreviews.com/phones/blackview-rock-2-pro,38.1,21.8,38.3,22.9,66.7,60,2026-01-27,
+1009,nubia A77 5G,nubia,https://innoreviews.com/phones/nubia-a77-5g,38.1,27.9,47.7,29,42.1,60,2026-08-13,
+1010,OPPO A3 Pro 5G,OPPO,https://innoreviews.com/phones/oppo-a3-pro-5g,38.1,21.8,45.2,29,53.4,60,2024-06-21,
+1011,Realme P4x (4G),realme,https://innoreviews.com/phones/realme-p4x-4g,38.1,26,41.3,29,71.3,20,2026-06-23,
+1012,TCL 50 5G,TCL,https://innoreviews.com/phones/tcl-50-5g,38.1,23,38,29,38.9,100,2024-04-01,
+1013,Huawei Enjoy 90 Plus,Huawei,https://innoreviews.com/phones/huawei-enjoy-90-plus,38,31.1,38.6,29,66,20,2026-04-02,
+1014,Infinix HOT 60 5G,Infinix,https://innoreviews.com/phones/infinix-hot-60-5g,38,30,45,29,40.7,60,2025-07-11,
+1015,POCO M6 Plus 5G,Xiaomi,https://innoreviews.com/phones/poco-m6-plus-5g,38,25.8,50.1,34.9,48.1,36,2024-08-05,
+1016,TCL 60 NXTPAPER 4G,TCL,https://innoreviews.com/phones/tcl-60-nxtpaper-4g,38,21.8,38.5,39,49.7,60,2025-05-01,
+1017,TECNO SPARK 50s 5G,Tecno,https://innoreviews.com/phones/tecno-spark-50s-5g,38,21.8,38.3,29,66.6,46.7,2026-10-20,
+1018,Doogee S punk,Doogee,https://innoreviews.com/phones/doogee-s-punk,37.7,20,51.1,30.7,66.7,20,2024-06-30,
+1019,HMD Crest Max 5G,HMD,https://innoreviews.com/phones/hmd-crest-max-5g,37.7,21.8,45,39.5,47.8,46.7,2024-07-25,
+1020,HMD XR21,HMD,https://innoreviews.com/phones/hmd-xr21,37.7,23.6,40.7,32.3,46,68,2024-05-14,
+1021,itel A300+,itel,https://innoreviews.com/phones/itel-a300-plus,37.7,20,50.5,20.5,57.6,60,2026-09-30,
+1022,Doogee V20S,Doogee,https://innoreviews.com/phones/doogee-v20s,37.6,25.3,31.3,31.6,57.3,60,2024-03-01,
+1023,Honor X9a,Honor,https://innoreviews.com/phones/honor-x9a,37.6,23.6,44.1,32.3,51.6,49.3,2023-01-05,299
+1024,Redmi Note 10 Pro,Xiaomi,https://innoreviews.com/phones/redmi-note-10-pro,37.6,23.6,46.9,35.6,48,44,2021-03-16,279
+1025,Motorola Moto G (2025),Motorola,https://innoreviews.com/phones/motorola-moto-g-2025,37.5,24.2,39.9,30.7,46.4,68,2025-01-30,199.99
+1026,Ulefone Armor X31 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-x31-pro,37.5,25.3,38.3,32.3,48.7,60,2025-01-01,
+1027,HONOR X60i,Honor,https://innoreviews.com/phones/honor-x60i,37.4,25.3,48,29,48.7,46.7,2024-08-02,
+1028,Huawei Enjoy 90,Huawei,https://innoreviews.com/phones/huawei-enjoy-90,37.4,28.9,38.6,29,66,20,2026-04-23,
+1029,Samsung Galaxy A07 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a07-5g,37.4,25.3,38.4,29,53.1,57.3,2026-01-30,
+1030,TECNO SPARK 40,Tecno,https://innoreviews.com/phones/tecno-spark-40,37.4,21.1,48.5,29,54.3,46.7,2025-07-02,
+1031,ZTE Blade A76 5G,ZTE,https://innoreviews.com/phones/zte-blade-a76,37.4,27.9,43.8,29,49.1,46.7,2025-06-03,
+1032,OPPO K13x 5G,OPPO,https://innoreviews.com/phones/oppo-k13x-5g,37.3,21.8,45.2,29,61.9,36,2025-06-23,
+1033,Samsung Galaxy A17 4G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a17-4g,37.3,28,34.4,41.9,43.7,49.3,2025-09-18,
+1034,Samsung Galaxy A18 4G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a18-4g,37.3,20,46,41.9,43.7,49.3,2026-09-18,
+1035,Samsung Galaxy XCover7 Pro,Samsung,https://innoreviews.com/phones/samsung-galaxy-xcover7-pro,37.3,21.3,44.4,30.1,32.7,94.7,2025-04-14,599.99
+1036,Blackview Hero 10,Blackview,https://innoreviews.com/phones/blackview-hero-10,37.2,30.3,33.6,39,43,49.3,2024-05-20,
+1037,HONOR 200 Lite,Honor,https://innoreviews.com/phones/honor-200-lite,37.2,25.3,43.1,42.8,44,36,2024-05-16,
+1038,Doogee Note59 Pro,Doogee,https://innoreviews.com/phones/doogee-note59-pro,37.1,20,38.3,20,67.3,60,2025-04-14,
+1039,Huawei nova Y73,Huawei,https://innoreviews.com/phones/huawei-nova-y73,37.1,28.9,30.5,29,66,33.3,2025-05-28,
+1040,Motorola Moto G37,Motorola,https://innoreviews.com/phones/motorola-moto-g37,37.1,20,40.8,29,42.3,86.7,2026-04-29,
+1041,OPPO A6x,OPPO,https://innoreviews.com/phones/oppo-a6x,37.1,25.1,46.5,20.5,70.9,20,2025-12-02,
+1042,realme 14x 5G,realme,https://innoreviews.com/phones/realme-14x-5g,37.1,21.8,44.1,29,61.9,36,2024-12-18,
+1043,Samsung Galaxy F70e 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-f70e-5g,37.1,24.2,38.3,29,53.1,57.3,2026-02-17,
+1044,Meizu Blue 20,Meizu,https://innoreviews.com/phones/meizu-blue-20,37,21.8,45.9,20.5,49.2,73.3,2024-07-22,
+1045,POCO X6 Neo,POCO,https://innoreviews.com/phones/poco-x6-neo,37,25.3,45.5,35.6,47.8,36,2024-03-18,
+1046,Samsung Galaxy A52,Samsung,https://innoreviews.com/phones/samsung-galaxy-a52,37,23.1,35.6,48.4,39,54.7,2021-03-26,349
+1047,OUKITEL WP35,Oukitel,https://innoreviews.com/phones/oukitel-wp35,36.9,24.1,25.1,35.7,57.6,60,2024-05-13,
+1048,HMD Crest 5G,HMD,https://innoreviews.com/phones/hmd-crest-5g,36.8,20,45,37.9,47.8,46.7,2024-07-25,
+1049,Redmi 13 5G,Xiaomi,https://innoreviews.com/phones/redmi-13-5g,36.8,25.8,44.2,34.9,48.1,36,2024-07-09,
+1050,Blackview SHARK 9,Blackview,https://innoreviews.com/phones/blackview-shark-9,36.7,26.2,33,29,38.8,86.7,2024-11-11,
+1051,OUKITEL WP39,Oukitel,https://innoreviews.com/phones/oukitel-wp39,36.6,23,25.1,35.7,57.6,60,2024-12-24,319.99
+1052,Samsung Galaxy S10,Samsung,https://innoreviews.com/phones/samsung-galaxy-s10,36.6,39.3,35.4,37.4,26.4,49.3,2019-03-08,899
+1053,HONOR X7e,Honor,https://innoreviews.com/phones/honor-x7e,36.5,21.1,40.6,29,71.3,20,2026-05-19,
+1054,Motorola Moto G15 Power,Motorola,https://innoreviews.com/phones/motorola-moto-g15-power,36.5,21.1,36,29,55.8,60,2025-01-06,
+1055,OPPO A5 Pro 4G,OPPO,https://innoreviews.com/phones/oppo-a5-pro-4g,36.5,21.8,37.6,29,60,46.7,2025-03-17,
+1056,realme C83 5G,realme,https://innoreviews.com/phones/realme-c83-5g,36.5,20,51.2,20.5,57.6,46.7,2026-03-07,
+1057,Cubot P90,Cubot,https://innoreviews.com/phones/cubot-p90,36.4,30.6,47.5,32.3,39.8,33.3,2025-06-06,
+1058,Samsung Galaxy A24 (4G),Samsung,https://innoreviews.com/phones/samsung-galaxy-a24-4g,36.4,27,36.4,41.9,43.7,38.7,2023-05-12,249
+1059,Samsung Galaxy F16 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-f16-5g,36.4,25.3,37.3,30.1,43.7,65.3,2025-03-13,
+1060,Samsung Galaxy M16 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-m16-5g,36.4,25.3,37.3,30.1,43.7,65.3,2025-03-05,
+1061,vivo Y6t,vivo,https://innoreviews.com/phones/vivo-y6t,36.4,25.8,46.8,20.5,52.9,46.7,2026-04-27,
+1062,ZTE Blade A75 5G,ZTE,https://innoreviews.com/phones/zte-blade-a75-5g,36.4,20,50.5,29,49.1,46.7,2024-09-01,
+1063,OPPO A60,OPPO,https://innoreviews.com/phones/oppo-a60-4g,36.3,21.8,37.3,29,52.5,60,2024-04-26,
+1064,Doogee S Cyber,Doogee,https://innoreviews.com/phones/doogee-s-cyber,36.2,21.1,51.1,30.7,57.6,20,2024-06-01,237
+1065,HONOR X6e,Honor,https://innoreviews.com/phones/honor-x6e,36.2,20,40.6,29,71.3,20,2026-07-30,
+1066,POCO C85 5G,Xiaomi,https://innoreviews.com/phones/poco-c85-5g,36.2,21.8,44.1,29,57.3,36,2025-12-09,
+1067,realme P4 Lite 5G,realme,https://innoreviews.com/phones/realme-p4-lite-5g,36.1,24.2,48.1,20.5,57.6,36,2026-03-25,
+1068,Redmi 15A 5G,Xiaomi,https://innoreviews.com/phones/redmi-15a-5g,36.1,27.9,38.3,26.2,51.1,46.7,2026-04-03,
+1069,HMD Fusion,HMD,https://innoreviews.com/phones/hmd-fusion,36,21.8,30.6,42.8,47.8,52,2024-09-11,299
+1070,Infinix HOT 60 5G+,Infinix,https://innoreviews.com/phones/infinix-hot-60-5g-plus,36,27.9,45,29,40.7,46.7,2025-07-17,
+1071,POCO X5,Xiaomi,https://innoreviews.com/phones/poco-x5,36,23.6,44.8,29.8,47.8,44,2023-02-06,249
+1072,Motorola Moto G24 Power,Motorola,https://innoreviews.com/phones/motorola-moto-g24-power,35.9,21.8,32.1,29,55.8,60,2024-02-07,
+1073,OnePlus Nord N30 SE 5G,OnePlus,https://innoreviews.com/phones/oneplus-nord-n30-se-5g,35.9,20,42.4,29,47.8,60,2024-01-31,
+1074,OUKITEL P1,Oukitel,https://innoreviews.com/phones/oukitel-p1,35.9,28.1,46.5,34.1,40.2,33.3,2024-11-12,229.99
+1075,Redmi 15C 4G,Xiaomi,https://innoreviews.com/phones/redmi-15c-4g,35.9,21.8,44.1,29,57.3,33.3,2025-08-01,
+1076,Samsung Galaxy A08,Samsung,https://innoreviews.com/phones/samsung-galaxy-a08,35.9,27,36.2,29,53.1,41.3,2026-09-15,
+1077,Blackview SHARK 6,Blackview,https://innoreviews.com/phones/blackview-shark-6,35.8,21.8,55.8,21.8,38.8,60,2025-09-01,
+1078,HMD Vibe2 5G,HMD,https://innoreviews.com/phones/hmd-vibe2-5g,35.8,20,48.6,29,48.2,46.7,2026-05-26,
+1079,Motorola Moto G06 Power,Motorola,https://innoreviews.com/phones/motorola-moto-g06-power,35.8,20,39.2,29,57.6,46.7,2025-10-09,
+1080,Motorola Moto G17 Power,Motorola,https://innoreviews.com/phones/motorola-moto-g17-power,35.8,21.1,27.3,34.1,55.8,60,2026-01-28,
+1081,TCL K70 4G,TCL,https://innoreviews.com/phones/tcl-k70-4g,35.8,27.3,38.3,29,40.7,60,2026-03-01,
+1082,vivo Y19s Pro,vivo,https://innoreviews.com/phones/vivo-y19s-pro,35.8,21.1,33.3,29,61.5,46.7,2025-06-10,
+1083,itel A95 5G,itel,https://innoreviews.com/phones/itel-a95-5g,35.6,24.2,50.5,29,38.8,46.7,2025-04-17,
+1084,nubia Focus 5G,nubia,https://innoreviews.com/phones/nubia-focus-5g,35.6,20,48.7,33.9,42.1,46.7,2024-06-21,
+1085,OPPO A3x 5G,OPPO,https://innoreviews.com/phones/oppo-a3x-5g,35.6,24.2,45.2,20,53.4,46.7,2024-08-02,
+1086,OPPO A5i Pro,OPPO,https://innoreviews.com/phones/oppo-a5i-pro,35.6,21.8,37.6,29,61.9,33.3,2025-06-10,
+1087,Redmi Note 12 (4G),Xiaomi,https://innoreviews.com/phones/redmi-note-12-4g,35.6,26.2,46.9,30.1,47.8,28,2023-03-23,199
+1088,Huawei nova 12i,Huawei,https://innoreviews.com/phones/huawei-nova-12i,35.5,21.1,44.6,33.9,50.7,33.3,2024-04-01,
+1089,Huawei nova 13i,Huawei,https://innoreviews.com/phones/huawei-nova-13i,35.5,21.1,44.6,33.9,50.7,33.3,2025-01-11,
+1090,iQOO Z11i,iQOO,https://innoreviews.com/phones/iqoo-z11i,35.5,25.8,42,20.5,52.9,46.7,2026-07-03,
+1091,nubia Focus 2 5G,nubia,https://innoreviews.com/phones/nubia-focus-2,35.5,21.8,43.8,35.6,42.1,46.7,2025-03-17,
+1092,OUKITEL P1 Pro,Oukitel,https://innoreviews.com/phones/oukitel-p1-pro,35.5,28.4,44.1,34.1,40.2,33.3,2025-09-01,
+1093,itel POWER 80,itel,https://innoreviews.com/phones/itel-power-80,35.4,20,50.5,29,57.6,20,2026-06-09,
+1094,OPPO A78 5G,OPPO,https://innoreviews.com/phones/oppo-a78,35.4,23.2,35.2,29,47.8,60,2023-01-16,249
+1095,TCL 50 SE,TCL,https://innoreviews.com/phones/tcl-50-se,35.4,20,46.8,29,47.9,46.7,2024-04-08,
+1096,Infinix HOT 60i,Infinix,https://innoreviews.com/phones/infinix-hot-60i,35.3,21.1,45,29,54,33.3,2025-06-25,
+1097,Lava Blaze 3 5G,Lava,https://innoreviews.com/phones/lava-blaze-3-5g,35.3,24.2,35.4,29,38.8,73.3,2024-09-18,
+1098,vivo Y60,vivo,https://innoreviews.com/phones/vivo-y60-5g,35.3,25.8,41,20.5,52.9,46.7,2026-05-12,
+1099,realme C71,realme,https://innoreviews.com/phones/realme-c71,35.2,21.8,39.9,29,64.7,20,2025-05-20,
+1100,itel S25 Ultra,itel,https://innoreviews.com/phones/itel-s25-ultra,35.1,21.8,55.9,34.1,38.8,28,2024-11-09,
+1101,Lava Blaze X 5G,Lava,https://innoreviews.com/phones/lava-blaze-x-5g,35,21.8,44.1,32.3,47.8,36,2024-07-20,
+1102,Ulefone RugKing 5 Pro,Ulefone,https://innoreviews.com/phones/ulefone-rugking-5-pro,35,21.8,26.7,32.3,66.7,33.3,2026-03-16,
+1103,vivo Y11 5G,vivo,https://innoreviews.com/phones/vivo-y11-5g,35,24.2,42,20.5,52.9,46.7,2026-03-25,
+1104,Huawei nova 14i,Huawei,https://innoreviews.com/phones/huawei-nova-14i,34.9,21.1,43,29,61,20,2025-10-01,
+1105,Lava Storm Play 5G,Lava,https://innoreviews.com/phones/lava-storm-play-5g,34.9,30,38.3,29,38.8,46.7,2025-06-19,
+1106,realme C75,realme,https://innoreviews.com/phones/realme-c75,34.9,21.8,42.5,29,60.3,20,2024-11-26,
+1107,REDMI R70,Xiaomi,https://innoreviews.com/phones/redmi-r70,34.9,29,38.8,20.5,48.2,46.7,2026-04-15,
+1108,Samsung Galaxy M15 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-m15-5g,34.9,21.8,35.1,30.1,53.1,46.7,2024-04-08,
+1109,TCL 50 XE NXTPAPER 5G,TCL,https://innoreviews.com/phones/tcl-50-xe-nxtpaper-5g,34.9,23,35.2,29,38.9,73.3,2024-07-17,149.99
+1110,TECNO SPARK 30C,Tecno,https://innoreviews.com/phones/tecno-spark-30c,34.9,21.8,50.5,29,38.8,46.7,2024-09-09,
+1111,vivo Y29t 5G,vivo,https://innoreviews.com/phones/vivo-y29t-5g,34.9,25.3,29.1,29,48.2,60,2025-06-17,
+1112,HONOR Play 60,Honor,https://innoreviews.com/phones/honor-play-60,34.8,27.6,40.8,20.5,48.2,46.7,2025-04-03,
+1113,Huawei nova Y74,Huawei,https://innoreviews.com/phones/huawei-nova-y74,34.8,21.8,29.5,29,66,33.3,2026-06-08,
+1114,POCO C85,Xiaomi,https://innoreviews.com/phones/poco-c85,34.8,21.8,38.4,29,57.3,33.3,2025-09-01,
+1115,Ulefone RugKing 4 Pro,Ulefone,https://innoreviews.com/phones/ulefone-rugking-4-pro,34.8,21.8,38.3,28.8,57.6,33.3,2025-12-08,
+1116,OnePlus N6x,OnePlus,https://innoreviews.com/phones/oneplus-n6x,34.7,20,42,20.5,57.6,46.7,2026-08-04,
+1117,realme C73 5G,realme,https://innoreviews.com/phones/realme-c73-5g,34.7,24.2,39.6,26.2,48.2,46.7,2025-06-02,
+1118,realme NARZO 80 Lite 5G,realme,https://innoreviews.com/phones/realme-narzo-80-lite-5g,34.7,24.2,39.6,26.2,48.2,46.7,2025-06-20,
+1119,realme NARZO N65 5G,realme,https://innoreviews.com/phones/realme-narzo-n65-5g,34.7,25.3,44.1,29,38.8,46.7,2024-05-28,
+1120,Samsung Galaxy A16 4G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a16-4g,34.7,27.1,34.4,30.1,43.7,49.3,2024-11-20,
+1121,Ulefone Armor X16,Ulefone,https://innoreviews.com/phones/ulefone-armor-x16,34.7,20,29.9,30.5,66.7,33.3,2025-07-01,
+1122,Infinix HOT 50 5G,Infinix,https://innoreviews.com/phones/infinix-hot-50-5g,34.6,25.3,44.3,28.8,38.8,46.7,2024-09-05,
+1123,Moto G35 5G,Motorola,https://innoreviews.com/phones/motorola-moto-g35,34.6,20,47.3,30.7,38.8,52,2024-09-25,
+1124,Lava Virat V1 5G,Lava,https://innoreviews.com/phones/lava-virat-v1-5g,34.5,20,50.5,20.5,48.2,46.7,2026-07-31,
+1125,Mivi One 5G,Mivi,https://innoreviews.com/phones/mivi-one-5g,34.4,25.8,38.3,29,48.2,36,2026-10-08,
+1126,TECNO SPARK 40C,Tecno,https://innoreviews.com/phones/tecno-spark-40c,34.4,21.1,48.5,20.5,48.2,46.7,2025-08-08,
+1127,itel Power 65,itel,https://innoreviews.com/phones/itel-power-65,34.3,28.9,50.5,29,38.8,20,2024-08-08,
+1128,Lava Storm Lite 5G,Lava,https://innoreviews.com/phones/lava-storm-lite-5g,34.3,20,50.5,29,38.8,46.7,2025-06-19,
+1129,nubia Music 2,nubia,https://innoreviews.com/phones/nubia-music-2,34.3,20,50.5,29,38.8,46.7,2025-01-07,
+1130,TECNO SPARK 50C,Tecno,https://innoreviews.com/phones/tecno-spark-50c,34.3,20,50.5,20.5,40.7,60,2026-09-16,
+1131,Ulefone Armor X32 Pro,Ulefone,https://innoreviews.com/phones/ulefone-armor-x32-pro,34.3,25.3,27.6,32.3,43.5,60,2025-04-14,
+1132,Ulefone Note 18 Pro,Ulefone,https://innoreviews.com/phones/ulefone-note-18-pro,34.3,20,37,44.5,43.1,33.3,2024-11-01,
+1133,Doogee Blade20 Ultra,Doogee,https://innoreviews.com/phones/doogee-blade20-ultra,34.2,21.8,35.2,29,57.6,33.3,2025-05-01,
+1134,ZTE Blade V70 Max,ZTE,https://innoreviews.com/phones/zte-blade-v70-max,34.2,20,50.5,29,51.6,20,2025-02-15,
+1135,Samsung Galaxy A15 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a15-5g,34.1,23,35.1,30.1,43.7,54.7,2023-12-16,199
+1136,TCL 605,TCL,https://innoreviews.com/phones/tcl-605,34.1,21.1,39.3,29,40.7,60,2025-06-01,
+1137,HMD Vibe 5G,HMD,https://innoreviews.com/phones/hmd-vibe-5g,33.9,20,35.2,29,38.8,73.3,2025-09-11,
+1138,Lava Virat V1 Pro 5G,Lava,https://innoreviews.com/phones/lava-virat-v1-pro-5g,33.9,20,44.5,29,48.2,36,2026-08-24,
+1139,POCO M6,POCO,https://innoreviews.com/phones/poco-m6-4g,33.9,21.8,37.1,34.9,48.1,33.3,2024-06-10,
+1140,vivo Y29s 5G,vivo,https://innoreviews.com/phones/vivo-y29s-5g,33.9,25.3,29.1,29,43.5,60,2025-04-15,
+1141,vivo Y36c,vivo,https://innoreviews.com/phones/vivo-y36c,33.8,27.6,36.4,29,38.8,46.7,2024-08-29,
+1142,Cubot KingKong Dura,Cubot,https://innoreviews.com/phones/cubot-kingkong-dura,33.7,25.3,42.9,32.3,38.8,33.3,2026-09-02,
+1143,Doogee Blade20 Pro,Doogee,https://innoreviews.com/phones/doogee-blade-20-pro,33.7,20,35.2,29,57.6,33.3,2025-08-12,
+1144,OPPO A5x 4G,OPPO,https://innoreviews.com/phones/oppo-a5x-4g,33.7,21.8,37.6,26.2,61.9,20,2025-05-15,
+1145,realme C75x,realme,https://innoreviews.com/phones/realme-c75x,33.7,21.1,39.6,29,58.1,20,2025-03-08,
+1146,Redmi 14C 5G,Xiaomi,https://innoreviews.com/phones/redmi-14c-5g,33.7,24.7,44.1,29,40.3,36,2025-01-06,
+1147,itel A50C,itel,https://innoreviews.com/phones/itel-a50c,33.6,20,73.3,20,34.5,20,2024-08-12,
+1148,POCO M5,Xiaomi,https://innoreviews.com/phones/poco-m5,33.6,27,45.6,29,38.8,28,2022-09-05,189
+1149,TECNO SPARK 30,Tecno,https://innoreviews.com/phones/tecno-spark-30,33.6,21.8,35.1,31.6,38.8,60,2024-09-21,
+1150,Redmi 13,Xiaomi,https://innoreviews.com/phones/redmi-13-4g,33.5,21.8,35.1,34.9,48.1,33.3,2024-06-03,
+1151,Samsung Galaxy A06 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-a06-5g,33.5,24.2,35.2,29,43.7,46.7,2025-02-19,
+1152,Samsung Galaxy M06 5G,Samsung,https://innoreviews.com/phones/samsung-galaxy-m06-5g,33.5,24.2,35.2,29,43.7,46.7,2025-02-27,
+1153,Blackview ROCK 1 Pro,Blackview,https://innoreviews.com/phones/blackview-rock-1-pro,33.4,21.1,29.1,22.9,66.7,33.3,2025-12-01,
+1154,HONOR 500 Smart 5G,Honor,https://innoreviews.com/phones/honor-500-smart-5g,33.4,25.3,35.2,29,41.3,46.7,2026-04-09,
+1155,Infinix HOT 50,Infinix,https://innoreviews.com/phones/infinix-hot-50,33.4,21.8,49.6,29,38.8,33.3,2024-09-30,
+1156,iPhone 11,Apple,https://innoreviews.com/phones/iphone-11,33.3,35.1,21.6,33.5,22.4,73.3,2019-09-20,699
+1157,itel S25,itel,https://innoreviews.com/phones/itel-s25,33.3,21.8,50.8,34.1,38.8,20,2024-11-09,
+1158,OPPO A40,OPPO,https://innoreviews.com/phones/oppo-a40,33.3,20,37.6,29,53.4,33.3,2024-09-09,
+1159,TCL 60 SE,TCL,https://innoreviews.com/phones/tcl-60-se,33.3,21.1,35.2,29,40.7,60,2025-07-01,
+1160,vivo T4 Lite 5G,vivo,https://innoreviews.com/phones/vivo-t4-lite-5g,33.3,25.3,33.3,29,48.2,36,2025-07-02,
+1161,vivo Y50e 5G,vivo,https://innoreviews.com/phones/vivo-y50e-5g,33.3,24.2,38,20.5,48.2,46.7,2026-01-06,
+1162,Doogee Fire 5 Ultra,Doogee,https://innoreviews.com/phones/doogee-fire-5-ultra,33.2,21.1,31.4,28.8,57.6,33.3,2025-12-01,199.99
+1163,Infinix SMART 10 Plus,Infinix,https://innoreviews.com/phones/infinix-smart-10-plus,33.2,20,44.4,20,48.2,46.7,2025-06-16,
+1164,OUKITEL WP52,Oukitel,https://innoreviews.com/phones/oukitel-wp52,33.2,23,20,28.8,52.9,60,2024-06-17,329
+1165,Redmi 10,Xiaomi,https://innoreviews.com/phones/redmi-10,33.2,20,46,29,38.8,44,2021-08-20,179
+1166,Redmi Note 11,Xiaomi,https://innoreviews.com/phones/redmi-note-11,33.2,20,35.9,30.1,47.8,44,2022-01-26,179
+1167,ZTE Axon 60,ZTE,https://innoreviews.com/phones/zte-axon-60,33.2,21.8,47.2,34.1,42.1,20,2024-05-07,
+1168,HONOR X6d 5G,Honor,https://innoreviews.com/phones/honor-x6d,33,24.2,35.2,29,41.3,46.7,2026-02-11,
+1169,Huawei nova Y72S,Huawei,https://innoreviews.com/phones/huawei-nova-y72s,33,21.8,35.2,29,51.6,33.3,2024-12-06,
+1170,Infinix HOT 50i,Infinix,https://innoreviews.com/phones/infinix-hot-50i,33,20,44.3,28.8,38.8,46.7,2024-09-23,
+1171,TECNO SPARK Go 3 Pro,Tecno,https://innoreviews.com/phones/tecno-spark-go-3-pro,33,20,50.5,20.5,40.7,46.7,2026-09-04,
+1172,POCO M7 5G,POCO,https://innoreviews.com/phones/poco-m7-5g,32.9,25.8,38.3,29,40.3,36,2025-03-07,
+1173,iQOO Z10 Lite 5G,iQOO,https://innoreviews.com/phones/iqoo-z10-lite-5g,32.8,25.3,30.5,29,48.2,36,2025-06-18,
+1174,Motorola Moto G17,Motorola,https://innoreviews.com/phones/motorola-moto-g17,32.8,21.1,27.3,34.1,40.7,60,2026-01-28,
+1175,Lava Yuva 2 5G,Lava,https://innoreviews.com/phones/lava-yuva-2-5g,32.7,20,29.1,29,38.8,73.3,2024-12-27,
+1176,OPPO K14 Lite,OPPO,https://innoreviews.com/phones/oppo-k14-lite,32.7,20,45.1,20.5,57.6,20,2026-09-16,
+1177,Realme P4s Lite,realme,https://innoreviews.com/phones/realme-p4s-lite,32.7,20,45.1,20.5,57.6,20,2026-10-08,
+1178,Redmi 14C,Xiaomi,https://innoreviews.com/phones/redmi-14c-4g,32.7,21.8,43.9,30.1,40.3,33.3,2024-08-30,
+1179,itel City 300 5G,itel,https://innoreviews.com/phones/itel-city-300-5g,32.6,20,50.5,20.5,38.8,46.7,2026-10-14,
+1180,OUKITEL C6,Oukitel,https://innoreviews.com/phones/oukitel-c6,32.6,27.6,29.1,29,40.2,46.7,2025-07-01,
+1181,TECNO SPARK Go 1,Tecno,https://innoreviews.com/phones/tecno-spark-go-1,32.6,20,50.5,20.5,38.8,46.7,2024-09-03,
+1182,TECNO SPARK Go 2,Tecno,https://innoreviews.com/phones/tecno-spark-go-2,32.6,20,50.5,20.5,38.8,46.7,2025-06-24,
+1183,ZTE Blade V70 Design,ZTE,https://innoreviews.com/phones/zte-blade-v70-design,32.6,21.1,48.7,30.7,42.1,20,2024-11-28,
+1184,Motorola Moto G24,Motorola,https://innoreviews.com/phones/motorola-moto-g24,32.5,21.8,32.1,29,38.8,60,2024-01-18,
+1185,realme C63,realme,https://innoreviews.com/phones/realme-c63,32.5,21.1,32.7,29,52.5,33.3,2024-06-05,
+1186,Doogee Blade 10 Ultra Energy,Doogee,https://innoreviews.com/phones/doogee-blade-10-ultra-energy,32.4,20,35.2,30.6,49.6,33.3,2025-07-03,219
+1187,HONOR X6c,Honor,https://innoreviews.com/phones/honor-x6c,32.4,21.1,39.7,29,51.5,20,2025-06-06,
+1188,Redmi Note 10S,Xiaomi,https://innoreviews.com/phones/redmi-note-10s,32.4,21.1,28.8,31.6,47.8,44,2021-05-18,229
+1189,Ulefone RugKing 3 Pro,Ulefone,https://innoreviews.com/phones/ulefone-rugking-3-pro,32.4,21.8,38.3,28.8,45.4,33.3,2025-12-08,119.99
+1190,Motorola Moto G06,Motorola,https://innoreviews.com/phones/motorola-moto-g06,32.3,20,38.3,29,40.7,46.7,2025-09-23,
+1191,Motorola Moto G15,Motorola,https://innoreviews.com/phones/motorola-moto-g15,32.3,20,31.8,29,40.7,60,2024-12-16,
+1192,Redmi A4 5G,Xiaomi,https://innoreviews.com/phones/redmi-a4-5g,32.3,20,44.1,29,40.3,36,2024-11-20,
+1193,HONOR Play 50,Honor,https://innoreviews.com/phones/honor-play-50,32.2,24.1,29.1,20.5,52,46.7,2024-04-19,
+1194,iPhone SE (2020),Apple,https://innoreviews.com/phones/iphone-se-2020,32.2,32.9,21.6,31.9,21.3,73.3,2020-04-24,399
+1195,vivo Y19s,vivo,https://innoreviews.com/phones/vivo-y19s,32.2,21.1,33.3,29,43.5,46.7,2024-10-15,
+1196,HONOR Play 60A,Honor,https://innoreviews.com/phones/honor-play-60a,32.1,24.2,38.8,20.5,41.6,46.7,2025-12-15,
+1197,Huawei nova Y72,Huawei,https://innoreviews.com/phones/huawei-nova-y72,32.1,28.9,20,29,51.6,33.3,2024-02-01,
+1198,itel Power 70,itel,https://innoreviews.com/phones/itel-power-70,32.1,28.9,38.6,20.5,48.2,20,2025-03-02,
+1199,itel S24,itel,https://innoreviews.com/phones/itel-s24,32.1,21.8,31.9,33.9,38.8,46.7,2024-04-23,
+1200,HMD Luma,HMD,https://innoreviews.com/phones/hmd-luma,31.9,20,38.3,29,38.8,46.7,2026-03-01,
+1201,realme C65,realme,https://innoreviews.com/phones/realme-c65,31.9,21.1,36.5,29,52.5,20,2024-04-04,
+1202,Samsung Galaxy A05s,Samsung,https://innoreviews.com/phones/samsung-galaxy-a05s,31.9,20,35,30.1,54.3,20,2023-10-02,
+1203,Samsung Galaxy A07s,Samsung,https://innoreviews.com/phones/samsung-galaxy-a07s,31.9,20,36.2,29,43.7,41.3,2026-09-07,
+1204,TCL 505,TCL,https://innoreviews.com/phones/tcl-505,31.9,20,38.4,29,38.9,46.7,2024-03-01,
+1205,itel A200+,itel,https://innoreviews.com/phones/itel-a200-plus,31.8,20,50.5,20.5,48.2,20,2026-02-01,
+1206,OnePlus N6 Lite,OnePlus,https://innoreviews.com/phones/oneplus-n6-lite,31.8,20,40.7,20.5,57.6,20,2026-09-22,
+1207,Ai+ Pulse 2 FE,Ai+,https://innoreviews.com/phones/ai-plus-pulse-2-fe,31.7,20,50.5,29,38.8,20,2026-10-07,
+1208,HONOR Play 80,Honor,https://innoreviews.com/phones/honor-play-80,31.7,25.3,35.2,20.5,41.6,46.7,2026-04-02,
+1209,itel P55+,itel,https://innoreviews.com/phones/itel-p55-plus,31.7,21.1,35.2,29,52.5,20,2024-02-13,
+1210,Redmi 12,Xiaomi,https://innoreviews.com/phones/redmi-12,31.7,21.1,45.1,29,38.8,28,2023-06-15,149
+1211,Doogee Fire 6,Doogee,https://innoreviews.com/phones/doogee-fire-6,31.6,20,31.4,29,57.6,20,2024-12-01,
+1212,Xiaomi Mi 11 Lite,Xiaomi,https://innoreviews.com/phones/xiaomi-mi-11-lite,31.6,23.6,35.4,32.3,40.8,28,2021-03-29,299
+1213,Blackview WAVE 10,Blackview,https://innoreviews.com/phones/blackview-wave-10,31.5,28.9,38.3,27.3,38.8,20,2026-05-15,
+1214,Doogee Blade20,Doogee,https://innoreviews.com/phones/doogee-blade20,31.5,20,31.4,21.8,57.6,33.3,2025-05-01,
+1215,Redmi Note 9 Pro,Xiaomi,https://innoreviews.com/phones/redmi-note-9-pro,31.5,23.1,29.7,32.3,46.6,28,2020-05-12,269
+1216,Infinix SMART 9,Infinix,https://innoreviews.com/phones/infinix-smart-9,31.4,20,44.3,20.5,38.8,46.7,2024-09-23,
+1217,iPhone XS Max,Apple,https://innoreviews.com/phones/iphone-xs-max,31.4,21.4,29.7,35.3,23,73.3,2018-09-21,1099
+1218,Samsung Galaxy A32 (4G),Samsung,https://innoreviews.com/phones/samsung-galaxy-a32-4g,31.4,20,36,33.1,38.8,38.7,2021-02-25,279
+1219,Blackview COLOR 8,Blackview,https://innoreviews.com/phones/blackview-color-8,31.3,21.8,36.4,29,48.2,20,2024-01-17,
+1220,Infinix SMART 10,Infinix,https://innoreviews.com/phones/infinix-smart-10,31.3,20,44.4,20,38.8,46.7,2025-06-10,
+1221,Infinix SMART 20 HD,Infinix,https://innoreviews.com/phones/infinix-smart-20-hd,31.3,20,44.4,20,38.8,46.7,2026-10-07,
+1222,Redmi Note 8 Pro,Xiaomi,https://innoreviews.com/phones/redmi-note-8-pro,31.3,30.3,29.7,33.1,34.1,28,2019-08-29,199
+1223,Ulefone RugKing,Ulefone,https://innoreviews.com/phones/ulefone-rugking,31.3,21.8,20.6,29,57.6,33.3,2025-09-15,
+1224,Lava Yuva 5G,Lava,https://innoreviews.com/phones/lava-yuva-5g,31.2,20,35,29,38.8,46.7,2024-06-05,
+1225,Motorola Moto G05,Motorola,https://innoreviews.com/phones/motorola-moto-g05,31.2,21.8,30.5,29,40.7,46.7,2024-12-16,
+1226,OUKITEL C67,Oukitel,https://innoreviews.com/phones/oukitel-c67,31.2,20,39.7,30.6,38.8,33.3,2026-05-10,169.99
+1227,POCO C75 5G,POCO,https://innoreviews.com/phones/poco-c75-5g,31.2,20,38.8,29,40.3,36,2024-12-17,
+1228,Ulefone Power Armor 16S,Ulefone,https://innoreviews.com/phones/ulefone-power-armor-16s,31.2,21.8,20,29,57.6,33.3,2024-03-17,
+1229,Cubot A50,Cubot,https://innoreviews.com/phones/cubot-a50,31.1,20,29.2,30.5,49.1,33.3,2026-08-28,
+1230,iPhone XS,Apple,https://innoreviews.com/phones/iphone-xs,31,21.4,29.7,35.3,21.3,73.3,2018-09-21,999
+1231,OUKITEL WP35 S,Oukitel,https://innoreviews.com/phones/oukitel-wp35-s,31,20,20,30.5,57.6,33.3,2024-09-01,239.98
+1232,POCO C75,POCO,https://innoreviews.com/phones/poco-c75-4g,31,21.1,38.8,30.1,40.3,28,2024-11-05,
+1233,Ulefone Armor X31,Ulefone,https://innoreviews.com/phones/ulefone-armor-x31,31,20,29.1,30.5,48.7,33.3,2025-04-01,
+1234,vivo Y28 5G,vivo,https://innoreviews.com/phones/vivo-y28-5g,31,21.8,31.2,29,38.8,46.7,2024-01-08,
+1235,Motorola Moto G04s,Motorola,https://innoreviews.com/phones/motorola-moto-g04s,30.9,21.1,38.1,29,38.8,33.3,2024-04-29,
+1236,Redmi Note 10,Xiaomi,https://innoreviews.com/phones/redmi-note-10,30.9,20,28.8,29.8,47.8,36,2021-03-16,199
+1237,Ulefone Note 20 Pro,Ulefone,https://innoreviews.com/phones/ulefone-note-20-pro,30.9,20,37.2,29,48.2,20,2024-09-30,
+1238,Lava Blaze Dragon 5G,Lava,https://innoreviews.com/phones/lava-blaze-dragon-5g,30.8,20,38.3,29,38.8,36,2025-08-01,
+1239,vivo Y04s,vivo,https://innoreviews.com/phones/vivo-y04s,30.8,,29.1,20.5,48.2,20,2025-08-05,
+1240,vivo Y05,vivo,https://innoreviews.com/phones/vivo-y05,30.8,20,41,20,52.9,20,2026-02-24,
+1241,Doogee Note 58 Pro,Doogee,https://innoreviews.com/phones/doogee-note-58-pro,30.7,21.8,31.6,21.8,50.6,33.3,2025-09-01,
+1242,Motorola Moto E15,Motorola,https://innoreviews.com/phones/motorola-moto-e15,30.7,20,33.4,26.2,40.7,46.7,2025-01-22,
+1243,OPPO A3x 4G,OPPO,https://innoreviews.com/phones/oppo-a3x-4g,30.7,21.8,37.6,20,53.4,20,2024-08-16,
+1244,UMIDIGI G9 5G,UMIDIGI,https://innoreviews.com/phones/umidigi-g9-5g,30.7,20,32.4,29,38.8,46.7,2024-08-19,
+1245,Blackview COLOR 6,Blackview,https://innoreviews.com/phones/blackview-color-6,30.6,21.1,29.1,30.1,38.8,46.7,2025-09-01,
+1246,Doogee Blade10 Ultra,Doogee,https://innoreviews.com/phones/doogee-blade10-ultra,30.6,21.1,35.2,29,40.2,33.3,2024-09-01,260
+1247,HONOR Play9C,Honor,https://innoreviews.com/phones/honor-play-9c,30.6,26.3,29.1,20.5,40.7,46.7,2024-09-26,
+1248,HUAWEI Enjoy 100,Huawei,https://innoreviews.com/phones/huawei-enjoy-100,30.6,20,31.5,20.5,61.1,20,2026-10-31,
+1249,iQOO Z9 Lite 5G,iQOO,https://innoreviews.com/phones/iqoo-z9-lite,30.6,24.2,31,29,38.8,36,2024-07-20,
+1250,Oukitel G1,Oukitel,https://innoreviews.com/phones/oukitel-g1,30.6,20,20,28.8,57.6,33.3,2024-09-01,
+1251,vivo Y19 5G,vivo,https://innoreviews.com/phones/vivo-y19-5g,30.6,24.2,29.4,20.5,43.5,46.7,2025-05-01,
+1252,Motorola Moto G Play (2024),Motorola,https://innoreviews.com/phones/motorola-moto-g-play-2024,30.5,20,31.3,29,38.8,46.7,2024-01-26,149.99
+1253,Cubot KingKong Ace 2,Cubot,https://innoreviews.com/phones/cubot-kingkong-ace-2,30.4,20,35.2,30.5,39.8,33.3,2024-11-27,
+1254,HMD Pulse Pro,HMD,https://innoreviews.com/phones/hmd-pulse-pro,30.3,20,29.1,37.9,40.4,28,2024-04-24,
+1255,Infinix SMART 20e,Infinix,https://innoreviews.com/phones/infinix-smart-20e,30.2,20,45.3,20,38.8,33.3,2026-10-09,
+1256,POCO C71,Xiaomi,https://innoreviews.com/phones/poco-c71,30.2,20,44.1,26.2,40.7,20,2025-04-04,
+1257,Redmi A5,Xiaomi,https://innoreviews.com/phones/redmi-a5,30.2,20,44.1,26.2,40.7,20,2025-03-17,
+1258,OUKITEL C18 Pro Max,Oukitel,https://innoreviews.com/phones/oukitel-c18-pro-max,30.1,20,45.1,20,38.8,33.3,2026-10-25,
+1259,Samsung Galaxy XCover7,Samsung,https://innoreviews.com/phones/samsung-galaxy-xcover7,30,23,25.1,29,29.9,62.7,2024-01-23,
+1260,TECNO SPARK Go 3,Tecno,https://innoreviews.com/phones/tecno-spark-go-3,30,20,50.5,20.5,38.8,20,2026-01-23,
+1261,Ulefone Armor X32,Ulefone,https://innoreviews.com/phones/ulefone-armor-x32,30,20,29.1,30.5,43.5,33.3,2025-04-14,
+1262,Honor X8,Honor,https://innoreviews.com/phones/honor-x8,29.9,20,44.6,32.3,32.7,20,2022-03-18,249
+1263,Infinix SMART 9 HD,Infinix,https://innoreviews.com/phones/infinix-smart-9-hd,29.9,20,36.7,20.5,38.8,46.7,2024-12-18,
+1264,HONOR X5c Plus,Honor,https://innoreviews.com/phones/honor-x5c-plus,29.8,20,38.5,29,41.3,20,2025-09-24,
+1265,HONOR X6b,Honor,https://innoreviews.com/phones/honor-x6b,29.8,20,29.1,29,50.6,20,2024-06-13,
+1266,vivo Y28e 5G,vivo,https://innoreviews.com/phones/vivo-y28e-5g,29.7,24.2,29.4,20.5,38.8,46.7,2024-07-08,
+1267,itel City 200,itel,https://innoreviews.com/phones/itel-city-200,29.6,20,38.3,29,40.7,20,2026-02-09,
+1268,Meizu Note 21,Meizu,https://innoreviews.com/phones/meizu-note-21,29.6,21.1,29.1,29,48.2,20,2024-10-01,
+1269,ZTE Blade A75 4G,ZTE,https://innoreviews.com/phones/zte-blade-a75-4g,29.6,20,36.9,29,42.1,20,2024-07-10,
+1270,ZTE Blade A76 4G,ZTE,https://innoreviews.com/phones/zte-blade-a76-4g,29.6,20,35.9,30.1,42.1,20,2025-10-08,
+1271,OUKITEL C58 Pro,Oukitel,https://innoreviews.com/phones/oukitel-c58-pro,29.4,20,31,29,40.2,33.3,2024-11-11,
+1272,realme Note 70,realme,https://innoreviews.com/phones/realme-note-70,29.4,21.8,32.6,20.5,51.1,20,2025-08-24,
+1273,REDMI A7 Pro,Redmi,https://innoreviews.com/phones/redmi-a7-pro,29.4,20,38.3,20.5,48.2,20,2026-03-13,
+1274,Blackview FORT 100,Blackview,https://innoreviews.com/phones/blackview-fort-100,29.3,21.1,36.2,22.9,38.8,33.3,2025-11-12,
+1275,Infinix SMART 8 Plus,Infinix,https://innoreviews.com/phones/infinix-smart-8-plus,29.3,20,29.1,29,48.2,20,2024-03-09,
+1276,iPhone X,Apple,https://innoreviews.com/phones/iphone-x,29.3,20,29.7,35.3,21.3,60,2017-11-03,999
+1277,itel P55T,itel,https://innoreviews.com/phones/itel-p55t,29.3,20,29.1,29,48.2,20,2024-02-28,
+1278,nubia Music,nubia,https://innoreviews.com/phones/nubia-music,29.3,20,38.6,29,38.8,20,2024-05-01,
+1279,ZTE Blade V60 Design,ZTE,https://innoreviews.com/phones/zte-blade-v60-design,29.3,20,35.2,29,42.1,20,2024-06-11,
+1280,Doogee Fire 3 Ultra,Doogee,https://innoreviews.com/phones/doogee-fire-3-ultra,29.2,20,20,21.8,57.6,33.3,2025-08-01,
+1281,itel A80,itel,https://innoreviews.com/phones/itel-a80,29.2,20,38.3,29,38.8,20,2024-09-01,
+1282,HONOR X5d Plus,Honor,https://innoreviews.com/phones/honor-x5d-plus,29.1,20,35.2,29,41.3,20,2026-04-09,
+1283,Oukitel WP36 Pro,Oukitel,https://innoreviews.com/phones/oukitel-wp36-pro,29,20,20,20.5,57.6,33.3,2024-11-01,
+1284,itel A300C,itel,https://innoreviews.com/phones/itel-a300c,28.9,20,36.5,20,48.2,20,2026-09-18,
+1285,itel P55,itel,https://innoreviews.com/phones/itel-p55,28.9,21.1,35.2,29,38.8,20,2024-02-08,
+1286,realme C61,realme,https://innoreviews.com/phones/realme-c61,28.9,20,36.8,29,38.8,20,2024-07-25,
+1287,realme Note 60,realme,https://innoreviews.com/phones/realme-note-60,28.9,21.8,36.8,26.2,38.8,20,2024-08-30,
+1288,Samsung Galaxy A51,Samsung,https://innoreviews.com/phones/samsung-galaxy-a51,28.9,22,30.8,34.7,29.4,33.3,2019-12-27,399
+1289,HONOR Play20A,Honor,https://innoreviews.com/phones/honor-play-20a,28.8,20,35.2,20.5,48.2,20,2026-08-16,
+1290,HONOR Play20C,Honor,https://innoreviews.com/phones/honor-play-20c,28.8,20,35.2,20.5,48.2,20,2026-10-06,
+1291,Redmi Note 9S,Xiaomi,https://innoreviews.com/phones/redmi-note-9s,28.8,23.1,29.7,30.5,39,20,2020-03-23,229
+1292,Cubot KingKong ES Pro,Cubot,https://innoreviews.com/phones/cubot-kingkong-es-pro,28.7,20,31.4,32.3,39.8,20,2026-08-17,
+1293,iPhone XR,Apple,https://innoreviews.com/phones/iphone-xr,28.7,21.4,21.6,31.9,21.3,73.3,2018-10-26,749
+1294,itel Zeno 300,itel,https://innoreviews.com/phones/itel-zeno-300,28.7,20,35.2,20,48.2,20,2026-09-25,
+1295,Lava O2,Lava,https://innoreviews.com/phones/lava-o2,28.7,21.8,33,29,38.8,20,2024-03-27,
+1296,iPhone 8 Plus,Apple,https://innoreviews.com/phones/iphone-8-plus,28.6,20,26.2,35.3,21.3,60,2017-09-22,799
+1297,Lava Yuva 4,Lava,https://innoreviews.com/phones/lava-yuva-4,28.6,20,35.2,29,38.8,20,2024-11-28,
+1298,OUKITEL C72,Oukitel,https://innoreviews.com/phones/oukitel-c72,28.6,20,32.1,30.6,40.2,20,2026-06-29,169.99
+1299,Samsung Galaxy A14,Samsung,https://innoreviews.com/phones/samsung-galaxy-a14,28.6,20,30.3,30.1,38.8,28,2023-01-12,199
+1300,Meizu mblu 22,Meizu,https://innoreviews.com/phones/meizu-mblu-22,28.5,20,30,20.5,38.8,46.7,2025-05-20,
+1301,Redmi Note 9,Xiaomi,https://innoreviews.com/phones/redmi-note-9,28.5,20,29.6,29.8,39,28,2020-04-30,199
+1302,Moto G04,Motorola,https://innoreviews.com/phones/motorola-moto-g04,28.4,21.8,32.1,21.8,38.8,33.3,2024-01-18,
+1303,HMD Pulse+,HMD,https://innoreviews.com/phones/hmd-pulse-plus,28.2,20,29.1,29,38.8,28,2024-04-24,
+1304,nubia A57,nubia,https://innoreviews.com/phones/nubia-a57,28.2,20,38.3,20.5,42.1,20,2026-07-30,
+1305,HONOR X5c,Honor,https://innoreviews.com/phones/honor-x5c,28.1,20,38.5,20.5,41.3,20,2025-10-05,
+1306,HONOR X5b Plus,Honor,https://innoreviews.com/phones/honor-x5b-plus,28,20,30.5,29,40.7,20,2024-10-15,
+1307,Redmi 17C (China),Xiaomi,https://innoreviews.com/phones/redmi-17c-4g,27.9,20,38.8,20.5,40.3,20,2026-06-23,
+1308,Infinix SMART 20,Infinix,https://innoreviews.com/phones/infinix-smart-20,27.8,20,38.3,20,40.7,20,2026-03-04,
+1309,vivo Y18,vivo,https://innoreviews.com/phones/vivo-y18,27.8,20,31,29,38.8,20,2024-05-03,
+1310,OUKITEL C58,Oukitel,https://innoreviews.com/phones/oukitel-c58,27.7,20,31,20.5,40.2,33.3,2024-11-01,
+1311,Redmi A7,Redmi,https://innoreviews.com/phones/redmi-a7,27.6,20,37,20.5,40.7,20,2026-04-24,
+1312,Doogee N55 Plus,Doogee,https://innoreviews.com/phones/doogee-n55-plus,27.5,21.1,35.2,20.5,40.2,20,2024-06-01,99
+1313,HONOR Play 70C,Honor,https://innoreviews.com/phones/honor-play-70c,27.5,20,35.2,20.5,41.6,20,2026-04-24,
+1314,itel Zeno 200,itel,https://innoreviews.com/phones/itel-zeno-200,27.5,20,38.3,20.5,38.8,20,2026-05-08,
+1315,Motorola Moto E14,Motorola,https://innoreviews.com/phones/motorola-moto-e14,27.5,20,38,20.5,38.8,20,2024-06-17,
+1316,HONOR X5d,Honor,https://innoreviews.com/phones/honor-x5d,27.4,20,35.2,20.5,41.3,20,2026-04-09,
+1317,ZTE Blade A55,ZTE,https://innoreviews.com/phones/zte-blade-a55,27.4,20,37.7,20.5,38.8,20,2024-07-01,
+1318,ZTE Blade A56,ZTE,https://innoreviews.com/phones/zte-blade-a56,27.4,20,37.8,20.5,38.8,20,2025-06-11,
+1319,Infinix SMART 10 HD,Infinix,https://innoreviews.com/phones/infinix-smart-10-hd,27.3,20,37.2,20.5,38.8,20,2025-06-16,
+1320,Oukitel G2,Oukitel,https://innoreviews.com/phones/oukitel-g2,27.2,20,24.4,20.5,51.1,20,2024-09-01,
+1321,realme Note 50,realme,https://innoreviews.com/phones/realme-note-50,27.2,20,36.8,20.5,38.8,20,2024-01-23,
+1322,realme Note 60x,realme,https://innoreviews.com/phones/realme-note-60x,27.1,20,36.8,20,38.8,20,2024-12-10,
+1323,vivo T5e,vivo,https://innoreviews.com/phones/vivo-t5e,27.1,20,32.1,20,43.5,20,2026-07-27,
+1324,Samsung Galaxy A50,Samsung,https://innoreviews.com/phones/samsung-galaxy-a50,27,20,30.6,28.2,29.4,33.3,2019-03-18,349
+1325,ZTE Blade A35,ZTE,https://innoreviews.com/phones/zte-blade-a35,27,20,36.1,20,38.8,20,2024-10-09,
+1326,HONOR Play10,Honor,https://innoreviews.com/phones/honor-play-10,26.9,20,35.2,20.5,38.8,20,2025-09-23,
+1327,itel Zeno 20 Max,itel,https://innoreviews.com/phones/itel-zeno-20-max,26.9,20,35.2,20.5,38.8,20,2025-12-21,
+1328,vivo Y03,vivo,https://innoreviews.com/phones/vivo-y03,26.9,20,35.2,20.5,38.8,20,2024-03-12,
+1329,Redmi A3,Xiaomi,https://innoreviews.com/phones/redmi-a3,26.8,20,35.2,20,38.8,20,2024-02-23,89
+1330,Samsung Galaxy A06,Samsung,https://innoreviews.com/phones/samsung-galaxy-a06,26.8,20.8,20,29,43.7,20,2024-08-22,
+1331,Lava Smart 4 Plus,Lava,https://innoreviews.com/phones/lava-smart-4-plus,26.7,20,34.4,20.5,38.8,20,2026-06-25,
+1332,Blackview BV4800 Pro,Blackview,https://innoreviews.com/phones/blackview-bv4800-pro,26.6,20,24,21.8,40.5,33.3,2024-12-01,
+1333,Lava Smart 4,Lava,https://innoreviews.com/phones/lava-smart-4,26.6,20,34,20,38.8,20,2026-08-10,
+1334,Lava Yuva 3,Lava,https://innoreviews.com/phones/lava-yuva-3,26.6,20,33.7,20.5,38.8,20,2024-02-07,
+1335,Redmi 9,Xiaomi,https://innoreviews.com/phones/redmi-9,26.6,20,29.6,20.5,39,28,2020-06-10,149
+1336,vivo Y04,vivo,https://innoreviews.com/phones/vivo-y04,26.6,20,29.1,20.5,43.5,20,2025-03-17,
+1337,HMD Pulse,HMD,https://innoreviews.com/phones/hmd-pulse,26.5,20,29.1,20.5,38.8,28,2024-04-24,
+1338,Samsung Galaxy A05,Samsung,https://innoreviews.com/phones/samsung-galaxy-a05,26.5,20,20,29,43.7,20,2023-10-15,119
+1339,Redmi 10C,Xiaomi,https://innoreviews.com/phones/redmi-10c,26.4,20,20,29,38.8,28,2022-03-23,149
+1340,HONOR X5b,Honor,https://innoreviews.com/phones/honor-x5b,26.1,20,29.1,20.5,40.7,20,2024-10-15,
+1341,itel A100,itel,https://innoreviews.com/phones/itel-a100,26.1,21.8,29.1,20,38.8,20,2025-09-22,
+1342,itel City 100,itel,https://innoreviews.com/phones/itel-city-100,26.1,20,29.1,20.5,40.7,20,2025-04-27,
+1343,Redmi Note 8,Xiaomi,https://innoreviews.com/phones/redmi-note-8,26.1,20,31.2,29.8,29.4,20,2019-08-29,149
+1344,Ulefone Note 19,Ulefone,https://innoreviews.com/phones/ulefone-note-19,26,20,31.2,20,38.8,20,2024-09-30,
+1345,vivo Y05e,vivo,https://innoreviews.com/phones/vivo-y05e,25.9,20,29.1,20,40.2,20,2026-08-25,
+1346,vivo Y03t,vivo,https://innoreviews.com/phones/vivo-y03t,25.7,20,29.1,20.5,38.8,20,2024-08-21,
+1347,itel A100C,itel,https://innoreviews.com/phones/itel-a100c,25.6,20,29.1,20,38.8,20,2025-10-06,
+1348,Redmi 12C,Xiaomi,https://innoreviews.com/phones/redmi-12c,25.6,20,20,29,38.8,20,2023-01-05,119
+1349,Redmi A3x,Redmi,https://innoreviews.com/phones/redmi-a3x,25.6,20,29.1,20,38.8,20,2024-05-24,
+1350,Ulefone Note 23,Ulefone,https://innoreviews.com/phones/ulefone-note-23,25.6,20,29.1,20,38.8,20,2026-07-24,84.99
+1351,Cubot A1,Cubot,https://innoreviews.com/phones/cubot-a1,25.5,20,27.2,20.5,39.8,20,2024-04-01,
+1352,TCL 50 LE,TCL,https://innoreviews.com/phones/tcl-50-le,25.4,20,37.3,20.5,29.4,20,2024-05-30,99
+1353,Redmi 9C,Xiaomi,https://innoreviews.com/phones/redmi-9c,24.7,20,20,20.5,38.8,28,2020-06-30,119
+1354,OUKITEL C18,Oukitel,https://innoreviews.com/phones/oukitel-c18,24.6,20,23.6,20.5,38.8,20,2026-11-04,
+1355,HMD Aura,HMD,https://innoreviews.com/phones/hmd-aura,24.2,20,21.8,20.5,38.8,20,2024-05-23,
+1356,Blackview Wave 8,Blackview,https://innoreviews.com/phones/blackview-wave-8,23.9,20,20,20.5,38.8,20,2024-11-01,
+1357,HMD Arc²,HMD,https://innoreviews.com/phones/hmd-arc2,23.9,20,20.2,20.5,38.8,20,2026-07-20,
+1358,Redmi 9A,Xiaomi,https://innoreviews.com/phones/redmi-9a,23.9,20,20,20.5,38.8,20,2020-07-07,99
+1359,itel Zeno 10,itel,https://innoreviews.com/phones/itel-zeno-10,23.8,20,20,20,38.8,20,2025-01-10,
+1360,ZTE Blade A34,ZTE,https://innoreviews.com/phones/zte-blade-a34,23.8,20,20,20,38.8,20,2024-03-01,
+1361,OUKITEL C53,Oukitel,https://innoreviews.com/phones/oukitel-c53,23.6,20,28,20.5,29.4,20,2024-06-01,
+1362,OUKITEL C57 Pro,Oukitel,https://innoreviews.com/phones/oukitel-c57-pro,22.7,20,20.7,20.5,32.2,20,2024-10-01,
+1363,HMD Key,HMD,https://innoreviews.com/phones/hmd-key,21.9,20,20.2,20,29.4,20,2025-01-02,
+1364,TCL K70 SE,TCL,https://innoreviews.com/phones/tcl-k70-se,21.8,20,29.1,20,20,20,2026-04-01,
+1365,OUKITEL C17 Mini,Oukitel,https://innoreviews.com/phones/oukitel-c17-mini,21.5,20,26.9,20.5,20,20,2026-09-16,107.99
+1366,OUKITEL C26 Mini,Oukitel,https://innoreviews.com/phones/oukitel-c26-mini,20.7,20,22.8,20.5,20,20,2026-09-11,299.99
+1367,AGM Note N2,AGM,https://innoreviews.com/phones/agm-note-n2,20,20,20,20,20,20,2026-06-05,79.99
+1368,Blackview WAVE 2C,Blackview,https://innoreviews.com/phones/blackview-wave-2c,20,20,20,20,20,20,2026-06-04,129.99
+1369,TCL 501,TCL,https://innoreviews.com/phones/tcl-501,20,20,20,20,20,20,2024-04-01,

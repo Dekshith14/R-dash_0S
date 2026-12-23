@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --p-bg: #f1f0ec;
+  --p-surface: #e6e4de;
+  --p-card: #ffffff;
+  --p-raised: #f7f6f2;
+  --p-ink: #1a1916;
+  --p-secondary: #4a4840;
+  --p-muted: #6e6b62;
+  --p-accent: #2456d6;
+  --p-accent-hover: #1b43ab;
+  --p-accent-ink: #ffffff;
+  --p-hairline: rgba(26, 25, 22, 0.11);
+  --p-positive: #15803d;
+  --p-warning: #b45309;
+  --p-danger: #b91c1c;
+}
+
+html.dark {
+  --p-bg: #111110;
+  --p-surface: #171715;
+  --p-card: #1b1b18;
+  --p-raised: #242320;
+  --p-ink: #ecebe6;
+  --p-secondary: #b5b3aa;
+  --p-muted: #8f8d84;
+  --p-accent: #4d7df2;
+  --p-accent-hover: #3b6ce6;
+  --p-accent-ink: #ffffff;
+  --p-hairline: rgba(236, 235, 230, 0.10);
+  --p-positive: #4ade80;
+  --p-warning: #fbbf24;
+  --p-danger: #f87171;
+}
+
+@layer base {
+  html {
+    background-color: var(--p-bg);
+    color: var(--p-ink);
+    font-family: "Mona Sans", system-ui, sans-serif;
+  }
+
+  body {
+    background-color: var(--p-bg);
+    color: var(--p-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  header, footer, .print\:hidden {
+    display: none !important;
+  }
+}

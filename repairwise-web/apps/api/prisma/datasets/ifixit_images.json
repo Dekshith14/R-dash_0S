@@ -1,0 +1,114 @@
+﻿[
+  {
+    "slug": "samsung-galaxy-s23",
+    "ifixitTitle": "Samsung Galaxy S23",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/GtlsTEvP1V5JoRHB.large",
+    "teardownUrl": "https://guide-images.cdn.ifixit.com/igi/sNAOeqfaA3TT1TPX.large",
+    "url": "https://www.ifixit.com/Teardown/Galaxy+S23+Teardown/158006"
+  },
+  {
+    "slug": "samsung-galaxy-s24-5g",
+    "ifixitTitle": "Samsung Galaxy S24",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/qiyIuZFUswEkToQj.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "samsung-galaxy-a54-5g",
+    "ifixitTitle": "Samsung Galaxy A54",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/r4Vvg26WFnxVMkQf.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "samsung-galaxy-a52-5g-sc-53b",
+    "ifixitTitle": "Samsung Galaxy A52",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/ZH6tksriQ6kVaGDS.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "samsung-samsung-galaxy-s21-ultra",
+    "ifixitTitle": "Samsung Galaxy S21 Ultra",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/BDwuLIaAXJqdcnLY.large",
+    "teardownUrl": "https://guide-images.cdn.ifixit.com/igi/S6omZJi2BuT4Jg2P.large",
+    "url": "https://www.ifixit.com/Teardown/Samsung+Galaxy+S21+Ultra+Teardown/141188"
+  },
+  {
+    "slug": "apple-iphone-15",
+    "ifixitTitle": "iPhone 15",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/AP3Ky1i5YOOSuoTp.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "apple-iphone-14",
+    "ifixitTitle": "iPhone 14",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/vHLAXd1OyVEBVZ5Q.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "apple-iphone-13-pro",
+    "ifixitTitle": "iPhone 13 Pro",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/3Vl3h5GWMOvmKiln.large",
+    "teardownUrl": "https://guide-images.cdn.ifixit.com/igi/kLnZ4dpjSIIxjSDI.large",
+    "url": "https://www.ifixit.com/Teardown/iPhone+13+Pro+Teardown/144928"
+  },
+  {
+    "slug": "oneplus-11-5g",
+    "ifixitTitle": "OnePlus 11",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/d1XDnGC5JIaffJxI.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "oneplus-oneplus-12",
+    "ifixitTitle": "OnePlus 12",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/2vBhIOwjEa1AHQcS.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "google-google-pixel-8",
+    "ifixitTitle": "Google Pixel 8",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/XUQskLGCCsvPE6JP.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "google-google-pixel-7",
+    "ifixitTitle": "Google Pixel 7",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/WJNHyELHLsYgW5L2.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "nothing-nothing-phone-1",
+    "ifixitTitle": "Nothing Phone (1)",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/aktSjOmmGWgHI44d.large",
+    "teardownUrl": "https://guide-images.cdn.ifixit.com/igi/y4qtYpuQoBwvvFfl.large",
+    "url": "https://www.ifixit.com/Teardown/Nothing+Phone+(1)+Teardown/156617"
+  },
+  {
+    "slug": "nothing-phone-2",
+    "ifixitTitle": "Nothing Phone (2)",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/XmvCRQDmUbZpYiMD.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "xiaomi-14",
+    "ifixitTitle": "Xiaomi 14",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/t1WOUiQTfGff4MDT.large",
+    "teardownUrl": null,
+    "url": null
+  },
+  {
+    "slug": "motorola-edge-40",
+    "ifixitTitle": "Motorola Edge 40",
+    "exteriorUrl": "https://guide-images.cdn.ifixit.com/igi/JcGIPnLHpKTGBEgZ.large",
+    "teardownUrl": null,
+    "url": null
+  }
+]

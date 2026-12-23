@@ -1,0 +1,11 @@
+id,brand,model,release_year,os,ram_gb,storage_gb,battery_mah,price_usd
+1,Apple,iPhone 12,2020,iOS,4,64,2815,799
+2,Samsung,Galaxy S21,2021,Android,8,128,4000,799
+3,Xiaomi,Redmi Note 10,2021,Android,4,64,5000,199
+4,OnePlus,9 Pro,2021,Android,12,256,4500,969
+5,Google,Pixel 6,2021,Android,8,128,4614,599
+6,Apple,iPhone 13,2021,iOS,4,128,3240,799
+7,Samsung,Galaxy A52,2021,Android,8,128,4500,499
+8,Xiaomi,Mi 11,2021,Android,8,256,4600,749
+9,Realme,GT Master Edition,2021,Android,8,128,4300,399
+10,Oppo,Reno 8,2022,Android,8,256,4500,499

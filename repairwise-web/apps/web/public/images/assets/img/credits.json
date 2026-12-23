@@ -1,0 +1,37 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f186111350.webp",
+   "files": [
+    "photo-f186111350-500.webp",
+    "photo-f186111350-960.webp",
+    "photo-f186111350-1280.webp",
+    "photo-f186111350.webp",
+    "photo-f186111350-780x975.webp"
+   ],
+   "id": "f186111350",
+   "alt": "Electronics Repair Workbench",
+   "by": "10kdollz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Electronics_Repair_Workbench.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f131630287.webp",
+   "files": [
+    "photo-f131630287-500.webp",
+    "photo-f131630287-960.webp",
+    "photo-f131630287.webp"
+   ],
+   "id": "f131630287",
+   "alt": "Printed Circuit Board 9990",
+   "by": "Ashley Pomeroy",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Printed_Circuit_Board_9990.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

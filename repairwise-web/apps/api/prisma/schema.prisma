@@ -1,0 +1,683 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ==================================================
+// ENUMS
+// ==================================================
+
+enum UserRoleType {
+  USER
+  TECHNICIAN
+  ADMIN
+}
+
+enum VerificationStatus {
+  DRAFT
+  PENDING_REVIEW
+  VERIFIED
+  PUBLISHED
+  ARCHIVED
+}
+
+enum FaultClassification {
+  POSSIBLE_FAULT
+  SUSPECTED_FAULT
+  CONFIRMED_FAULT
+}
+
+enum ConfidenceLevel {
+  LOW
+  MODERATE
+  HIGH
+  PROFESSIONALLY_VERIFIED
+}
+
+enum DiagnosticStatus {
+  PASSED
+  ATTENTION_REQUIRED
+  FAILED
+  UNSUPPORTED
+  INCONCLUSIVE
+}
+
+enum RepairDifficulty {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+  PROFESSIONAL_ONLY
+}
+
+enum PartCondition {
+  NEW
+  GENUINE
+  AFTERMARKET
+  REFURBISHED
+}
+
+enum PartCategory {
+  BATTERY
+  DISPLAY
+  CHARGING_PORT
+  SPEAKER
+  MICROPHONE
+  CAMERA
+  FLEX_CABLE
+  MOTHERBOARD
+  BUTTON
+  CONNECTOR
+  SENSOR
+  ANTENNA
+  OTHER
+}
+
+enum AvailabilityStatus {
+  IN_STOCK
+  LOW_STOCK
+  OUT_OF_STOCK
+  UNKNOWN
+}
+
+enum PrecautionSeverity {
+  INFO
+  WARNING
+  CRITICAL_STOP
+}
+
+// ==================================================
+// 1. IDENTITY & ACCESS
+// ==================================================
+
+model UserRole {
+  id          String       @id @default(cuid())
+  name        UserRoleType @unique
+  description String?
+  users       User[]
+  createdAt   DateTime     @default(now())
+}
+
+model User {
+  id               String             @id @default(cuid())
+  email            String             @unique
+  passwordHash     String
+  fullName         String
+  preferredMode    String             @default("beginner") // beginner | diy
+  roleId           String
+  role             UserRole           @relation(fields: [roleId], references: [id])
+  isActive         Boolean            @default(true)
+  sessions         DiagnosticSession[]
+  savedDevices     UserSavedDevice[]
+  savedGuides      UserSavedGuide[]
+  quotations       RepairQuotation[]
+  verifications    ContentVerification[]
+  auditLogs        AuditLog[]
+  createdAt        DateTime           @default(now())
+  updatedAt        DateTime           @updatedAt
+
+  @@index([roleId])
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  userId     String?
+  user       User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  action     String
+  entityType String
+  entityId   String?
+  metadata   Json?
+  ipAddress  String?
+  createdAt  DateTime @default(now())
+
+  @@index([userId])
+  @@index([entityType, entityId])
+  @@index([createdAt])
+}
+
+// ==================================================
+// 2. DEVICE INTELLIGENCE
+// ==================================================
+
+model DeviceBrand {
+  id          String        @id @default(cuid())
+  name        String        @unique
+  slug        String        @unique
+  logoUrl     String?
+  country     String?
+  websiteUrl  String?
+  isPopular   Boolean       @default(false)
+  devices     DeviceModel[]
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+}
+
+model DeviceModel {
+  id                  String                @id @default(cuid())
+  brandId             String
+  brand               DeviceBrand           @relation(fields: [brandId], references: [id])
+  name                String
+  slug                String                @unique
+  modelNumber         String
+  releaseYear         Int
+  operatingSystem     String
+  chipset             String?
+  repairabilityNotes  String?
+  verificationStatus  VerificationStatus    @default(DRAFT)
+  sourceUrl           String?
+  variants            DeviceVariant[]
+  specifications      DeviceSpecification[]
+  components          DeviceComponent[]
+  images              DeviceImage[]
+  repairGuides        RepairGuide[]
+  repairPrices        RepairPrice[]
+  compatibilities     ComponentCompatibility[]
+  diagnosticSessions  DiagnosticSession[]
+  savedByUsers        UserSavedDevice[]
+  quotations          RepairQuotation[]
+  createdAt           DateTime              @default(now())
+  updatedAt           DateTime              @updatedAt
+
+  @@unique([brandId, modelNumber])
+  @@index([brandId])
+  @@index([releaseYear])
+  @@index([verificationStatus])
+}
+
+model DeviceVariant {
+  id                 String              @id @default(cuid())
+  deviceModelId      String
+  deviceModel        DeviceModel         @relation(fields: [deviceModelId], references: [id], onDelete: Cascade)
+  variantName        String              // e.g., "8GB / 128GB (India)"
+  exactModelCode     String              @unique
+  ramGb              Int?
+  storageGb          Int?
+  region             String?             @default("IN")
+  colorOptions       String?
+  batteryCapacityMah Int?
+  diagnosticSessions DiagnosticSession[]
+  createdAt          DateTime            @default(now())
+  updatedAt          DateTime            @updatedAt
+
+  @@index([deviceModelId])
+}
+
+model DeviceSpecification {
+  id            String      @id @default(cuid())
+  deviceModelId String
+  deviceModel   DeviceModel @relation(fields: [deviceModelId], references: [id], onDelete: Cascade)
+  group         String      // e.g., "Display", "Battery", "Hardware", "Connectivity"
+  key           String
+  value         String
+  unit          String?
+  source        String?
+  isVerified    Boolean     @default(false)
+  createdAt     DateTime    @default(now())
+
+  @@unique([deviceModelId, group, key])
+  @@index([deviceModelId])
+}
+
+model DeviceImage {
+  id            String      @id @default(cuid())
+  deviceModelId String
+  deviceModel   DeviceModel @relation(fields: [deviceModelId], references: [id], onDelete: Cascade)
+  url           String
+  altText       String
+  imageType     String      @default("exterior") // exterior | exploded | diagram | verified_3d
+  isVerified    Boolean     @default(false)
+  attribution   String?
+  createdAt     DateTime    @default(now())
+
+  @@index([deviceModelId])
+}
+
+// ==================================================
+// 3. HARDWARE COMPONENTS & COMPATIBILITY
+// ==================================================
+
+model HardwareComponent {
+  id                 String              @id @default(cuid())
+  name               String              @unique
+  slug               String              @unique
+  category           PartCategory
+  purpose            String
+  howItWorks         String
+  commonSymptoms     String?
+  diagnosticOverview String?
+  safetyNotes        String?
+  deviceComponents   DeviceComponent[]
+  diagnosticRules    DiagnosticRule[]
+  diagnosticResults  DiagnosticResult[]
+  repairGuides       RepairGuide[]
+  repairPrices       RepairPrice[]
+  createdAt          DateTime            @default(now())
+  updatedAt          DateTime            @updatedAt
+}
+
+model DeviceComponent {
+  id                    String            @id @default(cuid())
+  deviceModelId         String
+  deviceModel           DeviceModel       @relation(fields: [deviceModelId], references: [id], onDelete: Cascade)
+  componentId           String
+  component             HardwareComponent @relation(fields: [componentId], references: [id])
+  locationDescription   String?
+  isLocationVerified    Boolean           @default(false)
+  replacementNotes      String?
+  knownIssues           String?
+  createdAt             DateTime          @default(now())
+
+  @@unique([deviceModelId, componentId])
+  @@index([deviceModelId])
+  @@index([componentId])
+}
+
+model ComponentCompatibility {
+  id            String      @id @default(cuid())
+  deviceModelId String
+  deviceModel   DeviceModel @relation(fields: [deviceModelId], references: [id], onDelete: Cascade)
+  sparePartId   String
+  sparePart     SparePart   @relation(fields: [sparePartId], references: [id], onDelete: Cascade)
+  exactModelRef String?
+  notes         String?
+  isVerified    Boolean     @default(false)
+  createdAt     DateTime    @default(now())
+
+  @@unique([deviceModelId, sparePartId])
+  @@index([sparePartId])
+}
+
+// ==================================================
+// 4. DIAGNOSTICS ENGINE
+// ==================================================
+
+model DiagnosticCategory {
+  id          String              @id @default(cuid())
+  name        String              @unique
+  slug        String              @unique
+  description String?
+  symptoms    DiagnosticSymptom[]
+  createdAt   DateTime            @default(now())
+}
+
+model DiagnosticSymptom {
+  id          String               @id @default(cuid())
+  categoryId  String
+  category    DiagnosticCategory   @relation(fields: [categoryId], references: [id])
+  name        String               @unique
+  slug        String               @unique
+  summary     String
+  beginnerTip String?
+  safetyAlert String?
+  sortOrder   Int                  @default(0)
+  questions   DiagnosticQuestion[]
+  rules       DiagnosticRule[]
+  sessions    DiagnosticSession[]
+  createdAt   DateTime             @default(now())
+  updatedAt   DateTime             @updatedAt
+
+  @@index([categoryId])
+}
+
+model DiagnosticQuestion {
+  id                 String               @id @default(cuid())
+  symptomId          String
+  symptom            DiagnosticSymptom    @relation(fields: [symptomId], references: [id], onDelete: Cascade)
+  code               String               @unique
+  prompt             String
+  technicalHelp      String?
+  inputType          String               @default("single_choice") // single_choice | yes_no | multi_choice | text
+  sortOrder          Int                  @default(0)
+  parentAnswerTrigger String?
+  isSafetyQuestion   Boolean              @default(false)
+  answers            DiagnosticAnswer[]
+  responses          DiagnosticResponse[]
+  createdAt          DateTime             @default(now())
+
+  @@index([symptomId])
+}
+
+model DiagnosticAnswer {
+  id          String               @id @default(cuid())
+  questionId  String
+  question    DiagnosticQuestion   @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  code        String
+  label       String
+  weightHint  Int                  @default(0)
+  triggersStop Boolean             @default(false)
+  responses   DiagnosticResponse[]
+
+  @@unique([questionId, code])
+  @@index([questionId])
+}
+
+model DiagnosticRule {
+  id                  String              @id @default(cuid())
+  name                String
+  symptomId           String
+  symptom             DiagnosticSymptom   @relation(fields: [symptomId], references: [id], onDelete: Cascade)
+  componentId         String
+  component           HardwareComponent   @relation(fields: [componentId], references: [id])
+  conditionJson       Json                // Structured match rules (answer codes / thresholds)
+  classification      FaultClassification @default(POSSIBLE_FAULT)
+  baseConfidence      ConfidenceLevel     @default(LOW)
+  rationale           String
+  recommendedTests    String?
+  safetyWarning       String?
+  verificationStatus  VerificationStatus  @default(DRAFT)
+  priority            Int                 @default(10)
+  createdAt           DateTime            @default(now())
+  updatedAt           DateTime            @updatedAt
+
+  @@index([symptomId])
+  @@index([componentId])
+  @@index([verificationStatus])
+}
+
+model DiagnosticSession {
+  id                  String                  @id @default(cuid())
+  userId              String?
+  user                User?                   @relation(fields: [userId], references: [id], onDelete: SetNull)
+  deviceModelId       String?
+  deviceModel         DeviceModel?            @relation(fields: [deviceModelId], references: [id], onDelete: SetNull)
+  deviceVariantId     String?
+  deviceVariant       DeviceVariant?          @relation(fields: [deviceVariantId], references: [id], onDelete: SetNull)
+  symptomId           String?
+  symptom             DiagnosticSymptom?      @relation(fields: [symptomId], references: [id], onDelete: SetNull)
+  reportedDescription String?
+  mode                String                  @default("beginner")
+  consentForAndroidUpload Boolean             @default(false)
+  status              String                  @default("in_progress") // in_progress | completed | halted_safety
+  overallConfidence   ConfidenceLevel         @default(LOW)
+  responses           DiagnosticResponse[]
+  measurements        DiagnosticMeasurement[]
+  results             DiagnosticResult[]
+  createdAt           DateTime                @default(now())
+  updatedAt           DateTime                @updatedAt
+
+  @@index([userId])
+  @@index([deviceModelId])
+  @@index([symptomId])
+}
+
+model DiagnosticResponse {
+  id         String             @id @default(cuid())
+  sessionId  String
+  session    DiagnosticSession  @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  questionId String
+  question   DiagnosticQuestion @relation(fields: [questionId], references: [id])
+  answerId   String?
+  answer     DiagnosticAnswer?  @relation(fields: [answerId], references: [id])
+  freeText   String?
+  createdAt  DateTime           @default(now())
+
+  @@index([sessionId])
+  @@index([questionId])
+}
+
+model DiagnosticMeasurement {
+  id             String           @id @default(cuid())
+  sessionId      String
+  session        DiagnosticSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  category       String           // battery | cpu | memory | display | audio | camera | sensor | connectivity | system
+  metricKey      String
+  measuredValue  String?          // null when unsupported/unavailable
+  unit           String?
+  expectedRange  String?
+  status         DiagnosticStatus @default(INCONCLUSIVE)
+  isInferred     Boolean          @default(false)
+  limitations    String?
+  sourceApp      String           @default("repairwise-android")
+  rawMetadata    Json?
+  recordedAt     DateTime         @default(now())
+
+  @@index([sessionId])
+  @@index([category, metricKey])
+}
+
+model DiagnosticResult {
+  id                 String              @id @default(cuid())
+  sessionId          String
+  session            DiagnosticSession   @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  componentId        String?
+  component          HardwareComponent?  @relation(fields: [componentId], references: [id])
+  title              String
+  classification     FaultClassification @default(POSSIBLE_FAULT)
+  confidence         ConfidenceLevel     @default(LOW)
+  supportingEvidence String?
+  missingEvidence    String?
+  recommendedTests   String?
+  nextSteps          String?
+  isSafetyHalt       Boolean             @default(false)
+  createdAt          DateTime            @default(now())
+
+  @@index([sessionId])
+  @@index([componentId])
+}
+
+// ==================================================
+// 5. REPAIR INTELLIGENCE
+// ==================================================
+
+model RepairGuide {
+  id                  String             @id @default(cuid())
+  slug                String             @unique
+  title               String
+  deviceModelId       String?
+  deviceModel         DeviceModel?       @relation(fields: [deviceModelId], references: [id], onDelete: SetNull)
+  componentId         String?
+  component           HardwareComponent? @relation(fields: [componentId], references: [id], onDelete: SetNull)
+  problemDescription  String
+  symptomsSummary     String?
+  difficulty          RepairDifficulty   @default(INTERMEDIATE)
+  estimatedMinutes    Int?
+  preparationNotes    String?
+  commonMistakes      String?
+  postRepairCheck     String?
+  sourceAttribution   String?
+  verificationStatus  VerificationStatus @default(DRAFT)
+  steps               RepairStep[]
+  tools               RepairTool[]
+  precautions         RepairPrecaution[]
+  media               RepairMedia[]
+  savedByUsers        UserSavedGuide[]
+  createdAt           DateTime           @default(now())
+  updatedAt           DateTime           @updatedAt
+
+  @@index([deviceModelId])
+  @@index([componentId])
+  @@index([difficulty])
+  @@index([verificationStatus])
+}
+
+model RepairStep {
+  id            String      @id @default(cuid())
+  repairGuideId String
+  repairGuide   RepairGuide @relation(fields: [repairGuideId], references: [id], onDelete: Cascade)
+  stepNumber    Int
+  title         String
+  instruction   String
+  warningNote   String?
+
+  @@unique([repairGuideId, stepNumber])
+  @@index([repairGuideId])
+}
+
+model RepairTool {
+  id            String      @id @default(cuid())
+  repairGuideId String
+  repairGuide   RepairGuide @relation(fields: [repairGuideId], references: [id], onDelete: Cascade)
+  name          String
+  specification String?
+  isOptional    Boolean     @default(false)
+
+  @@index([repairGuideId])
+}
+
+model RepairPrecaution {
+  id            String             @id @default(cuid())
+  repairGuideId String
+  repairGuide   RepairGuide        @relation(fields: [repairGuideId], references: [id], onDelete: Cascade)
+  severity      PrecautionSeverity @default(WARNING)
+  title         String
+  details       String
+
+  @@index([repairGuideId])
+}
+
+model RepairMedia {
+  id            String      @id @default(cuid())
+  repairGuideId String
+  repairGuide   RepairGuide @relation(fields: [repairGuideId], references: [id], onDelete: Cascade)
+  url           String
+  caption       String?
+  mediaType     String      @default("image") // image | diagram
+  attribution   String?
+  sortOrder     Int         @default(0)
+
+  @@index([repairGuideId])
+}
+
+// ==================================================
+// 6. SPARE PARTS & REPAIR PRICING (INR)
+// ==================================================
+
+model SparePart {
+  id              String                   @id @default(cuid())
+  name            String
+  category        PartCategory
+  partNumber      String?
+  manufacturer    String?
+  description     String?
+  condition       PartCondition            @default(AFTERMARKET)
+  verificationStatus VerificationStatus    @default(DRAFT)
+  compatibilities ComponentCompatibility[]
+  prices          SparePartPrice[]
+  createdAt       DateTime                 @default(now())
+  updatedAt       DateTime                 @updatedAt
+
+  @@index([category])
+  @@index([partNumber])
+  @@index([verificationStatus])
+}
+
+model SparePartSupplier {
+  id          String           @id @default(cuid())
+  name        String           @unique
+  websiteUrl  String?
+  location    String?
+  isVerified  Boolean          @default(false)
+  notes       String?
+  partPrices  SparePartPrice[]
+  repairPrices RepairPrice[]
+  createdAt   DateTime         @default(now())
+  updatedAt   DateTime         @updatedAt
+}
+
+model SparePartPrice {
+  id            String             @id @default(cuid())
+  sparePartId   String
+  sparePart     SparePart          @relation(fields: [sparePartId], references: [id], onDelete: Cascade)
+  supplierId    String
+  supplier      SparePartSupplier  @relation(fields: [supplierId], references: [id])
+  priceInr      Decimal            @db.Decimal(10, 2)
+  condition     PartCondition
+  warrantyText  String?
+  availability  AvailabilityStatus @default(UNKNOWN)
+  sourceUrl     String?
+  collectedAt   DateTime
+  updatedAt     DateTime           @updatedAt
+
+  @@index([sparePartId])
+  @@index([supplierId])
+}
+
+model RepairPrice {
+  id                String             @id @default(cuid())
+  deviceModelId     String
+  deviceModel       DeviceModel        @relation(fields: [deviceModelId], references: [id], onDelete: Cascade)
+  componentId       String
+  component         HardwareComponent  @relation(fields: [componentId], references: [id])
+  supplierId        String?
+  supplier          SparePartSupplier? @relation(fields: [supplierId], references: [id], onDelete: SetNull)
+  condition         PartCondition      @default(AFTERMARKET)
+  componentCostInr  Decimal            @db.Decimal(10, 2)
+  labourCostInr     Decimal            @db.Decimal(10, 2)
+  totalCostInr      Decimal            @db.Decimal(10, 2)
+  warrantyText      String?
+  location          String
+  source            String
+  collectedAt       DateTime
+  verificationStatus VerificationStatus @default(DRAFT)
+  updatedAt         DateTime           @updatedAt
+
+  @@index([deviceModelId, componentId])
+  @@index([verificationStatus])
+}
+
+model RepairQuotation {
+  id                String       @id @default(cuid())
+  userId            String?
+  user              User?        @relation(fields: [userId], references: [id], onDelete: SetNull)
+  deviceModelId     String?
+  deviceModel       DeviceModel? @relation(fields: [deviceModelId], references: [id], onDelete: SetNull)
+  reportedProblem   String
+  recommendedRepair String
+  componentName     String
+  quotedTotalInr    Decimal      @db.Decimal(10, 2)
+  quotedLabourInr   Decimal?     @db.Decimal(10, 2)
+  shopLocation      String?
+  comparisonStatus  String       @default("INSUFFICIENT_DATA")
+  notes             String?
+  createdAt         DateTime     @default(now())
+
+  @@index([userId])
+  @@index([deviceModelId])
+}
+
+// ==================================================
+// 7. USER COLLECTIONS & CONTENT GOVERNANCE
+// ==================================================
+
+model UserSavedDevice {
+  id            String      @id @default(cuid())
+  userId        String
+  user          User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  deviceModelId String
+  deviceModel   DeviceModel @relation(fields: [deviceModelId], references: [id], onDelete: Cascade)
+  nickname      String?
+  createdAt     DateTime    @default(now())
+
+  @@unique([userId, deviceModelId])
+}
+
+model UserSavedGuide {
+  id            String      @id @default(cuid())
+  userId        String
+  user          User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  repairGuideId String
+  repairGuide   RepairGuide @relation(fields: [repairGuideId], references: [id], onDelete: Cascade)
+  createdAt     DateTime    @default(now())
+
+  @@unique([userId, repairGuideId])
+}
+
+model ContentVerification {
+  id          String             @id @default(cuid())
+  entityType  String
+  entityId    String
+  status      VerificationStatus @default(PENDING_REVIEW)
+  reviewerId  String?
+  reviewer    User?              @relation(fields: [reviewerId], references: [id], onDelete: SetNull)
+  reviewNotes String?
+  reviewedAt  DateTime?
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+
+  @@index([entityType, entityId])
+  @@index([status])
+}
